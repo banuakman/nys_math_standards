@@ -1,0 +1,17 @@
+# Downloaded source PDFs (re-fetchable, see data/manifest.json)
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Local
+.env*
+.DS_Store
+.vercel
