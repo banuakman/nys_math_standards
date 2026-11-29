@@ -30,24 +30,57 @@ though the domain is nysedregents.org.
 4. Hosting: static Next.js site on Vercel. The dataset is JSON committed to
    the repo. No database, no login, no server-side code.
 5. Version 1 links to the PDFs on the NYSED site; it does not rehost them.
+6. 2013-2015: use the standard printed on each released question ("Measured
+   CCLS" / "Primary CCLS"). The separate item maps are reference only. For these
+   records question_number is null; store item_id and released_pdf_page, and
+   the app shows the item ID where the question number would be.
+7. 2021 repeats: keep both records. Set repeat_of (the id of the earlier
+   record) only when key, standard and question text all match; never infer a
+   repeat from the map alone. The app collapses a linked pair into one row
+   marked "also on the 2021 test".
+8. 2015 percent correct: store p_value as a decimal (84% -> 0.84) and keep the
+   printed string in p_value_printed.
+9. Two codes on one line (2013 "7.SP.6; 7.SP.7a"): the first is primary, the
+   second is secondary. Keep the line as printed in notes.
+10. 2017 Q16 secondary CCSS.Math.Content.7.EE.B.4 is not a review item: it is
+    the parent standard and maps to NY-7.EE.4 in step 3.
+11. Blank Subscore for Geometry and Statistics and Probability is null, with a
+    note that the subscore is not reported for that domain.
+12. Educator guides are dropped for version 1. They stay in the manifest; the
+    six 2021-2026 guides on www.nysed.gov remain marked as not downloaded.
+13. Schema for step 2: question_number is nullable; records add item_id,
+    released_pdf_page, repeat_of and p_value_printed.
+14. Validation: ids for 2013-2015 are built from the item ID. The check that
+    question numbers equal the audit's list applies to 2016-2026 only. For
+    2013-2015, check the record count against the audit's released-question
+    counts (2013: 15, 2014: 36, 2015: 34).
 
 ## What an early look at the PDFs showed (verify, do not assume)
-- From roughly 2016 on, the map to the standards is a table at the end of the
+Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
+- From 2016 on, the map to the standards is a table at the end of the
   released-questions PDF. For 2013, 2014 and 2015 the item map is a separate
-  PDF, and the released-questions files are named "sample annotated items".
-- Standard codes changed format. 2019 uses Common Core, for example
-  CCSS.Math.Content.7.EE.B.4a. 2024 uses Next Generation, for example
-  NGLS.Math.Content.NY-7.EE.4a. The exact switch year is not confirmed.
-- Columns differ by year. 2019 has Cluster and no Subscore or Secondary
-  Standard. 2024 labels the column Domain and lists secondary standards.
-  2026 has Cluster, Subscore and Secondary Standard(s).
+  PDF that covers the whole test (58 rows), not only the released questions.
+  The 2013 and 2014 released files are named "sample annotated items"; the
+  2015 file is 2015-released-items-math-g7.pdf. The 2013-2015 released PDFs
+  print no question numbers, only item IDs (e.g. 124070017_3).
+- Standard codes changed format in 2023. 2013-2022 use Common Core, for
+  example CCSS.Math.Content.7.EE.B.4a. 2023-2026 use Next Generation, for
+  example NGLS.Math.Content.NY-7.EE.4a. No year mixes the two.
+- Columns differ by year. Secondary Standard(s) exists in 2015, 2016, 2017,
+  2021 and 2023-2026 (mostly blank). Subscore exists in 2021, 2023, 2025 and
+  2026. 2018, 2019 and 2022 have Cluster and neither Subscore nor Secondary.
+  2024 labels the column Domain, has Secondary Standard(s) and no Subscore.
+  2013-2015 item maps have no Key, Cluster or P-value.
 - P-value is a decimal (0.89), not a percentage. Multiple-choice items have
   one P-value. Constructed-response items have Average Points Earned and a
   P-value equal to average points divided by total points.
-- P-values may be missing for the newest year. Missing stays null.
+- P-values are complete in every year that has the column, including 2026.
+  2021 has no P-value columns at all. Missing stays null.
 - Only about 75% of each test is released, so question numbers skip.
 - Some Grade 7 test items are mapped to a Grade 6 standard. Keep them.
-- 2021 was a shortened administration (Session 1 only).
+- 2021 was a shortened administration (Session 1 only, all 26 questions
+  released) and reused previously administered questions, including some
+  2019 released questions.
 - The 2017 file name breaks the pattern (ends in g7crp3.pdf).
 - Translated editions exist in language subfolders. Use English only.
 
