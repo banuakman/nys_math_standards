@@ -26,13 +26,13 @@ Step 2 of 4. One record per released Grade 7 question, in `data/items.json`. Val
 | 2017 | B | 48 | 38 | 10 | 0 | 0 | null | may | 0 |
 | 2018 | B | 34 | 26 | 8 | 0 | 0 | S1: 19, S2: 15 | may | 0 |
 | 2019 | B | 34 | 26 | 8 | 0 | 0 | S1: 19, S2: 15 | may | 0 |
-| 2021 | B | 26 | 26 | 0 | 26 | 0 | S1: 26 | may | 12 |
+| 2021 | B | 26 | 26 | 0 | 26 | 0 | S1: 26 | may | 19 |
 | 2022 | B | 31 | 23 | 8 | 0 | 0 | S1: 16, S2: 15 | may | 0 |
 | 2023 | B | 31 | 21 | 10 | 0 | 0 | S1: 15, S2: 16 | may | 0 |
 | 2024 | B | 31 | 21 | 10 | 0 | 0 | S1: 15, S2: 16 | may | 0 |
 | 2025 | B | 31 | 21 | 10 | 0 | 0 | S1: 15, S2: 16 | spring | 0 |
 | 2026 | B | 42 | 34 | 8 | 0 | 0 | S1: 28, S2: 14 | spring | 0 |
-| **All** | | **435** | 337 | 98 | **78** | 6 | | | 12 |
+| **All** | | **435** | 337 | 98 | **78** | 6 | | | 19 |
 
 Why p_value is null: 2013 and 2014 print no statewide results at all; 2021's map has no P-value columns. Every other year has a p_value on every record.
 
@@ -90,7 +90,7 @@ Two rows needed code changes on the first run, both now handled and not data pro
 
 ## 2021 repeats
 
-**12 of 26** 2021 questions are linked with `repeat_of` (decision 7). Every one links to a 2019 released question. Each link needs the same key, the same standard (compared on the code itself, e.g. `7.EE.B.4a`) and matching question text from the PDF text layer.
+**19 of 26** 2021 questions are linked with `repeat_of` (decision 7). Every one links to a 2019 released question. Each link needs the same key and the same standard (compared on the code itself, e.g. `7.EE.B.4a`). 12 were linked by matching question text from the PDF text layer and 7 by visual comparison of the rendered pages (step 3).
 
 "Matching text" means one of two things. Either the two texts are identical once case, spaces and punctuation are removed, or the whole of one appears unbroken inside the other. The second case covers a stray line from the neighbouring question that the page cut picked up. Texts under 80 characters never count, because math printed as images leaves generic stems like "Which expression is equivalent to ? A B C D".
 
@@ -109,20 +109,25 @@ Two rows needed code changes on the first run, both now handled and not data pro
 | `grade-7-2021-q24` | `grade-7-2019-q31` (page 16) | contained | 0.946 |
 | `grade-7-2021-q25` | `grade-7-2019-q32` (page 16) | contained | 0.967 |
 
-**Not linked, worth a look by hand.** These 2021 questions share a key and a standard with an earlier released question, but the text could not be compared or did not match. The usual reason is that one of the pages has no text layer: 2021 pages 9 and 11, and every question page in 2016 and 2018. The audit's guess that 2021 Q1–3 and Q7–8 repeat 2019 Q1–3 and Q9–10 falls here. All of those pages are image-only, so I left them unlinked.
+**Linked by visual comparison (step 3).** The text layer could not confirm these: the page is image-only, or the stem is under 80 characters. Both pages of each pair were rendered and compared by eye; each pair has the same wording, numbers, figure and answer choices. Each record's notes say the link was made by visual comparison.
 
-| 2021 record | Earlier records with the same key and standard | Why not linked |
+| 2021 record (page) | Linked to (page) |
+|---|---|
+| `grade-7-2021-q1` (9) | `grade-7-2019-q1` (8) |
+| `grade-7-2021-q2` (9) | `grade-7-2019-q2` (8) |
+| `grade-7-2021-q3` (9) | `grade-7-2019-q3` (8) |
+| `grade-7-2021-q7` (11) | `grade-7-2019-q9` (10) |
+| `grade-7-2021-q8` (12) | `grade-7-2019-q10` (10) |
+| `grade-7-2021-q16` (16) | `grade-7-2019-q20` (13) |
+| `grade-7-2021-q21` (19) | `grade-7-2019-q28` (14) |
+
+**Not linked.** These 2021 questions share a key and a standard with an earlier released 2019 question, but the pages show different questions, so they stay unlinked.
+
+| 2021 record | Earlier record with the same key and standard | Why not linked |
 |---|---|---|
-| `grade-7-2021-q1` | `grade-7-2013-item-134070003_1`, `grade-7-2017-q15`, `grade-7-2019-q1` | 2021 page has no text layer |
-| `grade-7-2021-q2` | `grade-7-2017-q14`, `grade-7-2019-q2` | 2021 page has no text layer |
-| `grade-7-2021-q3` | `grade-7-2014-item-134070054_4`, `grade-7-2019-q3`, `grade-7-2019-q13` | 2021 page has no text layer |
-| `grade-7-2021-q7` | `grade-7-2013-item-124070006_3`, `grade-7-2019-q9` | 2021 page has no text layer |
-| `grade-7-2021-q8` | `grade-7-2019-q10` | 2019 page has no text layer |
-| `grade-7-2021-q14` | `grade-7-2019-q3` | 2019 page has no text layer |
-| `grade-7-2021-q16` | `grade-7-2019-q20`, `grade-7-2019-q35` | q20: text identical but under 80 characters, too generic to match on; q35: text identical but under 80 characters, too generic to match on |
-| `grade-7-2021-q21` | `grade-7-2019-q28` | q28: text under 80 characters (similarity 0.818) |
+| `grade-7-2021-q14` | `grade-7-2019-q3` | compared by eye in step 3: different question: a sofa discount and sales-tax question; 2019 Q3 is a lunch tip question (2021 page 15, 2019 page 8) |
 
-The same key and standard alone never sets `repeat_of`. Linking any of these needs a person to compare the pages.
+The same key and standard alone never sets `repeat_of`. Earlier candidates from 2013-2018 (in `reports/02-extract-log.json`) were not linked. The ones step 3 looked at (2013 items 134070003_1 and 124070006_3, 2014 item 134070054_4, 2017 Q14 and Q15, 2019 Q35) are different questions. The 2016 and 2018 candidates were not compared.
 
 ## Spot-check sheet
 

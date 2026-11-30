@@ -100,7 +100,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q1",
+   "linked_by": "visual comparison",
+   "pages": [
+    9,
+    8
+   ]
   },
   {
    "id": "grade-7-2021-q2",
@@ -148,7 +153,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q2",
+   "linked_by": "visual comparison",
+   "pages": [
+    9,
+    8
+   ]
   },
   {
    "id": "grade-7-2021-q3",
@@ -209,7 +219,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q3",
+   "linked_by": "visual comparison",
+   "pages": [
+    9,
+    8
+   ]
   },
   {
    "id": "grade-7-2021-q4",
@@ -362,7 +377,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q9",
+   "linked_by": "visual comparison",
+   "pages": [
+    11,
+    10
+   ]
   },
   {
    "id": "grade-7-2021-q8",
@@ -384,7 +404,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q10",
+   "linked_by": "visual comparison",
+   "pages": [
+    12,
+    10
+   ]
   },
   {
    "id": "grade-7-2021-q9",
@@ -567,7 +592,8 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": null,
+   "visual_check": "different question: a sofa discount and sales-tax question; 2019 Q3 is a lunch tip question (2021 page 15, 2019 page 8)"
   },
   {
    "id": "grade-7-2021-q15",
@@ -663,7 +689,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q20",
+   "linked_by": "visual comparison",
+   "pages": [
+    16,
+    13
+   ]
   },
   {
    "id": "grade-7-2021-q17",
@@ -757,7 +788,12 @@
      "text_match": false
     }
    ],
-   "repeat_of": null
+   "repeat_of": "grade-7-2019-q28",
+   "linked_by": "visual comparison",
+   "pages": [
+    19,
+    14
+   ]
   },
   {
    "id": "grade-7-2021-q22",
