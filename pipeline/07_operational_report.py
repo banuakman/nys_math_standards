@@ -10,8 +10,11 @@ Cross-check (neither data file is changed):
     (CCSS.Math.Content.7.NS.A.1d and the released "7.NS,1,d" both become 7.NS.1d).
   - 2026: no technical report, so nothing to check against.
 
-Counts use the primary standard only. Years whose map does not match the test (2021, 2023)
-and years with no map (2026) show released counts only.
+Counts use the primary standard only, under its Next Generation code from data/crosswalk.json
+(step 3): every record counts under standard_ngls; a record whose code is "review" counts on a
+row of its own, under its Common Core short code, until a teacher decides; the six "excluded"
+Grade 3 codes of the 2023 map are not counted. Years whose map does not match the test (2021,
+2023) and years with no map (2026) show released counts only.
 
 Usage: python3 -I pipeline/07_operational_report.py
 """
@@ -23,6 +26,8 @@ OPS = os.path.join(ROOT, "data", "operational_items.json")
 ITEMS = os.path.join(ROOT, "data", "items.json")
 OUT_MD = os.path.join(ROOT, "reports", "02b-operational-counts.md")
 OUT_JSON = os.path.join(ROOT, "reports", "02b-crosscheck.json")
+CROSSWALK = os.path.join(ROOT, "data", "crosswalk.json")
+STANDARDS = os.path.join(ROOT, "data", "standards.json")
 
 YEARS = [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]
 NO_QNUM_YEARS = (2013, 2014, 2015)
@@ -111,44 +116,64 @@ def main():
                 std_checks.append({"year": y, "standard": s, "released": n, "map_rows": mp.get(s, 0), "ids": ids})
 
     # ---------------------------------------------------------------- counts
+    # Counting key: the Next Generation code; "review" codes keep their own Common Core row.
+    cw = {e["original_code"]: e for e in json.load(open(CROSSWALK))["entries"]}
+    standards = json.load(open(STANDARDS))["standards"]
+    summary = {st["code"]: st["short_description"] for st in standards}
+
+    def row_key(code):
+        e = cw[code]
+        if e["match_type"] == "excluded":
+            return None
+        return e["ngls_code"] if e["ngls_code"] else "review:" + e["short_code"]
+
     scored = defaultdict(Counter)
     released = defaultdict(Counter)
     for r in ops:
-        scored[r["year"]][short(r["standard_original"])] += 1
+        k = row_key(r["standard_original"])
+        if k:
+            scored[r["year"]][k] += 1
     for it in items:
-        released[it["year"]][short(it["standard_original"])] += 1
+        k = row_key(it["standard_original"])
+        if k:
+            released[it["year"]][k] += 1
+    usable = lambda y: y in op_years and y not in flagged
 
-    def counts_table(years, keep):
-        stds = set()
-        for y in years:
-            if y in op_years and y not in flagged:
-                stds |= {s for s in scored[y] if keep(s)}
-            stds |= {s for s in released[y] if keep(s)}
-        head = "| Standard | " + " | ".join(
-            f"{y}{' †' if y in flagged else (' ‡' if y not in op_years else '')}" for y in years) + " |"
-        lines = [head, "|---|" + "---|" * len(years)]
-        for s in sorted(stds, key=sort_key):
+    def count_of(y, k):
+        """Scored where the map is usable, else released: the number in the Total column."""
+        return scored[y].get(k, 0) if usable(y) else released[y].get(k, 0)
+
+    def counts_table(years):
+        rows = [st["code"] for st in standards if st["grade"] == 7]
+        rows += [st["code"] for st in standards if st["grade"] != 7
+                 and any(scored[y].get(st["code"]) or released[y].get(st["code"]) for y in years)]
+        review = sorted({k for y in years for k in list(scored[y]) + list(released[y]) if k.startswith("review:")},
+                        key=lambda k: sort_key(k[7:]))
+        head = "| Standard | Summary | " + " | ".join(
+            f"{y}{' †' if y in flagged else (' ‡' if y not in op_years else '')}" for y in years) + " | Total |"
+        lines = [head, "|---|---|" + "---|" * len(years) + "---|"]
+        for k in rows + review:
             cells = []
             for y in years:
-                rel = released[y].get(s, 0)
-                if y in op_years and y not in flagged:
-                    sc = scored[y].get(s, 0)
+                rel = released[y].get(k, 0)
+                if usable(y):
+                    sc = scored[y].get(k, 0)
                     cells.append("" if sc == 0 and rel == 0 else f"{sc} / {rel}")
                 else:
                     cells.append("" if rel == 0 else f"– / {rel}")
-            lines.append(f"| {s} | " + " | ".join(cells) + " |")
+            total = sum(count_of(y, k) for y in years)
+            if k.startswith("review:"):
+                label, summ = f"{k[7:]} (review)", "Common Core code waiting on review; see reports/03-crosswalk.md"
+            else:
+                label, summ = k, summary[k]
+            lines.append(f"| {label} | {summ} | " + " | ".join(cells) + f" | {total or ''} |")
         tot = []
         for y in years:
-            rel = sum(v for s, v in released[y].items() if keep(s))
-            if y in op_years and y not in flagged:
-                tot.append(f"**{sum(v for s, v in scored[y].items() if keep(s))} / {rel}**")
-            else:
-                tot.append(f"**– / {rel}**")
-        lines.append("| **Total** | " + " | ".join(tot) + " |")
+            rel = sum(released[y].values())
+            tot.append(f"**{sum(scored[y].values())} / {rel}**" if usable(y) else f"**– / {rel}**")
+        lines.append("| **Total** | | " + " | ".join(tot) + f" | **{sum(count_of(y, k) for y in years for k in set(scored[y]) | set(released[y]))}** |")
         return "\n".join(lines)
 
-    ccss_years = [y for y in YEARS if y <= 2022]
-    ngls_years = [y for y in YEARS if y >= 2023]
 
     # ---------------------------------------------------------------- report
     L = []
@@ -248,17 +273,19 @@ def main():
     L.append("## Questions per standard by year\n")
     L.append("Each cell is **scored / released**: questions on the whole test (operational map) and questions released. "
              "Primary standard only; a blank cell means none.\n")
+    L.append("- Every question counts under its Next Generation standard from `data/crosswalk.json` (step 3). Common Core "
+             "codes count under the Next Generation standard they map to directly (for example 7.RP.A.2b under NY-7.RP.2b).")
+    L.append("- Rows marked *(review)* are Common Core codes with no clean Next Generation equivalent. They are counted "
+             "under their own code until a teacher decides; `reports/03-crosswalk.md` lists them.")
     L.append("- † map does not match the test: released count only (– / n).")
     L.append("- ‡ no map published: released count only (– / n).")
-    L.append("- Standards are shown in short form (CCSS.Math.Content.7.NS.A.1d is 7.NS.1d; the 2015 released "
-             "\"7.NS,1,d\" is the same code). This is display only; mapping Common Core to Next Generation is step 3, "
-             "so the two frameworks are in separate tables.")
-    L.append("- Grade 6 codes appear because some Grade 7 questions are mapped to them. (The Grade 3 codes in the 2023 map are not shown, because 2023 scored counts are left out.)\n")
-    L.append("### Common Core codes, 2013-2022\n")
-    L.append(counts_table(ccss_years, lambda s: not s.startswith("NY-")))
-    L.append("")
-    L.append("### Next Generation codes, 2023-2026\n")
-    L.append(counts_table(ngls_years, lambda s: s.startswith("NY-")))
+    L.append("- **Total** adds the scored count for each year with a usable map and the released count for 2021, 2023 "
+             "and 2026.")
+    L.append("- Summary is a one-sentence summary written for this project (`data/standards.json`), not NYSED's wording.")
+    L.append("- All Grade 7 standards are listed, including those with no questions. Grade 6 rows appear because some "
+             "Grade 7 questions are mapped to Grade 6 standards. The six Grade 3 codes in the 2023 map are excluded "
+             "and not counted.\n")
+    L.append(counts_table(YEARS))
     L.append("")
 
     with open(OUT_MD, "w") as f:

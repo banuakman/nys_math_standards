@@ -23,7 +23,7 @@ Data: `data/operational_items.json` (one row per map row, values as printed), bu
 | 2019 | Technical report, Table G11 | 170-172 [159-161] | Question, Type, Points, Standard, Cluster, Subscore | 41 | 34 |
 | 2021 | Technical report, Table B.11 | 56-58 [51-53] | Question, Type, Points, Standard, Cluster, Subscore | 41 | 26 |
 | 2022 | Technical report, Table G11 | 164-166 [153-155] | Question, Type, Points, Standard, Cluster, Subscore | 41 | 31 |
-| 2023 | Technical report, Table G11 | 163-166 [151-154] | Item, Type, Points, Standard, Cluster, Subscore Category | 41 | 31 |
+| 2023 | Technical report, Table G11 | 163-166 [151-154] | Item, Type, Points, Standard, Cluster, Subscore Category | 35 | 31 |
 | 2024 | Technical report, Table G11 | 149-151 [141-143] | Item, Type, Points, Standard, Cluster, Subscore Category | 41 | 31 |
 | 2025 | Technical report, Table G11 | 147-148 [139-140] | Item, Type, Points, Standard, Cluster, Subscore Category | 41 | 31 |
 | 2026 | No technical report published |  |  | – | 42 |
@@ -43,7 +43,7 @@ Question numbers skip in every map, so a map lists the scored questions only, no
 | 2019 | 41 | 34 | yes |
 | 2021 | 41 | 26 | **no**, see below |
 | 2022 | 41 | 31 | yes |
-| 2023 | 41 | 31 | **no**, see below |
+| 2023 | 35 | 31 | **no**, see below |
 | 2024 | 41 | 31 | yes |
 | 2025 | 41 | 31 | yes |
 | 2026 | no map | 42 | released data only |
@@ -117,86 +117,69 @@ Not part of the matching rule; listed for information. In 2023-2025 every 2- and
 
 Each cell is **scored / released**: questions on the whole test (operational map) and questions released. Primary standard only; a blank cell means none.
 
+- Every question counts under its Next Generation standard from `data/crosswalk.json` (step 3). Common Core codes count under the Next Generation standard they map to directly (for example 7.RP.A.2b under NY-7.RP.2b).
+- Rows marked *(review)* are Common Core codes with no clean Next Generation equivalent. They are counted under their own code until a teacher decides; `reports/03-crosswalk.md` lists them.
 - † map does not match the test: released count only (– / n).
 - ‡ no map published: released count only (– / n).
-- Standards are shown in short form (CCSS.Math.Content.7.NS.A.1d is 7.NS.1d; the 2015 released "7.NS,1,d" is the same code). This is display only; mapping Common Core to Next Generation is step 3, so the two frameworks are in separate tables.
-- Grade 6 codes appear because some Grade 7 questions are mapped to them. (The Grade 3 codes in the 2023 map are not shown, because 2023 scored counts are left out.)
+- **Total** adds the scored count for each year with a usable map and the released count for 2021, 2023 and 2026.
+- Summary is a one-sentence summary written for this project (`data/standards.json`), not NYSED's wording.
+- All Grade 7 standards are listed, including those with no questions. Grade 6 rows appear because some Grade 7 questions are mapped to Grade 6 standards. The six Grade 3 codes in the 2023 map are excluded and not counted.
 
-### Common Core codes, 2013-2022
-
-| Standard | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2021 † | 2022 |
-|---|---|---|---|---|---|---|---|---|---|
-| 6.SP.2 |  | 1 / 1 |  |  |  |  |  |  |  |
-| 6.SP.3 |  |  |  |  | 1 / 0 |  |  |  | 1 / 1 |
-| 6.SP.4 | 1 / 0 |  | 1 / 1 |  |  | 1 / 1 |  |  |  |
-| 6.SP.5c |  |  |  |  |  |  | 1 / 1 |  |  |
-| 7.EE.1 | 4 / 1 | 5 / 3 | 6 / 3 | 5 / 2 | 4 / 4 | 3 / 3 | 2 / 2 | – / 1 | 3 / 3 |
-| 7.EE.2 | 3 / 1 | 3 / 3 | 2 / 0 | 3 / 2 | 3 / 3 | 1 / 1 | 1 / 1 | – / 1 | 1 / 0 |
-| 7.EE.3 | 3 / 2 | 3 / 2 | 3 / 2 | 3 / 2 | 4 / 3 | 3 / 2 | 5 / 2 | – / 3 | 4 / 4 |
-| 7.EE.4a | 4 / 2 | 4 / 3 | 3 / 1 | 5 / 4 | 3 / 2 | 2 / 2 | 3 / 3 | – / 1 | 2 / 1 |
-| 7.EE.4b | 2 / 0 | 3 / 2 | 2 / 2 | 2 / 2 | 2 / 2 | 3 / 2 | 2 / 2 | – / 1 | 2 / 1 |
-| 7.G.1 | 2 / 0 | 2 / 1 | 1 / 0 | 2 / 1 | 3 / 3 | 2 / 2 | 1 / 1 | – / 1 | 2 / 1 |
-| 7.G.4 | 3 / 0 | 2 / 1 | 3 / 2 | 2 / 1 | 3 / 2 | 1 / 1 | 1 / 1 | – / 1 |  |
-| 7.NS.1a | 1 / 0 |  | 1 / 1 |  | 1 / 1 | 1 / 1 | 2 / 2 | – / 2 |  |
-| 7.NS.1b | 1 / 0 |  | 1 / 0 |  | 1 / 1 |  |  |  | 1 / 1 |
-| 7.NS.1c |  |  |  | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | – / 1 | 2 / 2 |
-| 7.NS.1d | 1 / 1 | 2 / 1 | 1 / 1 | 1 / 1 |  | 1 / 1 |  |  |  |
-| 7.NS.2a | 2 / 0 | 1 / 0 | 1 / 1 |  | 1 / 1 |  |  |  |  |
-| 7.NS.2b |  |  |  | 1 / 1 |  |  |  |  | 1 / 1 |
-| 7.NS.2c | 1 / 0 |  |  | 2 / 2 | 1 / 1 |  | 1 / 1 |  |  |
-| 7.NS.2d |  | 1 / 1 | 2 / 1 |  | 2 / 2 | 1 / 1 | 1 / 1 | – / 1 | 1 / 0 |
-| 7.NS.3 | 5 / 0 | 5 / 2 | 7 / 6 | 4 / 4 | 5 / 3 | 4 / 4 | 3 / 2 | – / 2 | 3 / 2 |
-| 7.RP.1 | 2 / 2 | 3 / 2 | 3 / 2 | 3 / 2 | 2 / 2 | 2 / 1 | 3 / 3 | – / 2 | 2 / 2 |
-| 7.RP.2 |  |  |  |  | 1 / 1 |  |  |  |  |
-| 7.RP.2a | 1 / 0 | 1 / 1 |  | 3 / 2 | 1 / 1 | 1 / 1 | 1 / 1 | – / 1 |  |
-| 7.RP.2b | 3 / 1 | 2 / 0 | 2 / 2 | 1 / 1 | 1 / 1 | 2 / 1 | 1 / 1 | – / 1 | 3 / 3 |
-| 7.RP.2c |  | 2 / 2 | 1 / 1 | 1 / 1 |  |  | 2 / 2 |  | 1 / 1 |
-| 7.RP.2d | 2 / 1 | 1 / 0 | 1 / 1 |  | 1 / 1 | 1 / 1 |  |  | 1 / 0 |
-| 7.RP.3 | 7 / 3 | 7 / 6 | 8 / 3 | 7 / 5 | 6 / 6 | 4 / 3 | 4 / 3 | – / 3 | 4 / 3 |
-| 7.SP.1 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 0 | 1 / 1 | – / 1 | 1 / 0 |
-| 7.SP.2 | 2 / 0 | 2 / 2 | 1 / 0 | 1 / 1 |  | 1 / 0 | 2 / 1 | – / 1 | 1 / 1 |
-| 7.SP.3 | 1 / 0 | 1 / 1 |  | 1 / 1 | 1 / 1 | 1 / 1 |  |  |  |
-| 7.SP.4 | 1 / 0 | 1 / 0 | 2 / 1 | 1 / 0 | 1 / 1 |  |  |  | 1 / 1 |
-| 7.SP.5 | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 |  |  | 1 / 1 |
-| 7.SP.6 | 3 / 1 | 3 / 2 | 3 / 1 | 2 / 2 | 2 / 2 | 1 / 1 | 2 / 2 | – / 1 | 1 / 0 |
-| 7.SP.7a |  |  |  |  | 1 / 1 |  |  |  |  |
-| 7.SP.7b | 1 / 0 |  | 1 / 1 |  |  | 2 / 2 | 1 / 0 | – / 1 | 1 / 1 |
-| 7.SP.8a |  |  |  | 1 / 1 |  |  |  |  |  |
-| 7.SP.8b |  | 1 / 1 |  |  |  |  |  |  | 1 / 1 |
-| **Total** | **58 / 15** | **58 / 37** | **58 / 34** | **54 / 41** | **54 / 48** | **41 / 34** | **41 / 34** | **– / 26** | **41 / 31** |
-
-### Next Generation codes, 2023-2026
-
-| Standard | 2023 † | 2024 | 2025 | 2026 ‡ |
-|---|---|---|---|---|
-| NY-6.SP.2 |  | 1 / 1 |  |  |
-| NY-6.SP.5a | – / 1 |  | 1 / 1 |  |
-| NY-6.SP.5b |  |  |  | – / 1 |
-| NY-6.SP.5c | – / 1 |  |  |  |
-| NY-6.SP.7 |  |  |  | – / 1 |
-| NY-7.EE.1 | – / 1 | 4 / 3 | 3 / 2 | – / 4 |
-| NY-7.EE.2 | – / 1 | 1 / 1 | 2 / 2 | – / 1 |
-| NY-7.EE.3 | – / 3 | 3 / 1 | 3 / 3 | – / 3 |
-| NY-7.EE.4a | – / 1 | 2 / 2 | 3 / 2 | – / 3 |
-| NY-7.EE.4b | – / 2 | 2 / 2 | 2 / 2 | – / 2 |
-| NY-7.G.1 | – / 1 | 1 / 1 | 1 / 1 | – / 2 |
-| NY-7.NS.1a |  | 1 / 1 | 2 / 1 | – / 1 |
-| NY-7.NS.1b | – / 2 |  | 1 / 1 | – / 1 |
-| NY-7.NS.1c |  | 2 / 1 | 1 / 1 |  |
-| NY-7.NS.1d | – / 1 | 2 / 2 | 1 / 1 |  |
-| NY-7.NS.2a |  |  | 1 / 1 |  |
-| NY-7.NS.2b |  |  |  | – / 1 |
-| NY-7.NS.2c | – / 1 | 1 / 1 | 1 / 1 | – / 3 |
-| NY-7.NS.3 | – / 3 | 4 / 2 | 2 / 1 | – / 3 |
-| NY-7.RP.1 | – / 1 | 3 / 2 | 2 / 2 | – / 2 |
-| NY-7.RP.2a | – / 1 | 1 / 0 | 2 / 2 | – / 2 |
-| NY-7.RP.2b | – / 2 | 2 / 2 | 2 / 1 | – / 2 |
-| NY-7.RP.2c | – / 2 | 2 / 2 | 1 / 1 | – / 2 |
-| NY-7.RP.2d |  |  | 2 / 1 | – / 2 |
-| NY-7.RP.3 | – / 4 | 4 / 4 | 2 / 1 | – / 2 |
-| NY-7.SP.1 |  | 1 / 1 | 1 / 0 | – / 1 |
-| NY-7.SP.3 |  | 1 / 1 | 1 / 1 | – / 1 |
-| NY-7.SP.4 | – / 1 | 1 / 0 | 1 / 0 | – / 1 |
-| NY-7.SP.8a | – / 1 | 2 / 1 | 2 / 1 |  |
-| NY-7.SP.8b | – / 1 |  | 1 / 1 | – / 1 |
-| **Total** | **– / 31** | **41 / 31** | **41 / 31** | **– / 42** |
+| Standard | Summary | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2021 † | 2022 | 2023 † | 2024 | 2025 | 2026 ‡ | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| NY-7.RP.1 | Find unit rates when the ratios involve fractions. | 2 / 2 | 3 / 2 | 3 / 2 | 3 / 2 | 2 / 2 | 2 / 1 | 3 / 3 | – / 2 | 2 / 2 | – / 1 | 3 / 2 | 2 / 2 | – / 2 | 30 |
+| NY-7.RP.2 | Recognize and represent proportional relationships between two quantities. |  |  |  |  | 1 / 1 |  |  |  |  |  |  |  |  | 1 |
+| NY-7.RP.2a | Decide whether two quantities are proportional. | 1 / 0 | 1 / 1 |  | 3 / 2 | 1 / 1 | 1 / 1 | 1 / 1 | – / 1 |  | – / 1 | 1 / 0 | 2 / 2 | – / 2 | 15 |
+| NY-7.RP.2b | Find the constant of proportionality in tables, graphs, equations, diagrams, and words. | 3 / 1 | 2 / 0 | 2 / 2 | 1 / 1 | 1 / 1 | 2 / 1 | 1 / 1 | – / 1 | 3 / 3 | – / 2 | 2 / 2 | 2 / 1 | – / 2 | 24 |
+| NY-7.RP.2c | Write an equation for a proportional relationship. |  | 2 / 2 | 1 / 1 | 1 / 1 |  |  | 2 / 2 |  | 1 / 1 | – / 2 | 2 / 2 | 1 / 1 | – / 2 | 14 |
+| NY-7.RP.2d | Explain what a point on a proportional graph means, especially (0, 0) and (1, r). | 2 / 1 | 1 / 0 | 1 / 1 |  | 1 / 1 | 1 / 1 |  |  | 1 / 0 |  |  | 2 / 1 | – / 2 | 11 |
+| NY-7.RP.3 | Solve multistep ratio and percent problems such as tax, tips, discounts, and percent change. | 7 / 3 | 7 / 6 | 8 / 3 | 7 / 5 | 6 / 6 | 4 / 3 | 4 / 3 | – / 3 | 4 / 3 | – / 4 | 4 / 4 | 2 / 1 | – / 2 | 62 |
+| NY-7.NS.1 | Add and subtract rational numbers and show it on a number line. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.NS.1a | Describe situations where opposite quantities combine to make zero. | 1 / 0 |  | 1 / 1 |  | 1 / 1 | 1 / 1 | 2 / 2 | – / 2 |  |  | 1 / 1 | 2 / 1 | – / 1 | 12 |
+| NY-7.NS.1b | Understand adding rational numbers as distance and direction on a number line. | 1 / 0 |  | 1 / 0 |  | 1 / 1 |  |  |  | 1 / 1 | – / 2 |  | 1 / 1 | – / 1 | 8 |
+| NY-7.NS.1c | Understand subtraction as adding the opposite and distance as absolute value of a difference. |  |  |  | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | – / 1 | 2 / 2 |  | 2 / 1 | 1 / 1 |  | 10 |
+| NY-7.NS.1d | Use properties of operations to add and subtract rational numbers. | 1 / 1 | 2 / 1 | 1 / 1 | 1 / 1 |  | 1 / 1 |  |  |  | – / 1 | 2 / 2 | 1 / 1 |  | 10 |
+| NY-7.NS.2 | Multiply and divide rational numbers. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.NS.2a | Understand the rules for multiplying signed numbers and interpret products in context. | 2 / 0 | 1 / 0 | 1 / 1 |  | 1 / 1 |  |  |  |  |  |  | 1 / 1 |  | 6 |
+| NY-7.NS.2b | Understand dividing integers and where the negative sign can go in a quotient. |  |  |  | 1 / 1 |  |  |  |  | 1 / 1 |  |  |  | – / 1 | 3 |
+| NY-7.NS.2c | Use properties of operations to multiply and divide rational numbers. | 1 / 0 |  |  | 2 / 2 | 1 / 1 |  | 1 / 1 |  |  | – / 1 | 1 / 1 | 1 / 1 | – / 3 | 11 |
+| NY-7.NS.2d | Convert a fraction to a decimal by long division; decimals terminate or repeat. |  | 1 / 1 | 2 / 1 |  | 2 / 2 | 1 / 1 | 1 / 1 | – / 1 | 1 / 0 |  |  |  |  | 9 |
+| NY-7.NS.3 | Solve real-world problems using all four operations with rational numbers. | 5 / 0 | 5 / 2 | 7 / 6 | 4 / 4 | 5 / 3 | 4 / 4 | 3 / 2 | – / 2 | 3 / 2 | – / 3 | 4 / 2 | 2 / 1 | – / 3 | 50 |
+| NY-7.EE.1 | Add, subtract, factor, and expand linear expressions with rational coefficients. | 4 / 1 | 5 / 3 | 6 / 3 | 5 / 2 | 4 / 4 | 3 / 3 | 2 / 2 | – / 1 | 3 / 3 | – / 1 | 4 / 3 | 3 / 2 | – / 4 | 45 |
+| NY-7.EE.2 | Rewrite expressions in different forms to show how quantities are related. | 3 / 1 | 3 / 3 | 2 / 0 | 3 / 2 | 3 / 3 | 1 / 1 | 1 / 1 | – / 1 | 1 / 0 | – / 1 | 1 / 1 | 2 / 2 | – / 1 | 23 |
+| NY-7.EE.3 | Solve multi-step problems with rational numbers in any form and check answers by estimating. | 3 / 2 | 3 / 2 | 3 / 2 | 3 / 2 | 4 / 3 | 3 / 2 | 5 / 2 | – / 3 | 4 / 4 | – / 3 | 3 / 1 | 3 / 3 | – / 3 | 43 |
+| NY-7.EE.4 | Write and solve simple equations and inequalities for word problems. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.EE.4a | Solve word problems with equations like px + q = r and p(x + q) = r. | 4 / 2 | 4 / 3 | 3 / 1 | 5 / 4 | 3 / 2 | 2 / 2 | 3 / 3 | – / 1 | 2 / 1 | – / 1 | 2 / 2 | 3 / 2 | – / 3 | 36 |
+| NY-7.EE.4b | Solve word problems with inequalities like px + q > r and graph the solutions. |  |  |  |  |  |  |  |  |  | – / 2 | 2 / 2 | 2 / 2 | – / 2 | 8 |
+| NY-7.G.1 | Solve scale drawing problems, including actual lengths and areas. | 2 / 0 | 2 / 1 | 1 / 0 | 2 / 1 | 3 / 3 | 2 / 2 | 1 / 1 | – / 1 | 2 / 1 | – / 1 | 1 / 1 | 1 / 1 | – / 2 | 21 |
+| NY-7.G.2 | Draw triangles from given angles or sides and decide if the triangle is unique. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.G.3 | Describe the cross-sections from slicing prisms and pyramids parallel or perpendicular to the base. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.G.4 | Use the area and circumference formulas for circles to solve problems. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.G.5 | Use angle relationships to write and solve equations for an unknown angle. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.G.6 | Solve area, surface area, and volume problems for figures made of triangles, trapezoids, and prisms. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.SP.1 | Make and read box plots, find the interquartile range, and identify outliers. |  |  |  |  |  |  |  |  |  |  | 1 / 1 | 1 / 0 | – / 1 | 3 |
+| NY-7.SP.3 | Judge informally how much two data distributions overlap. |  |  |  |  |  |  |  |  |  |  | 1 / 1 | 1 / 1 | – / 1 | 3 |
+| NY-7.SP.4 | Compare two populations using measures of center and variability. |  |  |  |  |  |  |  |  |  | – / 1 | 1 / 0 | 1 / 0 | – / 1 | 4 |
+| NY-7.SP.8 | Find probabilities of compound events using lists, tables, tree diagrams, and simulation. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.SP.8a | Understand a compound event's probability as the fraction of outcomes where it occurs. |  |  |  | 1 / 1 |  |  |  |  |  | – / 1 | 2 / 1 | 2 / 1 |  | 6 |
+| NY-7.SP.8b | Represent sample spaces for compound events and identify the outcomes in an event. |  | 1 / 1 |  |  |  |  |  |  | 1 / 1 | – / 1 |  | 1 / 1 | – / 1 | 5 |
+| NY-7.SP.8c | Design and use a simulation to estimate compound event frequencies. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-6.SP.2 | Understand that a quantitative data set has a center, spread, and overall shape. |  | 1 / 1 |  |  |  |  |  |  |  |  | 1 / 1 |  |  | 2 |
+| NY-6.SP.3 | Know a measure of center summarizes data in one number and variation describes spread. |  |  |  |  | 1 / 0 |  |  |  | 1 / 1 |  |  |  |  | 2 |
+| NY-6.SP.5a | Report the number of observations in a data set. |  |  |  |  |  |  |  |  |  | – / 1 |  | 1 / 1 |  | 2 |
+| NY-6.SP.5b | Describe what was measured, how it was measured, and its units. |  |  |  |  |  |  |  |  |  |  |  |  | – / 1 | 1 |
+| NY-6.SP.5c | Find range and measures of center and describe patterns and unusual values. |  |  |  |  |  |  |  |  |  | – / 1 |  |  |  | 1 |
+| NY-6.SP.7 | Estimate a simple event's probability from long-run relative frequency, and predict frequencies. |  |  |  |  |  |  |  |  |  |  |  |  | – / 1 | 1 |
+| 6.SP.4 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 |  | 1 / 1 |  |  | 1 / 1 |  |  |  |  |  |  |  | 3 |
+| 6.SP.5c (review) | Common Core code waiting on review; see reports/03-crosswalk.md |  |  |  |  |  |  | 1 / 1 |  |  |  |  |  |  | 1 |
+| 7.EE.4b (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 2 / 0 | 3 / 2 | 2 / 2 | 2 / 2 | 2 / 2 | 3 / 2 | 2 / 2 | – / 1 | 2 / 1 |  |  |  |  | 19 |
+| 7.G.4 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 3 / 0 | 2 / 1 | 3 / 2 | 2 / 1 | 3 / 2 | 1 / 1 | 1 / 1 | – / 1 |  |  |  |  |  | 16 |
+| 7.SP.1 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 0 | 1 / 1 | – / 1 | 1 / 0 |  |  |  |  | 9 |
+| 7.SP.2 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 2 / 0 | 2 / 2 | 1 / 0 | 1 / 1 |  | 1 / 0 | 2 / 1 | – / 1 | 1 / 1 |  |  |  |  | 11 |
+| 7.SP.3 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 1 |  | 1 / 1 | 1 / 1 | 1 / 1 |  |  |  |  |  |  |  | 5 |
+| 7.SP.4 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 0 | 2 / 1 | 1 / 0 | 1 / 1 |  |  |  | 1 / 1 |  |  |  |  | 7 |
+| 7.SP.5 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 |  |  | 1 / 1 |  |  |  |  | 7 |
+| 7.SP.6 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 3 / 1 | 3 / 2 | 3 / 1 | 2 / 2 | 2 / 2 | 1 / 1 | 2 / 2 | – / 1 | 1 / 0 |  |  |  |  | 18 |
+| 7.SP.7a (review) | Common Core code waiting on review; see reports/03-crosswalk.md |  |  |  |  | 1 / 1 |  |  |  |  |  |  |  |  | 1 |
+| 7.SP.7b (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 |  | 1 / 1 |  |  | 2 / 2 | 1 / 0 | – / 1 | 1 / 1 |  |  |  |  | 7 |
+| **Total** | | **58 / 15** | **58 / 37** | **58 / 34** | **54 / 41** | **54 / 48** | **41 / 34** | **41 / 34** | **– / 26** | **41 / 31** | **– / 31** | **41 / 31** | **41 / 31** | **– / 42** | **586** |
