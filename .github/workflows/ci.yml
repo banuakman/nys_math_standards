@@ -30,5 +30,8 @@ jobs:
       - name: Validate data/operational_items.json
         run: python -I pipeline/validate_operational.py
 
+      - name: Validate standards, crosswalk and Next Generation fields
+        run: python -I pipeline/validate_crosswalk.py
+
       - name: Check every JSON file in data/ parses
         run: python -I pipeline/check_json.py

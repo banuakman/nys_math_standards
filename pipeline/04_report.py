@@ -126,10 +126,12 @@ w("9. **2015 item 144070151_2** prints its ID line as `144070151_2 1`; the trail
 
 w("## 2021 repeats\n")
 rep = log["repeats_2021"]
-linked = [e for e in rep if e["repeat_of"]]
-w(f"**{len(linked)} of 26** 2021 questions are linked with `repeat_of` (decision 7). Every one links to a 2019 "
-  "released question. Each link needs the same key, the same standard (compared on the code itself, e.g. "
-  "`7.EE.B.4a`) and matching question text from the PDF text layer.\n")
+linked = [e for e in rep if e["repeat_of"] and not e.get("linked_by")]
+visual = [e for e in rep if e.get("linked_by") == "visual comparison"]
+w(f"**{len(linked) + len(visual)} of 26** 2021 questions are linked with `repeat_of` (decision 7). Every one links "
+  "to a 2019 released question. Each link needs the same key and the same standard (compared on the code itself, "
+  f"e.g. `7.EE.B.4a`). {len(linked)} were linked by matching question text from the PDF text layer and "
+  f"{len(visual)} by visual comparison of the rendered pages (step 3).\n")
 w("\"Matching text\" means one of two things. Either the two texts are identical once case, spaces and punctuation "
   "are removed, or the whole of one appears unbroken inside the other. The second case covers a stray line from the "
   "neighbouring question that the page cut picked up. Texts under 80 characters never count, because math printed as "
@@ -139,13 +141,21 @@ for e in linked:
     c = next(c for c in e["candidates"] if c["id"] == e["repeat_of"])
     w(f"| `{e['id']}` | `{e['repeat_of']}` (page {c['page']}) | {'identical' if c['text_exact_match'] else 'contained'} | {c['text_similarity']} |")
 w("")
-w("**Not linked, worth a look by hand.** These 2021 questions share a key and a standard with an earlier released "
-  "question, but the text could not be compared or did not match. The usual reason is that one of the pages has no "
-  "text layer: 2021 pages 9 and 11, and every question page in 2016 and 2018. The audit's guess that 2021 Q1–3 and "
-  "Q7–8 repeat 2019 Q1–3 and Q9–10 falls here. All of those pages are image-only, so I left them unlinked.\n")
-w("| 2021 record | Earlier records with the same key and standard | Why not linked |\n|---|---|---|")
+w("**Linked by visual comparison (step 3).** The text layer could not confirm these: the page is image-only, or the "
+  "stem is under 80 characters. Both pages of each pair were rendered and compared by eye; each pair has the same "
+  "wording, numbers, figure and answer choices. Each record's notes say the link was made by visual comparison.\n")
+w("| 2021 record (page) | Linked to (page) |\n|---|---|")
+for e in visual:
+    w(f"| `{e['id']}` ({e['pages'][0]}) | `{e['repeat_of']}` ({e['pages'][1]}) |")
+w("")
+w("**Not linked.** These 2021 questions share a key and a standard with an earlier released 2019 question, but "
+  "the pages show different questions, so they stay unlinked.\n")
+w("| 2021 record | Earlier record with the same key and standard | Why not linked |\n|---|---|---|")
 for e in rep:
     if e["repeat_of"]:
+        continue
+    if e.get("visual_check"):
+        w(f"| `{e['id']}` | {', '.join('`' + c['id'] + '`' for c in e['candidates'] if c['id'].startswith('grade-7-2019'))} | compared by eye in step 3: {e['visual_check']} |")
         continue
     cands = [c for c in e["candidates"] if c["id"].startswith("grade-7-2019") or c["text_available"]]
     if not cands:
@@ -159,7 +169,10 @@ for e in rep:
         elif e["text_available"] and c["text_available"]:
             why.append(f"{c['id'].split('-')[3]}: " + (f"text identical but under 80 characters, too generic to match on" if c['text_similarity'] == 1.0 and min(c['text_length']) < 80 else f"text {'under 80 characters' if min(c['text_length']) < 80 else 'differs'} (similarity {c['text_similarity']})"))
     w(f"| `{e['id']}` | {', '.join('`' + c['id'] + '`' for c in cands)} | {'; '.join(sorted(set(why)))} |")
-w("\nThe same key and standard alone never sets `repeat_of`. Linking any of these needs a person to compare the pages.\n")
+w("\nThe same key and standard alone never sets `repeat_of`. Earlier candidates from 2013-2018 (in "
+  "`reports/02-extract-log.json`) were not linked. The ones step 3 looked at (2013 items 134070003_1 and "
+  "124070006_3, 2014 item 134070054_4, 2017 Q14 and Q15, 2019 Q35) are different questions. The 2016 and 2018 "
+  "candidates were not compared.\n")
 
 w("## Spot-check sheet\n")
 w(f"Five records per year, picked at random (seed {SEED}, so a rerun picks the same ones). Open the PDF at the page "

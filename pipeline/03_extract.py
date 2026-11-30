@@ -455,6 +455,24 @@ def short_code(code):
     return c
 
 
+# 2021 repeats confirmed by a person comparing rendered page images (step 3, 2026-11-30). The text layer
+# cannot confirm these (image-only pages or stems under 80 characters). Each pair was checked for the same
+# wording, numbers, figure and answer choices; pages are released-PDF page numbers (2021 -> 2019).
+VISUAL_REPEATS = {
+    "grade-7-2021-q1": ("grade-7-2019-q1", 9, 8),
+    "grade-7-2021-q2": ("grade-7-2019-q2", 9, 8),
+    "grade-7-2021-q3": ("grade-7-2019-q3", 9, 8),
+    "grade-7-2021-q7": ("grade-7-2019-q9", 11, 10),
+    "grade-7-2021-q8": ("grade-7-2019-q10", 12, 10),
+    "grade-7-2021-q16": ("grade-7-2019-q20", 16, 13),
+    "grade-7-2021-q21": ("grade-7-2019-q28", 19, 14),
+}
+# Compared visually and found to be different questions: left unlinked.
+VISUAL_NOT_REPEATS = {
+    "grade-7-2021-q14": "a sofa discount and sales-tax question; 2019 Q3 is a lunch tip question (2021 page 15, 2019 page 8)",
+}
+
+
 def check_2021_repeats(records, files):
     by_year = {}
     for r in records:
@@ -493,6 +511,17 @@ def check_2021_repeats(records, files):
             r["notes"].append(f'Same key and standard as {exact[0]["id"]}, and the question text is {how} (decision 7).')
         elif len(exact) > 1:
             entry["problem"] = "more than one exact match; repeat_of left null"
+        if entry["repeat_of"] is None and r["id"] in VISUAL_REPEATS:
+            target, p21, p_earlier = VISUAL_REPEATS[r["id"]]
+            assert any(c["id"] == target for c in entry["candidates"]), (r["id"], target)
+            r["repeat_of"] = entry["repeat_of"] = target
+            entry["linked_by"] = "visual comparison"
+            entry["pages"] = [p21, p_earlier]
+            r["notes"].append(f"Same key and standard as {target}; the link was made by visual comparison of the "
+                              f"rendered pages (2021 page {p21}, 2019 page {p_earlier}): same wording, numbers, "
+                              "figure and answer choices (decision 7).")
+        elif r["id"] in VISUAL_NOT_REPEATS:
+            entry["visual_check"] = "different question: " + VISUAL_NOT_REPEATS[r["id"]]
         log.append(entry)
     return log
 
