@@ -1,10 +1,11 @@
 # NYS Math Question Bank
 
-A tool that lets a math teacher pick a New York State math learning standard and
-see the released state test questions that have been asked on it over the years,
-with each question's details and a link to that year's test PDF on the NYSED
-site. It currently covers the Grade 7 test only. This project is not affiliated
-with or endorsed by the New York State Education Department (NYSED).
+A tool that lets secondary education math teachers pick a New York State math
+learning standard and see the released state test questions that have been asked
+on it over the years, with each question's details and a link to that year's test
+PDF on the NYSED site. It currently covers the Grade 7 test only. This project is
+not affiliated with or endorsed by the New York State Education Department
+(NYSED).
 
 ## Checks
 
