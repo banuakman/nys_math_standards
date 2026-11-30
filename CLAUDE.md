@@ -67,6 +67,12 @@ though the domain is nysedregents.org.
 16. Scope: Grade 7 is the MVP. The app will later cover Grades 6-8 and the
     Regents courses (Algebra I, Geometry, Algebra II). Build nothing for the
     other courses until asked; only keep the schema ready (decision 13).
+17. Full-test counts (step 2b): the operational item maps come from the yearly
+    Grades 3-8 technical reports (2016-2025, data/raw/technical-reports/, downloaded
+    by hand because www.nysed.gov is unreachable from the pipeline) and the 2013-2015
+    item maps. There is no 2026 report yet. The 2021 and 2023 maps do not match
+    their tests: they are extracted as printed with map_matches_test false, and
+    the counts report shows released counts only for those years.
 
 ## What an early look at the PDFs showed (verify, do not assume)
 Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
@@ -117,5 +123,6 @@ Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
 /data/items.json      one record per released question
 /data/standards.json  Grade 7 standards reference
 /data/crosswalk.json  Common Core to Next Generation mapping
+/data/operational_items.json  one record per operational item-map row (full test)
 /reports         audit and validation reports (Markdown)
 /web             Next.js app
