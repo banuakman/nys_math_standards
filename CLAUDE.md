@@ -115,6 +115,10 @@ Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
 - Keep raw PDFs out of git (data/raw/ is gitignored). Commit the manifest,
   the extracted data and the reports.
 - Python for the data pipeline, TypeScript for the site.
+- Describe the user generically, as "a secondary education math teacher" or
+  "the teacher", in code, docs, data, commits and PR descriptions. The teacher may
+  appear by name as a reviewer or contributor, but never describe them as a
+  client or as the person this was built for.
 
 ## Repo layout
 /pipeline        Python scripts (download, audit, extract, validate)
