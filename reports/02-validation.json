@@ -1,0 +1,124 @@
+{
+ "passed": true,
+ "records": 435,
+ "checks": {
+  "Row count per year equals the audit": {
+   "passed": true,
+   "failures": [],
+   "detail": [
+    {
+     "year": 2013,
+     "records": 15,
+     "expected": 15
+    },
+    {
+     "year": 2014,
+     "records": 37,
+     "expected": 37
+    },
+    {
+     "year": 2015,
+     "records": 34,
+     "expected": 34
+    },
+    {
+     "year": 2016,
+     "records": 41,
+     "expected": 41
+    },
+    {
+     "year": 2017,
+     "records": 48,
+     "expected": 48
+    },
+    {
+     "year": 2018,
+     "records": 34,
+     "expected": 34
+    },
+    {
+     "year": 2019,
+     "records": 34,
+     "expected": 34
+    },
+    {
+     "year": 2021,
+     "records": 26,
+     "expected": 26
+    },
+    {
+     "year": 2022,
+     "records": 31,
+     "expected": 31
+    },
+    {
+     "year": 2023,
+     "records": 31,
+     "expected": 31
+    },
+    {
+     "year": 2024,
+     "records": 31,
+     "expected": 31
+    },
+    {
+     "year": 2025,
+     "records": 31,
+     "expected": 31
+    },
+    {
+     "year": 2026,
+     "records": 42,
+     "expected": 42
+    }
+   ]
+  },
+  "Question numbers equal the audit's list (2016-2026); 2013-2015 use item IDs": {
+   "passed": true,
+   "failures": [],
+   "detail": null
+  },
+  "No duplicate ids; ids follow the course-year-question pattern": {
+   "passed": true,
+   "failures": [],
+   "detail": null
+  },
+  "Every standard code matches a known pattern for its framework": {
+   "passed": true,
+   "failures": [],
+   "detail": {
+    "CCSS_full": "^CCSS\\.Math\\.Content\\.[678]\\.(?:RP|NS|EE|G|SP)\\.[A-D]\\.\\d{1,2}[a-d]?$",
+    "CCSS_short_dots": "^[678]\\.(?:RP|NS|EE|G|SP)\\.\\d{1,2}[a-d]?$",
+    "CCSS_short_commas": "^[678]\\.(?:RP|NS|EE|G|SP),\\d{1,2}(?:,[a-d])?$",
+    "NGLS": "^NGLS\\.Math\\.Content\\.NY-[678]\\.(?:RP|NS|EE|G|SP)\\.\\d{1,2}[a-d]?$"
+   }
+  },
+  "p_value is between 0 and 1 or null": {
+   "passed": true,
+   "failures": [],
+   "detail": null
+  },
+  "Constructed response: p_value equals average_points_earned / points within rounding": {
+   "passed": true,
+   "failures": [],
+   "detail": {
+    "records_checked": 88
+   }
+  },
+  "points is 1 for multiple choice; keys are A-D for multiple choice and null otherwise": {
+   "passed": true,
+   "failures": [],
+   "detail": null
+  },
+  "Schema, course fields, provenance and repeat links are well formed": {
+   "passed": true,
+   "failures": [],
+   "detail": null
+  },
+  "Multi-line cells (wrapped codes, two secondary codes, wrapped names) parse correctly": {
+   "passed": true,
+   "failures": [],
+   "detail": null
+  }
+ }
+}
