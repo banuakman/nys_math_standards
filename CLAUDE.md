@@ -49,11 +49,24 @@ though the domain is nysedregents.org.
 12. Educator guides are dropped for version 1. They stay in the manifest; the
     six 2021-2026 guides on www.nysed.gov remain marked as not downloaded.
 13. Schema for step 2: question_number is nullable; records add item_id,
-    released_pdf_page, repeat_of and p_value_printed.
+    released_pdf_page, repeat_of, p_value_printed and p_value_calculated.
+    Every record also carries course ("grade-7"), exam_type ("grades-3-8")
+    and administration ("spring", or the month when the PDF gives one).
+    The course is part of the id so ids stay unique across courses, e.g.
+    grade-7-2024-q42 and grade-7-2013-item-124070017_3.
 14. Validation: ids for 2013-2015 are built from the item ID. The check that
     question numbers equal the audit's list applies to 2016-2026 only. For
     2013-2015, check the record count against the audit's released-question
-    counts (2013: 15, 2014: 36, 2015: 34).
+    counts (2013: 15, 2014: 37, 2015: 34). The audit counted 36 for 2014;
+    the 37th question (item 134070503, released PDF pages 88-89) prints its
+    standard as "Measured 7.NS.2d" without "CCLS:", so the audit missed it.
+15. 2015 constructed-response p_value is calculated as Statewide Average
+    Points Earned divided by points possible (NYSED's own definition in the
+    later maps), with p_value_calculated true. p_value_calculated is false on
+    every other record. average_points_earned stays as printed.
+16. Scope: Grade 7 is the MVP. The app will later cover Grades 6-8 and the
+    Regents courses (Algebra I, Geometry, Algebra II). Build nothing for the
+    other courses until asked; only keep the schema ready (decision 13).
 
 ## What an early look at the PDFs showed (verify, do not assume)
 Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
