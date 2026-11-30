@@ -200,7 +200,11 @@ def main():
     L.append("- **2023 (Table G11, PDF pages 163-166).** Rows 33-38 carry Grade 3 Common Core codes "
              "(CCSS.Math.Content.3.OA.A.1, 3.NF.A.2b, 3.MD.C.7d, 3.MD.A.2, 3.G.A.2, 3.OA.D.8). The Grade 7 standards that the "
              "released 2023 map gives for Q33-38 appear on rows 39-44 here, so Session 2 looks shifted by six rows. "
-             "Constructed-response points also differ from the released map.\n")
+             "Constructed-response points also differ from the released map. "
+             "Checked by eye on 2026-11-30: PDF pages 163-166 were rendered as images and all 41 extracted rows match "
+             "the printed table, including the Grade 3 rows, the shift and the three rows rebuilt from the text layer "
+             "(Q6, Q30, Q46). The error is in NYSED's PDF, not in the extraction, so 2023 stays on released counts "
+             "and no row was corrected.\n")
 
     L.append("## Cross-check against data/items.json\n")
     L.append("Rule: every released question should have a map row with the same year, question number and standard "
