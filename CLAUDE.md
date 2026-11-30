@@ -1,14 +1,14 @@
 # NYS Math Question Bank
 
 ## What this is
-A tool for a secondary education math teacher. The teacher picks a New York
-State math learning standard and sees every released state test question that
-has been asked on that standard over the years. The pilot covers Grade 7 only.
+A tool for secondary education math teachers. They pick a New York State
+math learning standard and see every released state test question that has
+been asked on that standard over the years. The pilot covers Grade 7 only.
 
 Version 1 (this build): a list of matching questions with their metadata and a
 link to that year's test PDF. No question text or images yet.
-Version 2 (later, not in scope now): show each question as an image, let the
-teacher select questions, and export a worksheet PDF for the class.
+Version 2 (later, not in scope now): show each question as an image, let
+teachers select questions, and export a worksheet PDF for their class.
 
 ## Sources
 - Released questions, NYS Grades 3-8 Mathematics Tests (index page):
@@ -115,6 +115,12 @@ Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
 - Keep raw PDFs out of git (data/raw/ is gitignored). Commit the manifest,
   the extracted data and the reports.
 - Python for the data pipeline, TypeScript for the site.
+- Describe the audience generically as "secondary education math teachers"
+  in code, docs, data, commits and PR descriptions. Use the singular ("a
+  teacher", "the teacher") only for a specific review task, such as the review
+  list in decision 2. A teacher may appear by name as a reviewer or
+  contributor, but is never described as a client or as the person this was
+  built for.
 
 ## Repo layout
 /pipeline        Python scripts (download, audit, extract, validate)
