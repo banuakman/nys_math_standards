@@ -1,0 +1,375 @@
+{
+ "mismatches": [
+  {
+   "id": "grade-7-2023-q33",
+   "year": 2023,
+   "question_number": 33,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.RP.1",
+   "map_standard": "CCSS.Math.Content.3.OA.A.1",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q34",
+   "year": 2023,
+   "question_number": 34,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.SP.8a",
+   "map_standard": "CCSS.Math.Content.3.NF.A.2b",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q35",
+   "year": 2023,
+   "question_number": 35,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.EE.3",
+   "map_standard": "CCSS.Math.Content.3.MD.C.7d",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q36",
+   "year": 2023,
+   "question_number": 36,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.NS.1b",
+   "map_standard": "CCSS.Math.Content.3.MD.A.2",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q37",
+   "year": 2023,
+   "question_number": 37,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.EE.4b",
+   "map_standard": "CCSS.Math.Content.3.G.A.2",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q38",
+   "year": 2023,
+   "question_number": 38,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.RP.3",
+   "map_standard": "CCSS.Math.Content.3.OA.D.8",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q39",
+   "year": 2023,
+   "question_number": 39,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.RP.2b",
+   "map_standard": "NGLS.Math.Content.NY-7.RP.1",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q40",
+   "year": 2023,
+   "question_number": 40,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.NS.3",
+   "map_standard": "NGLS.Math.Content.NY-7.SP.8a",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q41",
+   "year": 2023,
+   "question_number": 41,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.EE.1",
+   "map_standard": "NGLS.Math.Content.NY-7.EE.3",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q42",
+   "year": 2023,
+   "question_number": 42,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.RP.2c",
+   "map_standard": "NGLS.Math.Content.NY-7.NS.1b",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q44",
+   "year": 2023,
+   "question_number": 44,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.SP.8b",
+   "map_standard": "NGLS.Math.Content.NY-7.RP.3",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q45",
+   "year": 2023,
+   "question_number": 45,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.G.1",
+   "map_standard": "NGLS.Math.Content.NY-7.RP.2b",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q46",
+   "year": 2023,
+   "question_number": 46,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.NS.1b",
+   "map_standard": "NGLS.Math.Content.NY-7.NS.3",
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q47",
+   "year": 2023,
+   "question_number": 47,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.EE.3",
+   "map_standard": "NGLS.Math.Content.NY-7.EE.1",
+   "map_page": 166
+  },
+  {
+   "id": "grade-7-2023-q48",
+   "year": 2023,
+   "question_number": 48,
+   "problem": "standard differs",
+   "released_standard": "NGLS.Math.Content.NY-7.RP.3",
+   "map_standard": "NGLS.Math.Content.NY-7.RP.2c",
+   "map_page": 166
+  }
+ ],
+ "standard_checks_2013_2015": [],
+ "other_differences": [
+  {
+   "id": "grade-7-2023-q42",
+   "year": 2023,
+   "question_number": 42,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q43",
+   "year": 2023,
+   "question_number": 43,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q44",
+   "year": 2023,
+   "question_number": 44,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q45",
+   "year": 2023,
+   "question_number": 45,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q46",
+   "year": 2023,
+   "question_number": 46,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 165
+  },
+  {
+   "id": "grade-7-2023-q47",
+   "year": 2023,
+   "question_number": 47,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 166
+  },
+  {
+   "id": "grade-7-2023-q48",
+   "year": 2023,
+   "question_number": 48,
+   "differences": [
+    "points 3 vs map 2"
+   ],
+   "map_page": 166
+  },
+  {
+   "id": "grade-7-2024-q42",
+   "year": 2024,
+   "question_number": 42,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2024-q43",
+   "year": 2024,
+   "question_number": 43,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2024-q44",
+   "year": 2024,
+   "question_number": 44,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2024-q45",
+   "year": 2024,
+   "question_number": 45,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2024-q46",
+   "year": 2024,
+   "question_number": 46,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2024-q47",
+   "year": 2024,
+   "question_number": 47,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2024-q48",
+   "year": 2024,
+   "question_number": 48,
+   "differences": [
+    "points 3 vs map 2"
+   ],
+   "map_page": 151
+  },
+  {
+   "id": "grade-7-2025-q42",
+   "year": 2025,
+   "question_number": 42,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 148
+  },
+  {
+   "id": "grade-7-2025-q43",
+   "year": 2025,
+   "question_number": 43,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 148
+  },
+  {
+   "id": "grade-7-2025-q44",
+   "year": 2025,
+   "question_number": 44,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 148
+  },
+  {
+   "id": "grade-7-2025-q45",
+   "year": 2025,
+   "question_number": 45,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 148
+  },
+  {
+   "id": "grade-7-2025-q46",
+   "year": 2025,
+   "question_number": 46,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 148
+  },
+  {
+   "id": "grade-7-2025-q47",
+   "year": 2025,
+   "question_number": 47,
+   "differences": [
+    "points 2 vs map 1"
+   ],
+   "map_page": 148
+  },
+  {
+   "id": "grade-7-2025-q48",
+   "year": 2025,
+   "question_number": 48,
+   "differences": [
+    "points 3 vs map 2"
+   ],
+   "map_page": 148
+  }
+ ],
+ "not_checkable": [
+  "grade-7-2026-q1",
+  "grade-7-2026-q2",
+  "grade-7-2026-q3",
+  "grade-7-2026-q4",
+  "grade-7-2026-q5",
+  "grade-7-2026-q6",
+  "grade-7-2026-q7",
+  "grade-7-2026-q8",
+  "grade-7-2026-q10",
+  "grade-7-2026-q11",
+  "grade-7-2026-q12",
+  "grade-7-2026-q13",
+  "grade-7-2026-q14",
+  "grade-7-2026-q15",
+  "grade-7-2026-q17",
+  "grade-7-2026-q18",
+  "grade-7-2026-q19",
+  "grade-7-2026-q20",
+  "grade-7-2026-q21",
+  "grade-7-2026-q22",
+  "grade-7-2026-q23",
+  "grade-7-2026-q25",
+  "grade-7-2026-q26",
+  "grade-7-2026-q27",
+  "grade-7-2026-q29",
+  "grade-7-2026-q30",
+  "grade-7-2026-q31",
+  "grade-7-2026-q32",
+  "grade-7-2026-q33",
+  "grade-7-2026-q34",
+  "grade-7-2026-q35",
+  "grade-7-2026-q36",
+  "grade-7-2026-q37",
+  "grade-7-2026-q38",
+  "grade-7-2026-q40",
+  "grade-7-2026-q41",
+  "grade-7-2026-q43",
+  "grade-7-2026-q44",
+  "grade-7-2026-q45",
+  "grade-7-2026-q46",
+  "grade-7-2026-q47",
+  "grade-7-2026-q48"
+ ]
+}
