@@ -1,0 +1,872 @@
+{
+ "administration_sentences": {
+  "2013": "administered the first ELA/Literacy and Mathematics Common Core tests in April 2013",
+  "2014": "administered the ELA/Literacy and Mathematics Common Core tests in April 2014",
+  "2015": "administered the ELA/Literacy and Mathematics Common Core tests in April 2015",
+  "2016": "administered the Mathematics Common Core Tests in April 2016",
+  "2017": "administered the Mathematics Common Core Tests in May 2017",
+  "2018": "administered the Mathematics Tests in May 2018",
+  "2019": "administered the Mathematics Tests in May 2019",
+  "2021": "administered the Mathematics Tests in May 2021",
+  "2022": "administered the Mathematics Tests in May 2022",
+  "2023": "administered the Mathematics Tests in May 2023",
+  "2024": "administered the Mathematics Tests in May 2024",
+  "2025": "administered the Mathematics Tests in Spring 2025",
+  "2026": "cover: Spring 2026 RELEASED QUESTIONS"
+ },
+ "repeats_2021": [
+  {
+   "id": "grade-7-2021-q1",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.EE.B.4a",
+   "text_available": false,
+   "candidates": [
+    {
+     "id": "grade-7-2013-item-134070003_1",
+     "page": 13,
+     "text_available": true,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      242
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2016-q11",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2016-q44",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2017-q15",
+     "page": 13,
+     "text_available": true,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      220
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2018-q3",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q1",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q2",
+   "key": "B",
+   "standard": "CCSS.Math.Content.7.NS.A.2d",
+   "text_available": false,
+   "candidates": [
+    {
+     "id": "grade-7-2017-q14",
+     "page": 13,
+     "text_available": true,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      115
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2018-q1",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q2",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q3",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.RP.A.3",
+   "text_available": false,
+   "candidates": [
+    {
+     "id": "grade-7-2014-item-134070054_4",
+     "page": 54,
+     "text_available": true,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      175
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2018-q26",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q3",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q13",
+     "page": 11,
+     "text_available": true,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      278
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q4",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.G.B.4",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q4",
+     "page": 9,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      637,
+      637
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q4"
+  },
+  {
+   "id": "grade-7-2021-q5",
+   "key": "C",
+   "standard": "CCSS.Math.Content.7.RP.A.1",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2016-q43",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      107,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2018-q36",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      107,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q5",
+     "page": 9,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      107,
+      107
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q5"
+  },
+  {
+   "id": "grade-7-2021-q6",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.NS.A.3",
+   "text_available": false,
+   "candidates": [
+    {
+     "id": "grade-7-2016-q15",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2016-q38",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q7",
+   "key": "C",
+   "standard": "CCSS.Math.Content.7.RP.A.2b",
+   "text_available": false,
+   "candidates": [
+    {
+     "id": "grade-7-2013-item-124070006_3",
+     "page": 19,
+     "text_available": true,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      267
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2016-q41",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q9",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      0,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q8",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.NS.A.1a",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q10",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      178,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q9",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.EE.B.3",
+   "text_available": true,
+   "candidates": [],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q10",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.RP.A.3",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2018-q26",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      278,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q3",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      278,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q13",
+     "page": 11,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      278,
+      278
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q13"
+  },
+  {
+   "id": "grade-7-2021-q11",
+   "key": "C",
+   "standard": "CCSS.Math.Content.7.EE.A.2",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2016-q34",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      357,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q14",
+     "page": 11,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      357,
+      357
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q14"
+  },
+  {
+   "id": "grade-7-2021-q12",
+   "key": "B",
+   "standard": "CCSS.Math.Content.7.NS.A.3",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2018-q7",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      169,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q15",
+     "page": 12,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      169,
+      169
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q15"
+  },
+  {
+   "id": "grade-7-2021-q13",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.RP.A.1",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q16",
+     "page": 12,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      181,
+      181
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q16"
+  },
+  {
+   "id": "grade-7-2021-q14",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.RP.A.3",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2018-q26",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      301,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q3",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      301,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q15",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.RP.A.2a",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2016-q39",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      83,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2017-q3",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      83,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q19",
+     "page": 13,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": true,
+     "text_length": [
+      83,
+      83
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q19"
+  },
+  {
+   "id": "grade-7-2021-q16",
+   "key": "C",
+   "standard": "CCSS.Math.Content.7.EE.A.1",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2018-q10",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      33,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q20",
+     "page": 13,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": false,
+     "text_length": [
+      33,
+      33
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q35",
+     "page": 22,
+     "text_available": true,
+     "text_similarity": 1.0,
+     "text_exact_match": false,
+     "text_length": [
+      33,
+      33
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q17",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.SP.C.7b",
+   "text_available": true,
+   "candidates": [],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q18",
+   "key": "A",
+   "standard": "CCSS.Math.Content.7.EE.B.3",
+   "text_available": true,
+   "candidates": [],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q19",
+   "key": "B",
+   "standard": "CCSS.Math.Content.7.SP.A.2",
+   "text_available": true,
+   "candidates": [],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q20",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.G.A.1",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2017-q19",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      202,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2018-q40",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      202,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q27",
+     "page": 14,
+     "text_available": true,
+     "text_similarity": 0.927,
+     "text_exact_match": false,
+     "text_length": [
+      202,
+      234
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q27"
+  },
+  {
+   "id": "grade-7-2021-q21",
+   "key": "C",
+   "standard": "CCSS.Math.Content.7.NS.A.1c",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q28",
+     "page": 14,
+     "text_available": true,
+     "text_similarity": 0.818,
+     "text_exact_match": false,
+     "text_length": [
+      52,
+      36
+     ],
+     "text_contained": false,
+     "text_match": false
+    }
+   ],
+   "repeat_of": null
+  },
+  {
+   "id": "grade-7-2021-q22",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.EE.B.4b",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q29",
+     "page": 15,
+     "text_available": true,
+     "text_similarity": 0.808,
+     "text_exact_match": false,
+     "text_length": [
+      147,
+      217
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q29"
+  },
+  {
+   "id": "grade-7-2021-q23",
+   "key": "B",
+   "standard": "CCSS.Math.Content.7.SP.A.1",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q30",
+     "page": 15,
+     "text_available": true,
+     "text_similarity": 0.917,
+     "text_exact_match": false,
+     "text_length": [
+      468,
+      396
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q30"
+  },
+  {
+   "id": "grade-7-2021-q24",
+   "key": "D",
+   "standard": "CCSS.Math.Content.7.SP.C.6",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2019-q31",
+     "page": 16,
+     "text_available": true,
+     "text_similarity": 0.946,
+     "text_exact_match": false,
+     "text_length": [
+      348,
+      388
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q31"
+  },
+  {
+   "id": "grade-7-2021-q25",
+   "key": "B",
+   "standard": "CCSS.Math.Content.7.NS.A.1a",
+   "text_available": true,
+   "candidates": [
+    {
+     "id": "grade-7-2017-q25",
+     "page": null,
+     "text_available": false,
+     "text_similarity": null,
+     "text_exact_match": false,
+     "text_length": [
+      341,
+      0
+     ],
+     "text_contained": false,
+     "text_match": false
+    },
+    {
+     "id": "grade-7-2019-q32",
+     "page": 16,
+     "text_available": true,
+     "text_similarity": 0.967,
+     "text_exact_match": false,
+     "text_length": [
+      341,
+      319
+     ],
+     "text_contained": true,
+     "text_match": true
+    }
+   ],
+   "repeat_of": "grade-7-2019-q32"
+  },
+  {
+   "id": "grade-7-2021-q26",
+   "key": "B",
+   "standard": "CCSS.Math.Content.7.EE.B.3",
+   "text_available": true,
+   "candidates": [],
+   "repeat_of": null
+  }
+ ]
+}
