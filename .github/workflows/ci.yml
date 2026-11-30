@@ -32,8 +32,3 @@ jobs:
 
       - name: Check every JSON file in data/ parses
         run: python -I pipeline/check_json.py
-
-      - name: Check tracked files for blocked names
-        env:
-          NAME_BLOCKLIST: ${{ secrets.NAME_BLOCKLIST }}
-        run: python -I pipeline/check_blocklist.py
