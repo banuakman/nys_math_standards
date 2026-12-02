@@ -36,7 +36,7 @@ FIELDS = ["id", "course", "exam_type", "grade", "year", "administration", "sessi
           "p_value_calculated", "average_points_earned", "source_pdf_url", "released_pdf_page", "map_pdf_url",
           "map_page", "repeat_of", "notes",
           # step 3: added by pipeline/10_apply_crosswalk.py, checked by pipeline/validate_crosswalk.py
-          "standard_ngls", "secondary_standards_ngls", "needs_review"]
+          "standard_ngls", "secondary_standards_ngls", "needs_review", "former_standard"]
 
 
 def code_pattern(code):
