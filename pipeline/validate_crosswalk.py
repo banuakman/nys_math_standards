@@ -6,12 +6,15 @@ Checks:
      crosswalk entry, and every crosswalk entry is a code printed in the data.
   2. Every ngls_code in the crosswalk, and every parent_code in standards.json, exists in
      standards.json.
-  3. No "review" or "excluded" entry has an ngls_code; every "same" and "direct" entry has one.
-     "same" is only for NGLS codes; "direct" maps to the Next Generation code with the same number;
-     "review" and "excluded" entries carry a reason.
-  4. Every record's standard_ngls, secondary_standards_ngls and needs_review equal what the
-     crosswalk gives for its codes.
-  5. standards.json: unique codes, every Grade 7 standard has the required fields, and every
+  3. No "former" or "excluded" entry has an ngls_code; every "same", "direct" and
+     "teacher_decision" entry has one. "same" is only for NGLS codes; "direct" maps to the Next
+     Generation code with the same number; "teacher_decision" and "former" are CCSS codes with a
+     decision_date; "former" and "excluded" entries carry a reason.
+  4. No "review" entries remain (the teacher decided all twelve on 2026-11-30), and every
+     "teacher_decision" target exists in standards.json.
+  5. Every record's standard_ngls, secondary_standards_ngls, needs_review and former_standard equal
+     what the crosswalk gives for its codes.
+  6. standards.json: unique codes, every Grade 7 standard has the required fields, and every
      short_description is one sentence of at most 20 words.
 
 Needs no PDFs. Exits 1 if any check fails.
@@ -24,7 +27,7 @@ import sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MATCH_TYPES = {"same", "direct", "review", "excluded"}
+MATCH_TYPES = {"same", "direct", "teacher_decision", "former", "excluded"}
 
 
 def load(name):
@@ -67,7 +70,7 @@ def main():
         c, m = e["original_code"], e["match_type"]
         if m not in MATCH_TYPES:
             fails.append(f"{c}: match_type {m!r}")
-        elif m in ("review", "excluded"):
+        elif m in ("former", "excluded"):
             if e["ngls_code"] is not None:
                 fails.append(f"{c}: {m} entry has ngls_code {e['ngls_code']}")
             if not e["reason"]:
@@ -79,15 +82,26 @@ def main():
                 fails.append(f"{c}: 'same' must be an NGLS code mapped to its own short form")
             if m == "direct" and (e["framework"] != "CCSS" or e["ngls_code"] != "NY-" + e["short_code"]):
                 fails.append(f"{c}: 'direct' must map a CCSS code to the NGLS code with the same number")
+        if m in ("teacher_decision", "former"):
+            if e["framework"] != "CCSS" or not e.get("decision_date"):
+                fails.append(f"{c}: {m} must be a CCSS code with a decision_date")
+        elif e.get("decision_date") is not None:
+            fails.append(f"{c}: decision_date set on a {m} entry")
         if e["framework"] not in ("CCSS", "NGLS"):
             fails.append(f"{c}: framework {e['framework']!r}")
-    check("No review or excluded entry has an ngls_code; same and direct entries are consistent", fails)
+    check("Match types are known and consistent; former and excluded entries have no ngls_code", fails)
 
-    # 4. records agree with the crosswalk
+    # 4. teacher decisions complete
+    fails = [f"{e['original_code']}: still 'review' ({e['reason']})" for e in cw_entries if e["match_type"] == "review"]
+    fails += [f"{e['original_code']}: teacher_decision target {e['ngls_code']} not in standards.json"
+              for e in cw_entries if e["match_type"] == "teacher_decision" and e["ngls_code"] not in std]
+    check("No review entries remain; every teacher_decision target exists in standards.json", fails)
+
+    # 5. records agree with the crosswalk
     fails = []
     for name, recs in data.items():
         for r in recs:
-            if not all(k in r for k in ("standard_ngls", "secondary_standards_ngls", "needs_review")):
+            if not all(k in r for k in ("standard_ngls", "secondary_standards_ngls", "needs_review", "former_standard")):
                 fails.append(f"{name} {r['id']}: Next Generation fields missing (run pipeline/10_apply_crosswalk.py)")
                 continue
             secs = list(r["secondary_standards_original"] or [])
@@ -95,13 +109,14 @@ def main():
                 fails.append(f"{name} {r['id']}: a code has no crosswalk entry")
                 continue
             want = (cw[r["standard_original"]]["ngls_code"], [cw[c]["ngls_code"] for c in secs],
-                    any(cw[c]["match_type"] == "review" for c in [r["standard_original"]] + secs))
-            got = (r["standard_ngls"], r["secondary_standards_ngls"], r["needs_review"])
+                    any(cw[c]["match_type"] == "review" for c in [r["standard_original"]] + secs),
+                    cw[r["standard_original"]]["match_type"] == "former")
+            got = (r["standard_ngls"], r["secondary_standards_ngls"], r["needs_review"], r["former_standard"])
             if got != want:
                 fails.append(f"{name} {r['id']}: {got} but the crosswalk gives {want}")
-    check("Every record's standard_ngls, secondary_standards_ngls and needs_review match the crosswalk", fails)
+    check("Every record's standard_ngls, secondary_standards_ngls, needs_review and former_standard match the crosswalk", fails)
 
-    # 5. standards.json shape
+    # 6. standards.json shape
     fails = [f"{c}: duplicate code" for c, n in Counter(s["code"] for s in standards).items() if n > 1]
     for s in standards:
         for f in ("code", "grade", "domain_code", "domain_name", "cluster_heading", "description",

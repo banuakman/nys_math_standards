@@ -16,7 +16,7 @@ Every pull request and every push to `main` runs the CI workflow
 | --- | --- |
 | `data/items.json` passes the step 2 validation (counts, ids, codes, p-values, schema) | `pipeline/validate.py` |
 | `data/operational_items.json` parses, has the required fields and no duplicate ids, and every released question matches its map row by year, question number and standard (except the 15 known 2023 mismatches listed in `reports/02b-crosscheck.json`) | `pipeline/validate_operational.py` |
-| Every standard code printed in the data has a crosswalk entry, every `ngls_code` exists in `data/standards.json`, no "review" code has an `ngls_code`, and each record's Next Generation fields match the crosswalk | `pipeline/validate_crosswalk.py` |
+| Every standard code printed in the data has a crosswalk entry, every `ngls_code` (including each teacher decision's target) exists in `data/standards.json`, no "review" entry remains, "former" and "excluded" codes have no `ngls_code`, and each record's Next Generation fields and `former_standard` match the crosswalk | `pipeline/validate_crosswalk.py` |
 | Every JSON file in `data/` parses | `pipeline/check_json.py` |
 
 None of the checks need the PDFs in `data/raw/`.
@@ -31,8 +31,8 @@ python3 -I pipeline/validate_crosswalk.py
 python3 -I pipeline/check_json.py
 ```
 
-`pipeline/10_apply_crosswalk.py` adds `standard_ngls`, `secondary_standards_ngls`
-and `needs_review` to both data files. Run it again after re-extracting either file
+`pipeline/10_apply_crosswalk.py` adds `standard_ngls`, `secondary_standards_ngls`,
+`needs_review` and `former_standard` to both data files. Run it again after re-extracting either file
 (`03_extract.py` or `06_extract_operational.py`) or rebuilding the crosswalk
 (`08_standards.py`, then `09_crosswalk.py`); otherwise `validate_crosswalk.py` fails.
 
