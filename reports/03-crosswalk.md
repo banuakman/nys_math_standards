@@ -5,14 +5,17 @@ Built by `pipeline/08_standards.py` (data/standards.json), `pipeline/09_crosswal
 ## Summary
 
 - **119 distinct codes** are printed in `data/items.json` and `data/operational_items.json` (primary and secondary, every printed style). Every one has a crosswalk entry.
-- **44 standards** in `data/standards.json`: all 37 Grade 7 standards and sub-standards, plus 7 Grade 6 ones that the data uses.
-- **Questions waiting on review: 66 released questions** (62 distinct questions once the 4 2021 repeats are folded into their 2019 originals), and **108 operational map rows**. They all come from 12 Common Core standards.
+- **48 standards** in `data/standards.json`: all 37 Grade 7 standards and sub-standards, plus 11 Grade 6 ones that the data uses.
+- **Teacher decisions (2026-11-30):** 12 Common Core standards had no clean Next Generation equivalent. A teacher reviewed them: 9 now map to a chosen Next Generation standard and 3 are kept as former standards. They cover 66 released questions and 108 operational map rows (primary or secondary).
+- **Former standards:** 12 released questions and 24 operational map rows have a former standard as their primary code (`former_standard` true).
+- **Waiting on review: 0 standards.** `needs_review` is false on every record.
 
 | match_type | Printed codes | Distinct standards | Meaning |
 |---|---|---|---|
 | same | 32 | 32 | already a Next Generation code |
 | direct | 56 | 26 | Common Core code whose Next Generation standard has the same number and, per NYSED's crosswalk, the same content |
-| review | 25 | 12 | no clean equivalent: a teacher decides; ngls_code is null |
+| teacher_decision | 20 | 9 | no clean equivalent; a teacher chose the Next Generation standard (decision_date 2026-11-30) |
+| former | 5 | 3 | tested before 2023 and no longer in Grade 7; kept under its Common Core code, ngls_code null |
 | excluded | 6 | 6 | Grade 3 codes printed in the 2023 technical-report map, which does not match its test; not counted anywhere |
 
 A printed code is one spelling as it appears in a PDF, so one standard can have up to three printed codes (for example `CCSS.Math.Content.7.RP.A.2b`, `7.RP.2b` and `7.RP,2,b`). Every spelling of a standard always gets the same match_type.
@@ -31,38 +34,38 @@ Both crosswalks print the NYS P-12 Common Core (CCLS) standard beside the Next G
 
 - **same**: a `NGLS.Math.Content.NY-…` code. ngls_code is its short form (NY-7.RP.2b).
 - **direct**: a Common Core code is direct only if two things hold. First, a Next Generation standard exists with the same domain, number and letter once the cluster letter is removed (7.RP.A.2b becomes 7.RP.2b, which matches NY-7.RP.2b). Second, the crosswalk shows the two statements cover the same content. Changes that do not alter what is assessed are allowed: an example moved into "e.g.", a new clarifying note, or a synonym such as "real-life" for "real-world". Each direct entry's `note` says what changed.
-- **review**: everything else. NYSED removed the standard, or rewrote the statement so that it assesses something different (content added, dropped or narrowed). ngls_code is null. I assigned no Next Generation code to any of these.
+- **teacher_decision** and **former**: everything else. NYSED removed the standard, or rewrote the statement so that it assesses something different (content added, dropped or narrowed). These twelve standards were left unmapped in step 3 and put on a review list; a teacher reviewed the list and decided each one on 2026-11-30 (next section). No Next Generation code was assigned to them without that decision.
 - 7.EE.B.4 (the secondary standard of 2017 Q16) is the parent standard and maps directly to NY-7.EE.4, as the brief says.
 - **excluded**: the six Grade 3 codes on rows 33-38 of the 2023 technical-report map (decision of 2026-11-29). Not in standards.json and not in any count.
 
-## The review list
+## The teacher's decisions
 
-12 Common Core standards need a decision. For each one, the Common Core text the question was written to is on the left and the Next Generation standard with the same number (if there is one) on the right. The decision for each is one of three:
+Step 3 put 12 Common Core standards on a review list. A teacher reviewed the list and decided each one on 2026-11-30; the project owner sent the decisions on 2026-12-02. They are recorded in `pipeline/09_crosswalk.py` (DECISIONS and TEACHER_TARGETS), so a rebuild keeps them. Each decision is one of three:
 
-1. **Map it to the same-numbered Next Generation standard.** The questions still fit the new standard.
-2. **Map it to a different standard** (name it).
-3. **Leave it unmapped.** The questions stay visible under their Common Core code, marked as no longer in the Grade 7 standards.
+1. **Same-numbered Next Generation standard** (match_type teacher_decision): the questions still fit the new standard.
+2. **A Grade 6 standard** (match_type teacher_decision): NYSED moved the content to Grade 6.
+3. **Former standard** (match_type former): tested before 2023 and no longer in Grade 7. The questions stay visible under their Common Core code and carry `former_standard` true when it is their primary code.
 
 A decision applies to every question printed with that code. The questions are listed so a sample can be opened: "question p." is the page of the released PDF (2013-2015); "map p." is the page of the map to the standards at the end of that year's released PDF, where the question number leads to the question.
 
-| # | Common Core | Same-numbered Next Generation | What changed | Released questions | Operational rows |
+| # | Common Core | Decision | What changed (NYSED crosswalk) | Released questions | Operational rows |
 |---|---|---|---|---|---|
-| 1 | 7.EE.4b | NY-7.EE.4b | Next Generation adds the ≥ and ≤ inequality forms and graphing on a number line; Common Core had only > and <. | 14 | 20 |
-| 2 | 7.G.4 | NY-7.G.4 | Next Generation drops 'give an informal derivation of the relationship between circumference and area' and says 'Apply' instead of 'Know'. | 9 | 16 |
-| 3 | 7.SP.1 | NY-7.SP.1 | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); NY-7.SP.1 is now a different standard (box plots). | 4 | 9 |
-| 4 | 7.SP.2 | none | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'). | 6 | 12 |
-| 5 | 7.SP.3 | NY-7.SP.3 | Next Generation drops 'measuring the difference between the centers by expressing it as a multiple of a measure of variability'. | 4 | 5 |
-| 6 | 7.SP.4 | NY-7.SP.4 | Next Generation extends to 'random samples or populations' and its note limits variability to range and interquartile range. | 3 | 7 |
-| 7 | 7.SP.5 | none | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.6 with nearly the same wording. | 5 | 7 |
-| 8 | 7.SP.6 | none | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.7 with nearly the same wording, for simple events. | 12 | 19 |
-| 9 | 7.SP.7a | none | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8a with similar wording, for simple events. | 2 | 1 |
-| 10 | 7.SP.7b | none | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8b with the same wording. | 5 | 7 |
-| 11 | 6.SP.4 | none | Next Generation drops box plots from the displays (box plots are now NY-7.SP.1). | 2 | 3 |
-| 12 | 6.SP.5c | NY-6.SP.5c | Next Generation replaces interquartile range and mean absolute deviation with the range, and adds median/mean/mode in a note. | 1 | 2 |
+| 1 | 7.EE.4b | NY-7.EE.4b (same number) | Next Generation adds the ≥ and ≤ inequality forms and graphing on a number line; Common Core had only > and <. | 14 | 20 |
+| 2 | 7.G.4 | NY-7.G.4 (same number) | Next Generation drops 'give an informal derivation of the relationship between circumference and area' and says 'Apply' instead of 'Know'. | 9 | 16 |
+| 3 | 7.SP.1 | former standard | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); NY-7.SP.1 is now a different standard (box plots). | 4 | 9 |
+| 4 | 7.SP.2 | former standard | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'). | 6 | 12 |
+| 5 | 7.SP.3 | NY-7.SP.3 (same number) | Next Generation drops 'measuring the difference between the centers by expressing it as a multiple of a measure of variability'. | 4 | 5 |
+| 6 | 7.SP.4 | NY-7.SP.4 (same number) | Next Generation extends to 'random samples or populations' and its note limits variability to range and interquartile range. | 3 | 7 |
+| 7 | 7.SP.5 | NY-6.SP.6 (Grade 6) | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.6 with nearly the same wording. | 5 | 7 |
+| 8 | 7.SP.6 | NY-6.SP.7 (Grade 6) | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.7 with nearly the same wording, for simple events. | 12 | 19 |
+| 9 | 7.SP.7a | NY-6.SP.8a (Grade 6) | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8a with similar wording, for simple events. | 2 | 1 |
+| 10 | 7.SP.7b | NY-6.SP.8b (Grade 6) | Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8b with the same wording. | 5 | 7 |
+| 11 | 6.SP.4 | former standard | Next Generation drops box plots from the displays (box plots are now NY-7.SP.1). | 2 | 3 |
+| 12 | 6.SP.5c | NY-6.SP.5c (same number) | Next Generation replaces interquartile range and mean absolute deviation with the range, and adds median/mean/mode in a note. | 1 | 2 |
 
-### 1. 7.EE.4b
+### 1. 7.EE.4b: NY-7.EE.4b (same number)
 
-**Why it is on the list:** Next Generation adds the ≥ and ≤ inequality forms and graphing on a number line; Common Core had only > and <.
+**Why it needed a decision:** Next Generation adds the ≥ and ≤ inequality forms and graphing on a number line; Common Core had only > and <.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -72,9 +75,9 @@ A decision applies to every question printed with that code. The questions are l
 
 Questions: 2014 item 124070037_1 [question p. 5]; 2014 item 134070406_1 [question p. 28]; 2015 item 144070071_4 [question p. 19]; 2015 item 144070213 [question p. 24]; 2016 Q8 [map p. 40]; 2016 Q20 [map p. 40]; 2017 Q11 [map p. 50]; 2017 Q42 [map p. 51]; 2018 Q38 [map p. 38]; 2018 Q43 [map p. 38]; 2019 Q29 [map p. 35]; 2019 Q38 [map p. 36]; 2021 Q22 = 2019 Q29 [map p. 24]; 2022 Q34 [map p. 34].
 
-### 2. 7.G.4
+### 2. 7.G.4: NY-7.G.4 (same number)
 
-**Why it is on the list:** Next Generation drops 'give an informal derivation of the relationship between circumference and area' and says 'Apply' instead of 'Know'.
+**Why it needed a decision:** Next Generation drops 'give an informal derivation of the relationship between circumference and area' and says 'Apply' instead of 'Know'.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -84,9 +87,9 @@ Questions: 2014 item 124070037_1 [question p. 5]; 2014 item 134070406_1 [questio
 
 Questions: 2014 item 134070508 [question p. 78]; 2015 item 134070408_1 [question p. 16]; 2015 item 144070086_2 [question p. 17]; 2016 Q56 [map p. 41]; 2017 Q39 [map p. 51]; 2017 Q45 [map p. 52]; 2018 Q2 [map p. 37]; 2019 Q4 [map p. 35]; 2021 Q4 = 2019 Q4 [map p. 24].
 
-### 3. 7.SP.1
+### 3. 7.SP.1: former standard
 
-**Why it is on the list:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); NY-7.SP.1 is now a different standard (box plots).
+**Why it needed a decision:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); NY-7.SP.1 is now a different standard (box plots).
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -96,9 +99,9 @@ Questions: 2014 item 134070508 [question p. 78]; 2015 item 134070408_1 [question
 
 Questions: 2016 Q12 [map p. 40]; 2017 Q37 [map p. 51]; 2019 Q30 [map p. 35]; 2021 Q23 = 2019 Q30 [map p. 24].
 
-### 4. 7.SP.2
+### 4. 7.SP.2: former standard
 
-**Why it is on the list:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED').
+**Why it needed a decision:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED').
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -108,9 +111,9 @@ Questions: 2016 Q12 [map p. 40]; 2017 Q37 [map p. 51]; 2019 Q30 [map p. 35]; 202
 
 Questions: 2014 item 134070034_4 [question p. 15]; 2014 item 134070035_4 [question p. 56]; 2016 Q55 [map p. 41]; 2019 Q45 [map p. 36]; 2021 Q19 [map p. 24]; 2022 Q41 [map p. 34].
 
-### 5. 7.SP.3
+### 5. 7.SP.3: NY-7.SP.3 (same number)
 
-**Why it is on the list:** Next Generation drops 'measuring the difference between the centers by expressing it as a multiple of a measure of variability'.
+**Why it needed a decision:** Next Generation drops 'measuring the difference between the centers by expressing it as a multiple of a measure of variability'.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -120,9 +123,9 @@ Questions: 2014 item 134070034_4 [question p. 15]; 2014 item 134070035_4 [questi
 
 Questions: 2014 item 134070087_2 [question p. 19]; 2016 Q9 [map p. 40]; 2017 Q34 [map p. 51]; 2018 Q28 [map p. 37].
 
-### 6. 7.SP.4
+### 6. 7.SP.4: NY-7.SP.4 (same number)
 
-**Why it is on the list:** Next Generation extends to 'random samples or populations' and its note limits variability to range and interquartile range.
+**Why it needed a decision:** Next Generation extends to 'random samples or populations' and its note limits variability to range and interquartile range.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -132,57 +135,57 @@ Questions: 2014 item 134070087_2 [question p. 19]; 2016 Q9 [map p. 40]; 2017 Q34
 
 Questions: 2015 item 144070104_3 [question p. 20]; 2017 Q26 [map p. 51]; 2022 Q35 [map p. 34].
 
-### 7. 7.SP.5
+### 7. 7.SP.5: NY-6.SP.6 (Grade 6)
 
-**Why it is on the list:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.6 with nearly the same wording.
+**Why it needed a decision:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.6 with nearly the same wording.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
-| **7.SP.5** Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around 1/2 indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event. (Grade 7 crosswalk, page 11) | Crosswalk: STANDARD REMOVED. |
+| **7.SP.5** Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around 1/2 indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event. (Grade 7 crosswalk, page 11) | Chosen: **NY-6.SP.6** Understand that the probability of a chance event is a number between 0 and 1 inclusive, that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around ½ indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event. |
 
 **Released questions: 5** (5 primary, 0 secondary). **Operational map rows: 7** (full-test counts, all years).
 
 Questions: 2015 item 134070414_3 [question p. 22]; 2016 Q16 [map p. 40]; 2017 Q22 [map p. 50]; 2018 Q34 [map p. 38]; 2022 Q1 [map p. 33].
 
-### 8. 7.SP.6
+### 8. 7.SP.6: NY-6.SP.7 (Grade 6)
 
-**Why it is on the list:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.7 with nearly the same wording, for simple events.
+**Why it needed a decision:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.7 with nearly the same wording, for simple events.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
-| **7.SP.6** Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times. (Grade 7 crosswalk, page 11) | Crosswalk: STANDARD REMOVED. |
+| **7.SP.6** Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times. (Grade 7 crosswalk, page 11) | Chosen: **NY-6.SP.7** Approximate the probability of a simple event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. e.g., When rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times. Note: Compound events are introduced in grade 7. |
 
 **Released questions: 12** (12 primary, 0 secondary). **Operational map rows: 19** (full-test counts, all years).
 
 Questions: 2013 item 134070096_3 [question p. 4]; 2014 item 134070099_1 [question p. 51]; 2014 item 134070417_1 [question p. 23]; 2015 item 144070112_3 [question p. 15]; 2016 Q36 [map p. 40]; 2016 Q52 [map p. 41]; 2017 Q51 [map p. 52]; 2017 Q55 [map p. 52]; 2018 Q30 [map p. 37]; 2019 Q31 [map p. 35]; 2019 Q37 [map p. 36]; 2021 Q24 = 2019 Q31 [map p. 24].
 
-### 9. 7.SP.7a
+### 9. 7.SP.7a: NY-6.SP.8a (Grade 6)
 
-**Why it is on the list:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8a with similar wording, for simple events.
+**Why it needed a decision:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8a with similar wording, for simple events.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
-| **7.SP.7a** Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of events. For example, if a student is selected at random from a class find the probability that Jane will be selected and the probability that a girl will be selected. (Grade 7 crosswalk, page 12) | Crosswalk: STANDARD REMOVED. |
+| **7.SP.7a** Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of events. For example, if a student is selected at random from a class find the probability that Jane will be selected and the probability that a girl will be selected. (Grade 7 crosswalk, page 12) | Chosen: **NY-6.SP.8a** Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of simple events. e.g., The probability of rolling a six-sided fair number cube and landing on a 2 is 1/6. The probability of landing on an even number is 3/6. |
 
 **Released questions: 2** (1 primary, 1 secondary). **Operational map rows: 1** (full-test counts, all years).
 
 Questions: 2013 item 134070096_3 (secondary) [question p. 4]; 2017 Q28 [map p. 51].
 
-### 10. 7.SP.7b
+### 10. 7.SP.7b: NY-6.SP.8b (Grade 6)
 
-**Why it is on the list:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8b with the same wording.
+**Why it needed a decision:** Standard removed from Grade 7 (crosswalk: 'STANDARD REMOVED'); the Grade 6 crosswalk lists a new NY-6.SP.8b with the same wording.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
-| **7.SP.7b** Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. For example, fin the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies? (Grade 7 crosswalk, page 12) | Crosswalk: STANDARD REMOVED. |
+| **7.SP.7b** Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. For example, fin the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies? (Grade 7 crosswalk, page 12) | Chosen: **NY-6.SP.8b** Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. e.g., Find the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies? |
 
 **Released questions: 5** (5 primary, 0 secondary). **Operational map rows: 7** (full-test counts, all years).
 
 Questions: 2015 item 134070300_2 [question p. 8]; 2018 Q6 [map p. 37]; 2018 Q33 [map p. 38]; 2021 Q17 [map p. 24]; 2022 Q4 [map p. 33].
 
-### 11. 6.SP.4
+### 11. 6.SP.4: former standard
 
-**Why it is on the list:** Next Generation drops box plots from the displays (box plots are now NY-7.SP.1).
+**Why it needed a decision:** Next Generation drops box plots from the displays (box plots are now NY-7.SP.1).
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -192,9 +195,9 @@ Questions: 2015 item 134070300_2 [question p. 8]; 2018 Q6 [map p. 37]; 2018 Q33 
 
 Questions: 2015 item 144060112_2 [question p. 6]; 2018 Q31 [map p. 38].
 
-### 12. 6.SP.5c
+### 12. 6.SP.5c: NY-6.SP.5c (same number)
 
-**Why it is on the list:** Next Generation replaces interquartile range and mean absolute deviation with the range, and adds median/mean/mode in a note.
+**Why it needed a decision:** Next Generation replaces interquartile range and mean absolute deviation with the range, and adds median/mean/mode in a note.
 
 | Common Core (NYS P-12 CCLS) | Next Generation |
 |---|---|
@@ -250,7 +253,7 @@ For checking. Each line is one Common Core standard and the Next Generation stan
 
 ## Grade 7 standards with zero questions
 
-Counted after the crosswalk, as primary standard unless the column says secondary. Questions waiting on review are not counted under any Next Generation standard; where that is why a standard shows zero, the note says so.
+Counted after the crosswalk, as primary standard unless the column says secondary. Questions on a former standard are not counted under any Next Generation standard.
 
 | Standard | Summary | Released (primary) | Released (secondary) | Operational rows | Note |
 |---|---|---|---|---|---|
@@ -259,7 +262,6 @@ Counted after the crosswalk, as primary standard unless the column says secondar
 | NY-7.EE.4 | Write and solve simple equations and inequalities for word problems. | 0 | 1 | 0 | parent standard; questions are coded to its parts a, b |
 | NY-7.G.2 | Draw triangles from given angles or sides and decide if the triangle is unique. | 0 | 0 | 0 |  |
 | NY-7.G.3 | Describe the cross-sections from slicing prisms and pyramids parallel or perpendicular to the base. | 0 | 0 | 0 |  |
-| NY-7.G.4 | Use the area and circumference formulas for circles to solve problems. | 0 | 0 | 0 | Common Core 7.G.4 questions are on the review list |
 | NY-7.G.5 | Use angle relationships to write and solve equations for an unknown angle. | 0 | 0 | 0 |  |
 | NY-7.G.6 | Solve area, surface area, and volume problems for figures made of triangles, trapezoids, and prisms. | 0 | 0 | 0 |  |
 | NY-7.SP.8 | Find probabilities of compound events using lists, tables, tree diagrams, and simulation. | 0 | 0 | 0 | parent standard; questions are coded to its parts a, b, c |

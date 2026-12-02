@@ -41,10 +41,19 @@ STOP = ("Within-Grade Connections", "Connecting the Standards", "Note on Fluency
 DOMAIN_NAMES = {}        # filled from the page headings, e.g. "EE" -> "Expressions, Equations, and Inequalities"
 
 # Grade 6 codes to keep (printed in the data, crosswalk targets, and their parents).
-GRADE6_KEEP = {"NY-6.SP.2", "NY-6.SP.3", "NY-6.SP.5", "NY-6.SP.5a", "NY-6.SP.5b", "NY-6.SP.5c", "NY-6.SP.7"}
+GRADE6_KEEP = {"NY-6.SP.2", "NY-6.SP.3", "NY-6.SP.5", "NY-6.SP.5a", "NY-6.SP.5b", "NY-6.SP.5c", "NY-6.SP.6", "NY-6.SP.7",
+               "NY-6.SP.8", "NY-6.SP.8a", "NY-6.SP.8b"}
 
 # Text-layer garbles from stacked fractions, transcribed from the rendered PDF page.
 TRANSCRIBED = {
+    "NY-6.SP.8a": ("Develop a uniform probability model by assigning equal probability to all outcomes, and use "
+                   "the model to determine probabilities of simple events. e.g., The probability of rolling a "
+                   "six-sided fair number cube and landing on a 2 is 1/6. The probability of landing on an even "
+                   "number is 3/6."),
+    "NY-6.SP.8b": ("Develop a probability model (which may not be uniform) by observing frequencies in data "
+                   "generated from a chance process. e.g., Find the approximate probability that a spinning penny "
+                   "will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the "
+                   "spinning penny appear to be equally likely based on the observed frequencies?"),
     "NY-7.RP.1": ("Compute unit rates associated with ratios of fractions. e.g., If a person walks 1/2 mile in "
                   "each 1/4 hour, compute the rate as the complex fraction (1/2)/(1/4) miles per hour, "
                   "equivalently 2 miles per hour with 2 being the unit rate. Note: Problems may include ratios of "
@@ -115,7 +124,11 @@ SHORT = {
     "NY-6.SP.5a": "Report the number of observations in a data set.",
     "NY-6.SP.5b": "Describe what was measured, how it was measured, and its units.",
     "NY-6.SP.5c": "Find range and measures of center and describe patterns and unusual values.",
+    "NY-6.SP.6": "Understand probability as a number from 0 to 1 that shows how likely an event is.",
     "NY-6.SP.7": "Estimate a simple event's probability from long-run relative frequency, and predict frequencies.",
+    "NY-6.SP.8": "Build a probability model for simple events and compare it to observed frequencies.",
+    "NY-6.SP.8a": "Use a model with equally likely outcomes to find probabilities of simple events.",
+    "NY-6.SP.8b": "Build a probability model from frequencies observed in data from a chance process.",
 }
 
 

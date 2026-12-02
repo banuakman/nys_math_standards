@@ -28,6 +28,7 @@ def main():
     cwdoc = load("data", "crosswalk.json")
     cw = cwdoc["entries"]
     by_code = {e["original_code"]: e for e in cw}
+    by_code_short = {e["short_code"]: e for e in cw}
     items = load("data", "items.json")
     ops = load("data", "operational_items.json")
     log = load("reports", "02-extract-log.json")["repeats_2021"]
@@ -35,24 +36,25 @@ def main():
     def codes(r):
         return [r["standard_original"]] + list(r["secondary_standards_original"] or [])
 
-    # questions affected per review short code
+    # questions per decided short code (the twelve standards the teacher decided on 2026-11-30)
+    DECIDED = ("teacher_decision", "former")
     rel_by, op_by = defaultdict(list), defaultdict(list)
     for r in items:
         for c in set(codes(r)):
             e = by_code[c]
-            if e["match_type"] == "review":
+            if e["match_type"] in DECIDED:
                 rel_by[e["short_code"]].append(r)
     for r in ops:
         for c in set(codes(r)):
             e = by_code[c]
-            if e["match_type"] == "review":
+            if e["match_type"] in DECIDED:
                 op_by[e["short_code"]].append(r)
-    review_short = sorted({e["short_code"] for e in cw if e["match_type"] == "review"}, key=sort_key)
-    rev_items = [r for r in items if r["needs_review"]]
-    rev_ops = [r for r in ops if r["needs_review"]]
-    rev_ids = {r["id"] for r in rev_items}
-    linked_pairs = [r for r in rev_items if r["repeat_of"] and r["repeat_of"] in rev_ids]
-    distinct = len(rev_items) - len(linked_pairs)
+    decided_short = sorted({e["short_code"] for e in cw if e["match_type"] in DECIDED}, key=sort_key)
+    review_left = sorted({e["short_code"] for e in cw if e["match_type"] == "review"}, key=sort_key)
+    dec_items = [r for r in items if any(by_code[c]["match_type"] in DECIDED for c in codes(r))]
+    dec_ops = [r for r in ops if any(by_code[c]["match_type"] in DECIDED for c in codes(r))]
+    former_items = [r for r in items if r["former_standard"]]
+    former_ops = [r for r in ops if r["former_standard"]]
 
     L = []
     w = L.append
@@ -68,15 +70,20 @@ def main():
       f"(primary and secondary, every printed style). Every one has a crosswalk entry.")
     w(f"- **{len(standards)} standards** in `data/standards.json`: all {sum(s['grade'] == 7 for s in standards)} Grade 7 "
       f"standards and sub-standards, plus {sum(s['grade'] == 6 for s in standards)} Grade 6 ones that the data uses.")
-    w(f"- **Questions waiting on review: {len(rev_items)} released questions** ({distinct} distinct questions once the "
-      f"{len(linked_pairs)} 2021 repeats are folded into their 2019 originals), and **{len(rev_ops)} operational map "
-      f"rows**. They all come from {len(review_short)} Common Core standards.\n")
+    w(f"- **Teacher decisions (2026-11-30):** {len(decided_short)} Common Core standards had no clean Next Generation "
+      f"equivalent. A teacher reviewed them: {mts.get('teacher_decision', 0)} now map to a chosen Next Generation "
+      f"standard and {mts.get('former', 0)} are kept as former standards. They cover {len(dec_items)} released "
+      f"questions and {len(dec_ops)} operational map rows (primary or secondary).")
+    w(f"- **Former standards:** {len(former_items)} released questions and {len(former_ops)} operational map rows have "
+      f"a former standard as their primary code (`former_standard` true).")
+    w(f"- **Waiting on review: {len(review_left)} standards.** `needs_review` is false on every record.\n")
     w("| match_type | Printed codes | Distinct standards | Meaning |\n|---|---|---|---|")
     meaning = {"same": "already a Next Generation code", "direct": "Common Core code whose Next Generation standard "
-               "has the same number and, per NYSED's crosswalk, the same content", "review": "no clean equivalent: a "
-               "teacher decides; ngls_code is null", "excluded": "Grade 3 codes printed in the 2023 technical-report "
+               "has the same number and, per NYSED's crosswalk, the same content", "teacher_decision": "no clean "
+               "equivalent; a teacher chose the Next Generation standard (decision_date 2026-11-30)", "former": "tested "
+               "before 2023 and no longer in Grade 7; kept under its Common Core code, ngls_code null", "excluded": "Grade 3 codes printed in the 2023 technical-report "
                "map, which does not match its test; not counted anywhere"}
-    for m in ("same", "direct", "review", "excluded"):
+    for m in ("same", "direct", "teacher_decision", "former", "excluded"):
         w(f"| {m} | {mt.get(m, 0)} | {mts.get(m, 0)} | {meaning[m]} |")
     w("")
     w("A printed code is one spelling as it appears in a PDF, so one standard can have up to three printed codes "
@@ -104,42 +111,54 @@ def main():
       "NY-7.RP.2b). Second, the crosswalk shows the two statements cover the same content. Changes that do not alter "
       "what is assessed are allowed: an example moved into \"e.g.\", a new clarifying note, or a synonym such as "
       "\"real-life\" for \"real-world\". Each direct entry's `note` says what changed.")
-    w("- **review**: everything else. NYSED removed the standard, or rewrote the statement so that it assesses "
-      "something different (content added, dropped or narrowed). ngls_code is null. I assigned no Next Generation "
-      "code to any of these.")
+    w("- **teacher_decision** and **former**: everything else. NYSED removed the standard, or rewrote the statement so "
+      "that it assesses something different (content added, dropped or narrowed). These twelve standards were left "
+      "unmapped in step 3 and put on a review list; a teacher reviewed the list and decided each one on 2026-11-30 "
+      "(next section). No Next Generation code was assigned to them without that decision.")
     w("- 7.EE.B.4 (the secondary standard of 2017 Q16) is the parent standard and maps directly to NY-7.EE.4, as the "
       "brief says.")
     w("- **excluded**: the six Grade 3 codes on rows 33-38 of the 2023 technical-report map (decision of 2026-11-29). "
       "Not in standards.json and not in any count.\n")
 
-    # ------------------------------------------------------------- review list
-    w("## The review list\n")
-    w(f"{len(review_short)} Common Core standards need a decision. For each one, the Common Core text the question was "
-      "written to is on the left and the Next Generation standard with the same number (if there is one) on the right. "
-      "The decision for each is one of three:\n")
-    w("1. **Map it to the same-numbered Next Generation standard.** The questions still fit the new standard.")
-    w("2. **Map it to a different standard** (name it).")
-    w("3. **Leave it unmapped.** The questions stay visible under their Common Core code, marked as no longer in the "
-      "Grade 7 standards.\n")
+    # ------------------------------------------------------------- decisions
+    w("## The teacher's decisions\n")
+    w(f"Step 3 put {len(decided_short)} Common Core standards on a review list. A teacher reviewed the list and "
+      "decided each one on 2026-11-30; the project owner sent the decisions on 2026-12-02. They are recorded in "
+      "`pipeline/09_crosswalk.py` (DECISIONS and TEACHER_TARGETS), so a rebuild keeps them. Each decision is one of "
+      "three:\n")
+    w("1. **Same-numbered Next Generation standard** (match_type teacher_decision): the questions still fit the new "
+      "standard.")
+    w("2. **A Grade 6 standard** (match_type teacher_decision): NYSED moved the content to Grade 6.")
+    w("3. **Former standard** (match_type former): tested before 2023 and no longer in Grade 7. The questions stay "
+      "visible under their Common Core code and carry `former_standard` true when it is their primary code.\n")
     w("A decision applies to every question printed with that code. The questions are listed so a sample can be "
       "opened: \"question p.\" is the page of the released PDF (2013-2015); \"map p.\" is the page of the map to the "
       "standards at the end of that year's released PDF, where the question number leads to the question.\n")
-    w("| # | Common Core | Same-numbered Next Generation | What changed | Released questions | Operational rows |\n"
+    def decision(e):
+        if e["match_type"] == "former":
+            return "former standard"
+        same = e["ngls_code"] == "NY-" + e["short_code"]
+        return f"{e['ngls_code']}" + (" (same number)" if same else f" (Grade {e['ngls_code'][3]})")
+
+    w("| # | Common Core | Decision | What changed (NYSED crosswalk) | Released questions | Operational rows |\n"
       "|---|---|---|---|---|---|")
-    for i, s in enumerate(review_short, 1):
+    for i, s in enumerate(decided_short, 1):
         e = next(x for x in cw if x["short_code"] == s)
-        w(f"| {i} | {s} | {e['same_number_ngls_code'] or 'none'} | {e['reason']} | {len(rel_by[s])} | {len(op_by[s])} |")
+        w(f"| {i} | {s} | {decision(e)} | {e['note']} | {len(rel_by[s])} | {len(op_by[s])} |")
     w("")
-    for i, s in enumerate(review_short, 1):
+    for i, s in enumerate(decided_short, 1):
         e = next(x for x in cw if x["short_code"] == s)
         ng = e["same_number_ngls_code"]
-        w(f"### {i}. {s}\n")
-        w(f"**Why it is on the list:** {e['reason']}\n")
+        w(f"### {i}. {s}: {decision(e)}\n")
+        w(f"**Why it needed a decision:** {e['note']}\n")
         w("| Common Core (NYS P-12 CCLS) | Next Generation |\n|---|---|")
         right = f"**{ng}** {std[ng]['description']}" if ng else "No Next Generation standard with this number."
         if s.startswith("7.SP.") and s[5:] in ("1", "2", "5", "6", "7a", "7b"):
             right = (f"**{ng}** (a different standard) {std[ng]['description']}" if ng else
                      "Crosswalk: STANDARD REMOVED.")
+        if e["ngls_code"] and e["ngls_code"] != ng:
+            t = e["ngls_code"]
+            right = f"Chosen: **{t}** {std[t]['description']}"
         w(f"| **{s}** {e['ccss_text']} (Grade {s[0]} crosswalk, page {e['ccss_source_page']}) | {right} |")
         w("")
         recs = sorted(rel_by[s], key=lambda r: (r["year"], r["question_number"] or 0, r["item_id"] or ""))
@@ -185,8 +204,8 @@ def main():
     for r in ops:
         if r["standard_ngls"]:
             prim_op[r["standard_ngls"]] += 1
-    w("Counted after the crosswalk, as primary standard unless the column says secondary. Questions waiting on review "
-      "are not counted under any Next Generation standard; where that is why a standard shows zero, the note says so.\n")
+    w("Counted after the crosswalk, as primary standard unless the column says secondary. Questions on a former "
+      "standard are not counted under any Next Generation standard.\n")
     w("| Standard | Summary | Released (primary) | Released (secondary) | Operational rows | Note |\n|---|---|---|---|---|---|")
     for s in standards:
         if s["grade"] != 7:
@@ -197,9 +216,9 @@ def main():
             note = []
             if kids:
                 note.append("parent standard; questions are coded to its parts " + ", ".join(k[len(c):] for k in kids))
-            rv = [x for x in review_short if "NY-" + x == c]
-            if rv:
-                note.append(f"Common Core {rv[0]} questions are on the review list")
+            fm = [x for x in decided_short if "NY-" + x == c and by_code_short[x]["match_type"] == "former"]
+            if fm:
+                note.append(f"Common Core {fm[0]} is a former standard; NY-7.SP.1 is a different standard")
             w(f"| {c} | {s['short_description']} | {prim_rel[c]} | {sec_rel[c]} | {prim_op[c]} | {'; '.join(note)} |")
     w("")
 

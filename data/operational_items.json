@@ -21,7 +21,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2013-op-q2",
@@ -43,9 +44,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q3",
@@ -67,9 +69,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q4",
@@ -91,9 +94,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q5",
@@ -117,7 +121,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q6",
@@ -141,7 +146,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q7",
@@ -165,7 +171,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q8",
@@ -189,7 +196,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q12",
@@ -211,9 +219,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q13",
@@ -237,7 +246,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q14",
@@ -261,7 +271,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q15",
@@ -285,7 +296,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q16",
@@ -309,7 +321,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q17",
@@ -333,7 +346,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q18",
@@ -357,7 +371,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2013-op-q19",
@@ -381,7 +396,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q24",
@@ -403,9 +419,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q25",
@@ -429,7 +446,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q26",
@@ -453,7 +471,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q27",
@@ -477,7 +496,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2013-op-q28",
@@ -501,7 +521,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q29",
@@ -525,7 +546,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q30",
@@ -549,7 +571,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q31",
@@ -573,7 +596,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q35",
@@ -597,7 +621,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q36",
@@ -621,7 +646,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2013-op-q37",
@@ -643,9 +669,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q38",
@@ -667,9 +694,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q39",
@@ -693,7 +721,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q40",
@@ -717,7 +746,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q41",
@@ -741,7 +771,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q42",
@@ -765,7 +796,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q46",
@@ -787,9 +819,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q47",
@@ -813,7 +846,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q48",
@@ -837,7 +871,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q49",
@@ -859,9 +894,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q50",
@@ -885,7 +921,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q51",
@@ -909,7 +946,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q52",
@@ -933,7 +971,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q53",
@@ -957,7 +996,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q58",
@@ -979,9 +1019,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q59",
@@ -1005,7 +1046,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q60",
@@ -1029,7 +1071,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q61",
@@ -1053,7 +1096,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q62",
@@ -1077,7 +1121,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q63",
@@ -1101,7 +1146,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q64",
@@ -1123,9 +1169,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 3,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q65",
@@ -1149,7 +1196,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q69",
@@ -1173,7 +1221,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q70",
@@ -1197,7 +1246,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q71",
@@ -1221,7 +1271,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q72",
@@ -1245,7 +1296,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q73",
@@ -1269,7 +1321,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q74",
@@ -1291,9 +1344,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2013/ccmath7imrev.pdf",
   "source_page": 3,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q75",
@@ -1317,7 +1371,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q76",
@@ -1341,7 +1396,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q77",
@@ -1365,7 +1421,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2013-op-q78",
@@ -1389,7 +1446,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q1",
@@ -1413,7 +1471,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q2",
@@ -1435,9 +1494,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q3",
@@ -1461,7 +1521,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q4",
@@ -1483,9 +1544,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q5",
@@ -1509,7 +1571,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q7",
@@ -1533,7 +1596,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q8",
@@ -1557,7 +1621,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q9",
@@ -1581,7 +1646,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q10",
@@ -1605,7 +1671,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q11",
@@ -1629,7 +1696,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q12",
@@ -1653,7 +1721,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q13",
@@ -1677,7 +1746,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q15",
@@ -1701,7 +1771,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2014-op-q16",
@@ -1725,7 +1796,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q17",
@@ -1749,7 +1821,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q18",
@@ -1771,9 +1844,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q20",
@@ -1797,7 +1871,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q21",
@@ -1821,7 +1896,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q22",
@@ -1845,7 +1921,8 @@
   "notes": null,
   "standard_ngls": "NY-7.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q23",
@@ -1867,9 +1944,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q25",
@@ -1893,7 +1971,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q26",
@@ -1917,7 +1996,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q27",
@@ -1939,9 +2019,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q28",
@@ -1965,7 +2046,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q29",
@@ -1987,9 +2069,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q30",
@@ -2013,7 +2096,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q31",
@@ -2035,9 +2119,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q32",
@@ -2061,7 +2146,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q33",
@@ -2085,7 +2171,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q35",
@@ -2109,7 +2196,8 @@
   "notes": null,
   "standard_ngls": "NY-6.SP.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q36",
@@ -2133,7 +2221,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q37",
@@ -2157,7 +2246,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q38",
@@ -2181,7 +2271,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q40",
@@ -2205,7 +2296,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q41",
@@ -2229,7 +2321,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q42",
@@ -2251,9 +2344,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q43",
@@ -2277,7 +2371,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q44",
@@ -2301,7 +2396,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q45",
@@ -2325,7 +2421,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q46",
@@ -2349,7 +2446,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q47",
@@ -2371,9 +2469,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q48",
@@ -2395,9 +2494,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q49",
@@ -2421,7 +2521,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2014-op-q50",
@@ -2445,7 +2546,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q52",
@@ -2469,7 +2571,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q53",
@@ -2493,7 +2596,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q54",
@@ -2517,7 +2621,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q55",
@@ -2541,7 +2646,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2014-op-q56",
@@ -2565,7 +2671,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q57",
@@ -2589,7 +2696,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q58",
@@ -2611,9 +2719,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2014/english/ccmath7im14.pdf",
   "source_page": 3,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q59",
@@ -2637,7 +2746,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q60",
@@ -2661,7 +2771,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q61",
@@ -2685,7 +2796,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q62",
@@ -2709,7 +2821,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q63",
@@ -2733,7 +2846,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q64",
@@ -2757,7 +2871,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2014-op-q65",
@@ -2781,7 +2896,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q1",
@@ -2809,7 +2925,8 @@
   "secondary_standards_ngls": [
    "NY-7.NS.1b"
   ],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q2",
@@ -2833,7 +2950,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q3",
@@ -2857,7 +2975,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q4",
@@ -2881,7 +3000,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2015-op-q5",
@@ -2905,7 +3025,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q6",
@@ -2927,9 +3048,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q7",
@@ -2953,7 +3075,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q9",
@@ -2977,7 +3100,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q10",
@@ -3001,7 +3125,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q11",
@@ -3025,7 +3150,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q12",
@@ -3047,9 +3173,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 1,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q14",
@@ -3073,7 +3200,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q15",
@@ -3097,7 +3225,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q17",
@@ -3121,7 +3250,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q18",
@@ -3145,7 +3275,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q19",
@@ -3169,7 +3300,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q21",
@@ -3193,7 +3325,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q22",
@@ -3217,7 +3350,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q23",
@@ -3241,7 +3375,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q24",
@@ -3265,7 +3400,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q25",
@@ -3289,7 +3425,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q26",
@@ -3313,7 +3450,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q27",
@@ -3337,7 +3475,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q28",
@@ -3359,9 +3498,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q29",
@@ -3383,9 +3523,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q30",
@@ -3409,7 +3550,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2015-op-q32",
@@ -3431,9 +3573,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q33",
@@ -3457,7 +3600,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q34",
@@ -3481,7 +3625,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q35",
@@ -3503,9 +3648,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q36",
@@ -3533,7 +3679,8 @@
   "secondary_standards_ngls": [
    "NY-7.RP.3"
   ],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q37",
@@ -3555,9 +3702,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q38",
@@ -3581,7 +3729,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q39",
@@ -3605,7 +3754,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q40",
@@ -3629,7 +3779,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q41",
@@ -3651,9 +3802,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q44",
@@ -3677,7 +3829,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q45",
@@ -3699,9 +3852,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q46",
@@ -3725,7 +3879,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q47",
@@ -3749,7 +3904,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q48",
@@ -3771,9 +3927,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q49",
@@ -3797,7 +3954,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q50",
@@ -3821,7 +3979,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q51",
@@ -3843,9 +4002,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 2,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q52",
@@ -3869,7 +4029,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q53",
@@ -3893,7 +4054,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q54",
@@ -3917,7 +4079,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q55",
@@ -3941,7 +4104,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q56",
@@ -3965,7 +4129,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q57",
@@ -3987,9 +4152,10 @@
   "source_pdf_url": "https://www.nysedregents.org/ei/math/2015/english/ccmath7im15.pdf",
   "source_page": 3,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q58",
@@ -4013,7 +4179,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2015-op-q59",
@@ -4041,7 +4208,8 @@
   "secondary_standards_ngls": [
    "NY-7.RP.1"
   ],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q60",
@@ -4065,7 +4233,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q61",
@@ -4089,7 +4258,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q62",
@@ -4117,7 +4287,8 @@
   "secondary_standards_ngls": [
    "NY-7.RP.3"
   ],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q63",
@@ -4141,7 +4312,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q64",
@@ -4165,7 +4337,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2015-op-q65",
@@ -4193,7 +4366,8 @@
   "secondary_standards_ngls": [
    "NY-7.RP.1"
   ],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q1",
@@ -4217,7 +4391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q2",
@@ -4241,7 +4416,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q4",
@@ -4265,7 +4441,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q6",
@@ -4289,7 +4466,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q7",
@@ -4313,7 +4491,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q8",
@@ -4335,9 +4514,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 167,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q9",
@@ -4359,9 +4539,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 167,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q10",
@@ -4385,7 +4566,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q11",
@@ -4409,7 +4591,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q12",
@@ -4433,7 +4616,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2016-op-q13",
@@ -4457,7 +4641,8 @@
   "notes": null,
   "standard_ngls": "NY-7.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q14",
@@ -4481,7 +4666,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q15",
@@ -4505,7 +4691,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q16",
@@ -4527,9 +4714,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q17",
@@ -4553,7 +4741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q18",
@@ -4577,7 +4766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q20",
@@ -4599,9 +4789,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q21",
@@ -4625,7 +4816,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q22",
@@ -4649,7 +4841,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q23",
@@ -4673,7 +4866,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q24",
@@ -4697,7 +4891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q25",
@@ -4721,7 +4916,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q27",
@@ -4745,7 +4941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q28",
@@ -4769,7 +4966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q29",
@@ -4793,7 +4991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q30",
@@ -4817,7 +5016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q31",
@@ -4841,7 +5041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q33",
@@ -4865,7 +5066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q34",
@@ -4889,7 +5091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q35",
@@ -4913,7 +5116,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q36",
@@ -4935,9 +5139,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q37",
@@ -4961,7 +5166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q38",
@@ -4985,7 +5191,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q39",
@@ -5009,7 +5216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q40",
@@ -5033,7 +5241,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q41",
@@ -5057,7 +5266,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q42",
@@ -5081,7 +5291,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q43",
@@ -5105,7 +5316,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q44",
@@ -5129,7 +5341,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q45",
@@ -5153,7 +5366,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q46",
@@ -5177,7 +5391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q47",
@@ -5201,7 +5416,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q48",
@@ -5223,9 +5439,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q49",
@@ -5247,9 +5464,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q52",
@@ -5271,9 +5489,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q53",
@@ -5297,7 +5516,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q54",
@@ -5321,7 +5541,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q55",
@@ -5345,7 +5566,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2016-op-q56",
@@ -5367,9 +5589,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2016w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q57",
@@ -5393,7 +5616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q58",
@@ -5417,7 +5641,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q59",
@@ -5441,7 +5666,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q60",
@@ -5465,7 +5691,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2016-op-q61",
@@ -5489,7 +5716,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q1",
@@ -5513,7 +5741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q2",
@@ -5537,7 +5766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q3",
@@ -5561,7 +5791,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q4",
@@ -5585,7 +5816,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q6",
@@ -5609,7 +5841,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q8",
@@ -5631,9 +5864,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 169,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q9",
@@ -5657,7 +5891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q10",
@@ -5681,7 +5916,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q11",
@@ -5703,9 +5939,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 169,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q12",
@@ -5729,7 +5966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q13",
@@ -5753,7 +5991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q14",
@@ -5777,7 +6016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q15",
@@ -5801,7 +6041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q16",
@@ -5825,7 +6066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q18",
@@ -5849,7 +6091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q19",
@@ -5873,7 +6116,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q20",
@@ -5897,7 +6141,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q21",
@@ -5921,7 +6166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q22",
@@ -5943,9 +6189,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q23",
@@ -5969,7 +6216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q25",
@@ -5993,7 +6241,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q26",
@@ -6015,9 +6264,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q27",
@@ -6041,7 +6291,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q28",
@@ -6063,9 +6314,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q29",
@@ -6089,7 +6341,8 @@
   "notes": null,
   "standard_ngls": "NY-6.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q30",
@@ -6113,7 +6366,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q32",
@@ -6137,7 +6391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q33",
@@ -6161,7 +6416,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q34",
@@ -6183,9 +6439,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q35",
@@ -6209,7 +6466,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q36",
@@ -6233,7 +6491,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q37",
@@ -6257,7 +6516,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2017-op-q38",
@@ -6281,7 +6541,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q39",
@@ -6303,9 +6564,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q40",
@@ -6329,7 +6591,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q41",
@@ -6353,7 +6616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q42",
@@ -6375,9 +6639,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q43",
@@ -6401,7 +6666,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q44",
@@ -6425,7 +6691,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q45",
@@ -6447,9 +6714,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q46",
@@ -6473,7 +6741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q47",
@@ -6497,7 +6766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q50",
@@ -6521,7 +6791,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q51",
@@ -6543,9 +6814,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q52",
@@ -6569,7 +6841,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q53",
@@ -6593,7 +6866,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q54",
@@ -6617,7 +6891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q55",
@@ -6639,9 +6914,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2017.pdf",
   "source_page": 170,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q56",
@@ -6665,7 +6941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q57",
@@ -6689,7 +6966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q58",
@@ -6713,7 +6991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q59",
@@ -6737,7 +7016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q60",
@@ -6761,7 +7041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2017-op-q61",
@@ -6785,7 +7066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q1",
@@ -6809,7 +7091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q2",
@@ -6831,9 +7114,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q3",
@@ -6857,7 +7141,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q4",
@@ -6881,7 +7166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q6",
@@ -6903,9 +7189,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q7",
@@ -6929,7 +7216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q8",
@@ -6953,7 +7241,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2018-op-q10",
@@ -6977,7 +7266,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q11",
@@ -7001,7 +7291,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q13",
@@ -7025,7 +7316,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q14",
@@ -7049,7 +7341,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2018-op-q16",
@@ -7073,7 +7366,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q17",
@@ -7097,7 +7391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q19",
@@ -7119,9 +7414,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q20",
@@ -7145,7 +7441,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q22",
@@ -7169,7 +7466,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q23",
@@ -7193,7 +7491,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q24",
@@ -7217,7 +7516,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q26",
@@ -7241,7 +7541,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q27",
@@ -7265,7 +7566,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q28",
@@ -7287,9 +7589,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q29",
@@ -7313,7 +7616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q30",
@@ -7335,9 +7639,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q31",
@@ -7361,7 +7666,8 @@
   "notes": null,
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2018-op-q32",
@@ -7385,7 +7691,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q33",
@@ -7407,9 +7714,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q34",
@@ -7431,9 +7739,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 168,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q35",
@@ -7457,7 +7766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q36",
@@ -7481,7 +7791,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q37",
@@ -7505,7 +7816,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q38",
@@ -7527,9 +7839,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 169,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q39",
@@ -7553,7 +7866,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q40",
@@ -7577,7 +7891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q41",
@@ -7601,7 +7916,8 @@
   "notes": null,
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q42",
@@ -7625,7 +7941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q43",
@@ -7647,9 +7964,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2018w.pdf",
   "source_page": 169,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q44",
@@ -7673,7 +7991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q45",
@@ -7697,7 +8016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q46",
@@ -7721,7 +8041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q47",
@@ -7745,7 +8066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2018-op-q48",
@@ -7769,7 +8091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q1",
@@ -7793,7 +8116,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q2",
@@ -7817,7 +8141,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q3",
@@ -7841,7 +8166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q4",
@@ -7863,9 +8189,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 170,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q5",
@@ -7889,7 +8216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q7",
@@ -7913,7 +8241,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q9",
@@ -7937,7 +8266,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q10",
@@ -7961,7 +8291,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q12",
@@ -7985,7 +8316,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q13",
@@ -8009,7 +8341,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q14",
@@ -8033,7 +8366,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q15",
@@ -8057,7 +8391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q16",
@@ -8081,7 +8416,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q18",
@@ -8105,7 +8441,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q19",
@@ -8129,7 +8466,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q20",
@@ -8153,7 +8491,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q21",
@@ -8175,9 +8514,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 171,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q23",
@@ -8201,7 +8541,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q25",
@@ -8225,7 +8566,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2019-op-q27",
@@ -8249,7 +8591,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q28",
@@ -8273,7 +8616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q29",
@@ -8295,9 +8639,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 171,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q30",
@@ -8321,7 +8666,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2019-op-q31",
@@ -8343,9 +8689,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 171,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q32",
@@ -8369,7 +8716,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q33",
@@ -8393,7 +8741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q34",
@@ -8417,7 +8766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q35",
@@ -8441,7 +8791,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q36",
@@ -8463,9 +8814,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 171,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.5c",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q37",
@@ -8487,9 +8839,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 171,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q38",
@@ -8511,9 +8864,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2019w.pdf",
   "source_page": 171,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q39",
@@ -8537,7 +8891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q40",
@@ -8561,7 +8916,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q41",
@@ -8585,7 +8941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q42",
@@ -8609,7 +8966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q43",
@@ -8633,7 +8991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q44",
@@ -8657,7 +9016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q45",
@@ -8681,7 +9041,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2019-op-q46",
@@ -8705,7 +9066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q47",
@@ -8729,7 +9091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2019-op-q48",
@@ -8753,7 +9116,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q1",
@@ -8777,7 +9141,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q2",
@@ -8801,7 +9166,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q3",
@@ -8825,7 +9191,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q4",
@@ -8847,9 +9214,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 56,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.G.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q5",
@@ -8873,7 +9241,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q6",
@@ -8897,7 +9266,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q7",
@@ -8921,7 +9291,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q8",
@@ -8945,7 +9316,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q9",
@@ -8969,7 +9341,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q10",
@@ -8993,7 +9366,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q11",
@@ -9017,7 +9391,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q12",
@@ -9041,7 +9416,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q13",
@@ -9065,7 +9441,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q14",
@@ -9089,7 +9466,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q15",
@@ -9113,7 +9491,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q16",
@@ -9137,7 +9516,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q17",
@@ -9159,9 +9539,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 57,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q18",
@@ -9185,7 +9566,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q19",
@@ -9209,7 +9591,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2021-op-q20",
@@ -9233,7 +9616,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q21",
@@ -9257,7 +9641,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q22",
@@ -9279,9 +9664,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 57,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q23",
@@ -9305,7 +9691,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2021-op-q24",
@@ -9327,9 +9714,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 57,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q25",
@@ -9353,7 +9741,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q26",
@@ -9377,7 +9766,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q27",
@@ -9401,7 +9791,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q28",
@@ -9425,7 +9816,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q29",
@@ -9447,9 +9839,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 57,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.5c",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q30",
@@ -9471,9 +9864,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 57,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q31",
@@ -9495,9 +9889,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2021w.pdf",
   "source_page": 57,
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q32",
@@ -9521,7 +9916,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q33",
@@ -9545,7 +9941,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q34",
@@ -9569,7 +9966,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q35",
@@ -9593,7 +9991,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q36",
@@ -9617,7 +10016,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q37",
@@ -9641,7 +10041,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q38",
@@ -9665,7 +10066,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers. Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2021-op-q39",
@@ -9689,7 +10091,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q40",
@@ -9713,7 +10116,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2021-op-q41",
@@ -9737,7 +10141,8 @@
   "notes": "Map does not match the 2021 test: it lists 41 questions in Sessions 1 and 2, but the 2021 test was Session 1 only with 26 multiple-choice questions, all released. Every row equals the 2019 map row in the same position (type, points, standard, cluster, subscore), numbered 1-41 instead of 2019's question numbers.",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q1",
@@ -9759,9 +10164,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2022w.pdf",
   "source_page": 164,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.6",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q2",
@@ -9785,7 +10191,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q3",
@@ -9809,7 +10216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q4",
@@ -9831,9 +10239,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2022w.pdf",
   "source_page": 164,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q5",
@@ -9857,7 +10266,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q6",
@@ -9881,7 +10291,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q7",
@@ -9905,7 +10316,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q9",
@@ -9929,7 +10341,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-6.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q10",
@@ -9953,7 +10366,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q11",
@@ -9977,7 +10391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q12",
@@ -9999,9 +10414,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2022w.pdf",
   "source_page": 164,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q14",
@@ -10025,7 +10441,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q15",
@@ -10049,7 +10466,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q18",
@@ -10071,9 +10489,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2022w.pdf",
   "source_page": 164,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-6.SP.7",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q19",
@@ -10097,7 +10516,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q20",
@@ -10121,7 +10541,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q21",
@@ -10145,7 +10566,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q22",
@@ -10169,7 +10591,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2022-op-q24",
@@ -10193,7 +10616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q25",
@@ -10217,7 +10641,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q26",
@@ -10241,7 +10666,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q27",
@@ -10265,7 +10691,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q28",
@@ -10289,7 +10716,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q31",
@@ -10313,7 +10741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q32",
@@ -10337,7 +10766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q33",
@@ -10361,7 +10791,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q34",
@@ -10383,9 +10814,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2022w.pdf",
   "source_page": 165,
   "notes": null,
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q35",
@@ -10407,9 +10839,10 @@
   "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-technical-report-2022w.pdf",
   "source_page": 165,
   "notes": "Subscore is blank in the map for this domain.",
-  "standard_ngls": null,
+  "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q36",
@@ -10433,7 +10866,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q37",
@@ -10457,7 +10891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q38",
@@ -10481,7 +10916,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q39",
@@ -10505,7 +10941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q40",
@@ -10529,7 +10966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q41",
@@ -10553,7 +10991,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": true
+  "needs_review": false,
+  "former_standard": true
  },
  {
   "id": "grade-7-2022-op-q42",
@@ -10577,7 +11016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q43",
@@ -10601,7 +11041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q44",
@@ -10625,7 +11066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q45",
@@ -10649,7 +11091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q46",
@@ -10673,7 +11116,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q47",
@@ -10697,7 +11141,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2022-op-q48",
@@ -10721,7 +11166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q1",
@@ -10745,7 +11191,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q2",
@@ -10769,7 +11216,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q3",
@@ -10793,7 +11241,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q4",
@@ -10817,7 +11266,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q5",
@@ -10841,7 +11291,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q6",
@@ -10865,7 +11316,8 @@
   "notes": "Rebuilt from the PDF text layer: table extraction dropped this row (last row on its page; standard code wrapped over two lines). Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q8",
@@ -10889,7 +11341,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q9",
@@ -10913,7 +11366,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-6.SP.5c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q10",
@@ -10937,7 +11391,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q12",
@@ -10961,7 +11416,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q13",
@@ -10985,7 +11441,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q15",
@@ -11009,7 +11466,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q16",
@@ -11033,7 +11491,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q17",
@@ -11057,7 +11516,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q18",
@@ -11081,7 +11541,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q20",
@@ -11105,7 +11566,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q21",
@@ -11129,7 +11591,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q23",
@@ -11153,7 +11616,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q24",
@@ -11177,7 +11641,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-6.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q25",
@@ -11201,7 +11666,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q27",
@@ -11225,7 +11691,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q29",
@@ -11249,7 +11716,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q30",
@@ -11273,7 +11741,8 @@
   "notes": "Rebuilt from the PDF text layer: table extraction dropped this row (last row on its page; standard code wrapped over two lines). Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q31",
@@ -11297,7 +11766,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-6.SP.5a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q32",
@@ -11321,7 +11791,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q33",
@@ -11345,7 +11816,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q34",
@@ -11369,7 +11841,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q35",
@@ -11393,7 +11866,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q36",
@@ -11417,7 +11891,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q37",
@@ -11441,7 +11916,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q38",
@@ -11465,7 +11941,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": null,
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q39",
@@ -11489,7 +11966,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q40",
@@ -11513,7 +11991,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows). Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q41",
@@ -11537,7 +12016,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q42",
@@ -11561,7 +12041,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.1b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q43",
@@ -11585,7 +12066,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q44",
@@ -11609,7 +12091,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q45",
@@ -11633,7 +12116,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q46",
@@ -11657,7 +12141,8 @@
   "notes": "Rebuilt from the PDF text layer: table extraction dropped this row (last row on its page; standard code wrapped over two lines). Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q47",
@@ -11681,7 +12166,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2023-op-q48",
@@ -11705,7 +12191,8 @@
   "notes": "Map does not match the 2023 test: rows 33-38 carry Grade 3 Common Core codes, and the Grade 7 standards that the released 2023 map gives for Q33-38 appear here on rows 39-44 (Session 2 looks shifted by six rows).",
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q1",
@@ -11729,7 +12216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q2",
@@ -11753,7 +12241,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q3",
@@ -11777,7 +12266,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q4",
@@ -11801,7 +12291,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q5",
@@ -11825,7 +12316,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q7",
@@ -11849,7 +12341,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-6.SP.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q8",
@@ -11873,7 +12366,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q10",
@@ -11897,7 +12391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q11",
@@ -11921,7 +12416,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q13",
@@ -11945,7 +12441,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q14",
@@ -11969,7 +12466,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q15",
@@ -11993,7 +12491,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q17",
@@ -12017,7 +12516,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q18",
@@ -12041,7 +12541,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q19",
@@ -12065,7 +12566,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q21",
@@ -12089,7 +12591,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q22",
@@ -12113,7 +12616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q23",
@@ -12137,7 +12641,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q25",
@@ -12161,7 +12666,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q26",
@@ -12185,7 +12691,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q27",
@@ -12209,7 +12716,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q29",
@@ -12233,7 +12741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q30",
@@ -12257,7 +12766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q31",
@@ -12281,7 +12791,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q32",
@@ -12305,7 +12816,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q33",
@@ -12329,7 +12841,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q34",
@@ -12353,7 +12866,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q35",
@@ -12377,7 +12891,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q36",
@@ -12401,7 +12916,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q37",
@@ -12425,7 +12941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q38",
@@ -12449,7 +12966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q39",
@@ -12473,7 +12991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q40",
@@ -12497,7 +13016,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q41",
@@ -12521,7 +13041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q42",
@@ -12545,7 +13066,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q43",
@@ -12569,7 +13091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q44",
@@ -12593,7 +13116,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q45",
@@ -12617,7 +13141,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q46",
@@ -12641,7 +13166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q47",
@@ -12665,7 +13191,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2024-op-q48",
@@ -12689,7 +13216,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q1",
@@ -12713,7 +13241,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q2",
@@ -12737,7 +13266,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q3",
@@ -12761,7 +13291,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q4",
@@ -12785,7 +13316,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q5",
@@ -12809,7 +13341,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q7",
@@ -12833,7 +13366,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.4",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q8",
@@ -12857,7 +13391,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q9",
@@ -12881,7 +13416,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q10",
@@ -12905,7 +13441,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q12",
@@ -12929,7 +13466,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q13",
@@ -12953,7 +13491,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q14",
@@ -12977,7 +13516,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q16",
@@ -13001,7 +13541,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q17",
@@ -13025,7 +13566,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q19",
@@ -13049,7 +13591,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q20",
@@ -13073,7 +13616,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q21",
@@ -13097,7 +13641,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q23",
@@ -13121,7 +13666,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q24",
@@ -13145,7 +13691,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q25",
@@ -13169,7 +13716,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q27",
@@ -13193,7 +13741,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q28",
@@ -13217,7 +13766,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q29",
@@ -13241,7 +13791,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q31",
@@ -13265,7 +13816,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q32",
@@ -13289,7 +13841,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q33",
@@ -13313,7 +13866,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2d",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q34",
@@ -13337,7 +13891,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4b",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q35",
@@ -13361,7 +13916,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q36",
@@ -13385,7 +13941,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.2",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q37",
@@ -13409,7 +13966,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q38",
@@ -13433,7 +13991,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q39",
@@ -13457,7 +14016,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-6.SP.5a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q40",
@@ -13481,7 +14041,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.2c",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q41",
@@ -13505,7 +14066,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.SP.8a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q42",
@@ -13529,7 +14091,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.4a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q43",
@@ -13553,7 +14116,8 @@
   "notes": null,
   "standard_ngls": "NY-7.NS.1a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q44",
@@ -13577,7 +14141,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q45",
@@ -13601,7 +14166,8 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.2a",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q46",
@@ -13625,7 +14191,8 @@
   "notes": null,
   "standard_ngls": "NY-7.EE.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q47",
@@ -13649,7 +14216,8 @@
   "notes": "Subscore is blank in the map for this domain.",
   "standard_ngls": "NY-7.G.1",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  },
  {
   "id": "grade-7-2025-op-q48",
@@ -13673,6 +14241,7 @@
   "notes": null,
   "standard_ngls": "NY-7.RP.3",
   "secondary_standards_ngls": [],
-  "needs_review": false
+  "needs_review": false,
+  "former_standard": false
  }
 ]

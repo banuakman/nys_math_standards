@@ -117,13 +117,22 @@ Not part of the matching rule; listed for information. In 2023-2025 every 2- and
 
 Each cell is **scored / released**: questions on the whole test (operational map) and questions released. Primary standard only; a blank cell means none.
 
-- Every question counts under its Next Generation standard from `data/crosswalk.json` (step 3). Common Core codes count under the Next Generation standard they map to directly (for example 7.RP.A.2b under NY-7.RP.2b).
-- Rows marked *(review)* are Common Core codes with no clean Next Generation equivalent. They are counted under their own code until a teacher decides; `reports/03-crosswalk.md` lists them.
+- Every question counts under its Next Generation standard from `data/crosswalk.json`. Common Core codes count under the Next Generation standard they map to directly (for example 7.RP.A.2b under NY-7.RP.2b) or under the standard a teacher chose on 2026-11-30 (for example 7.SP.C.5 under NY-6.SP.6); `reports/03-crosswalk.md` lists those decisions.
+- The rows come in three groups. **Grade 7 standards** lists every Grade 7 standard, including those with no questions. **Grade 6 standards tested on Grade 7 tests** lists the Grade 6 standards with questions: some questions were mapped to a Grade 6 standard as printed, and four Common Core Grade 7 statistics and probability standards moved to Grade 6. **Former standards** are 7.SP.1, 7.SP.2 and 6.SP.4: tested before 2023 and no longer in Grade 7, so they keep their Common Core code.
 - † map does not match the test: released count only (– / n).
 - ‡ no map published: released count only (– / n).
 - **Total** adds the scored count for each year with a usable map and the released count for 2021, 2023 and 2026.
 - Summary is a one-sentence summary written for this project (`data/standards.json`), not NYSED's wording.
-- All Grade 7 standards are listed, including those with no questions. Grade 6 rows appear because some Grade 7 questions are mapped to Grade 6 standards. The six Grade 3 codes in the 2023 map are excluded and not counted.
+- The six Grade 3 codes in the 2023 map are excluded and not counted.
+
+| Group | Standards | Released questions | Total |
+|---|---|---|---|
+| Grade 7 standards | 37 | 391 | 520 |
+| Grade 6 standards tested on Grade 7 tests | 9 | 32 | 43 |
+| Former standards | 3 | 12 | 23 |
+| **All** | 49 | 435 | 586 |
+
+### Grade 7 standards
 
 | Standard | Summary | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2021 † | 2022 | 2023 † | 2024 | 2025 | 2026 ‡ | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -150,36 +159,43 @@ Each cell is **scored / released**: questions on the whole test (operational map
 | NY-7.EE.3 | Solve multi-step problems with rational numbers in any form and check answers by estimating. | 3 / 2 | 3 / 2 | 3 / 2 | 3 / 2 | 4 / 3 | 3 / 2 | 5 / 2 | – / 3 | 4 / 4 | – / 3 | 3 / 1 | 3 / 3 | – / 3 | 43 |
 | NY-7.EE.4 | Write and solve simple equations and inequalities for word problems. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | NY-7.EE.4a | Solve word problems with equations like px + q = r and p(x + q) = r. | 4 / 2 | 4 / 3 | 3 / 1 | 5 / 4 | 3 / 2 | 2 / 2 | 3 / 3 | – / 1 | 2 / 1 | – / 1 | 2 / 2 | 3 / 2 | – / 3 | 36 |
-| NY-7.EE.4b | Solve word problems with inequalities like px + q > r and graph the solutions. |  |  |  |  |  |  |  |  |  | – / 2 | 2 / 2 | 2 / 2 | – / 2 | 8 |
+| NY-7.EE.4b | Solve word problems with inequalities like px + q > r and graph the solutions. | 2 / 0 | 3 / 2 | 2 / 2 | 2 / 2 | 2 / 2 | 3 / 2 | 2 / 2 | – / 1 | 2 / 1 | – / 2 | 2 / 2 | 2 / 2 | – / 2 | 27 |
 | NY-7.G.1 | Solve scale drawing problems, including actual lengths and areas. | 2 / 0 | 2 / 1 | 1 / 0 | 2 / 1 | 3 / 3 | 2 / 2 | 1 / 1 | – / 1 | 2 / 1 | – / 1 | 1 / 1 | 1 / 1 | – / 2 | 21 |
 | NY-7.G.2 | Draw triangles from given angles or sides and decide if the triangle is unique. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | NY-7.G.3 | Describe the cross-sections from slicing prisms and pyramids parallel or perpendicular to the base. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| NY-7.G.4 | Use the area and circumference formulas for circles to solve problems. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NY-7.G.4 | Use the area and circumference formulas for circles to solve problems. | 3 / 0 | 2 / 1 | 3 / 2 | 2 / 1 | 3 / 2 | 1 / 1 | 1 / 1 | – / 1 |  |  |  |  |  | 16 |
 | NY-7.G.5 | Use angle relationships to write and solve equations for an unknown angle. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | NY-7.G.6 | Solve area, surface area, and volume problems for figures made of triangles, trapezoids, and prisms. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | NY-7.SP.1 | Make and read box plots, find the interquartile range, and identify outliers. |  |  |  |  |  |  |  |  |  |  | 1 / 1 | 1 / 0 | – / 1 | 3 |
-| NY-7.SP.3 | Judge informally how much two data distributions overlap. |  |  |  |  |  |  |  |  |  |  | 1 / 1 | 1 / 1 | – / 1 | 3 |
-| NY-7.SP.4 | Compare two populations using measures of center and variability. |  |  |  |  |  |  |  |  |  | – / 1 | 1 / 0 | 1 / 0 | – / 1 | 4 |
+| NY-7.SP.3 | Judge informally how much two data distributions overlap. | 1 / 0 | 1 / 1 |  | 1 / 1 | 1 / 1 | 1 / 1 |  |  |  |  | 1 / 1 | 1 / 1 | – / 1 | 8 |
+| NY-7.SP.4 | Compare two populations using measures of center and variability. | 1 / 0 | 1 / 0 | 2 / 1 | 1 / 0 | 1 / 1 |  |  |  | 1 / 1 | – / 1 | 1 / 0 | 1 / 0 | – / 1 | 11 |
 | NY-7.SP.8 | Find probabilities of compound events using lists, tables, tree diagrams, and simulation. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | NY-7.SP.8a | Understand a compound event's probability as the fraction of outcomes where it occurs. |  |  |  | 1 / 1 |  |  |  |  |  | – / 1 | 2 / 1 | 2 / 1 |  | 6 |
 | NY-7.SP.8b | Represent sample spaces for compound events and identify the outcomes in an event. |  | 1 / 1 |  |  |  |  |  |  | 1 / 1 | – / 1 |  | 1 / 1 | – / 1 | 5 |
 | NY-7.SP.8c | Design and use a simulation to estimate compound event frequencies. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Subtotal** | | **49 / 14** | **50 / 32** | **50 / 30** | **49 / 36** | **48 / 43** | **34 / 29** | **34 / 29** | **– / 22** | **35 / 27** | **– / 29** | **40 / 30** | **40 / 30** | **– / 40** | **520** |
+
+### Grade 6 standards tested on Grade 7 tests
+
+| Standard | Summary | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2021 † | 2022 | 2023 † | 2024 | 2025 | 2026 ‡ | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | NY-6.SP.2 | Understand that a quantitative data set has a center, spread, and overall shape. |  | 1 / 1 |  |  |  |  |  |  |  |  | 1 / 1 |  |  | 2 |
 | NY-6.SP.3 | Know a measure of center summarizes data in one number and variation describes spread. |  |  |  |  | 1 / 0 |  |  |  | 1 / 1 |  |  |  |  | 2 |
 | NY-6.SP.5a | Report the number of observations in a data set. |  |  |  |  |  |  |  |  |  | – / 1 |  | 1 / 1 |  | 2 |
 | NY-6.SP.5b | Describe what was measured, how it was measured, and its units. |  |  |  |  |  |  |  |  |  |  |  |  | – / 1 | 1 |
-| NY-6.SP.5c | Find range and measures of center and describe patterns and unusual values. |  |  |  |  |  |  |  |  |  | – / 1 |  |  |  | 1 |
-| NY-6.SP.7 | Estimate a simple event's probability from long-run relative frequency, and predict frequencies. |  |  |  |  |  |  |  |  |  |  |  |  | – / 1 | 1 |
-| 6.SP.4 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 |  | 1 / 1 |  |  | 1 / 1 |  |  |  |  |  |  |  | 3 |
-| 6.SP.5c (review) | Common Core code waiting on review; see reports/03-crosswalk.md |  |  |  |  |  |  | 1 / 1 |  |  |  |  |  |  | 1 |
-| 7.EE.4b (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 2 / 0 | 3 / 2 | 2 / 2 | 2 / 2 | 2 / 2 | 3 / 2 | 2 / 2 | – / 1 | 2 / 1 |  |  |  |  | 19 |
-| 7.G.4 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 3 / 0 | 2 / 1 | 3 / 2 | 2 / 1 | 3 / 2 | 1 / 1 | 1 / 1 | – / 1 |  |  |  |  |  | 16 |
-| 7.SP.1 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 0 | 1 / 1 | – / 1 | 1 / 0 |  |  |  |  | 9 |
-| 7.SP.2 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 2 / 0 | 2 / 2 | 1 / 0 | 1 / 1 |  | 1 / 0 | 2 / 1 | – / 1 | 1 / 1 |  |  |  |  | 11 |
-| 7.SP.3 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 1 |  | 1 / 1 | 1 / 1 | 1 / 1 |  |  |  |  |  |  |  | 5 |
-| 7.SP.4 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 0 | 2 / 1 | 1 / 0 | 1 / 1 |  |  |  | 1 / 1 |  |  |  |  | 7 |
-| 7.SP.5 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 |  |  | 1 / 1 |  |  |  |  | 7 |
-| 7.SP.6 (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 3 / 1 | 3 / 2 | 3 / 1 | 2 / 2 | 2 / 2 | 1 / 1 | 2 / 2 | – / 1 | 1 / 0 |  |  |  |  | 18 |
-| 7.SP.7a (review) | Common Core code waiting on review; see reports/03-crosswalk.md |  |  |  |  | 1 / 1 |  |  |  |  |  |  |  |  | 1 |
-| 7.SP.7b (review) | Common Core code waiting on review; see reports/03-crosswalk.md | 1 / 0 |  | 1 / 1 |  |  | 2 / 2 | 1 / 0 | – / 1 | 1 / 1 |  |  |  |  | 7 |
-| **Total** | | **58 / 15** | **58 / 37** | **58 / 34** | **54 / 41** | **54 / 48** | **41 / 34** | **41 / 34** | **– / 26** | **41 / 31** | **– / 31** | **41 / 31** | **41 / 31** | **– / 42** | **586** |
+| NY-6.SP.5c | Find range and measures of center and describe patterns and unusual values. |  |  |  |  |  |  | 1 / 1 |  |  | – / 1 |  |  |  | 2 |
+| NY-6.SP.6 | Understand probability as a number from 0 to 1 that shows how likely an event is. | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 |  |  | 1 / 1 |  |  |  |  | 7 |
+| NY-6.SP.7 | Estimate a simple event's probability from long-run relative frequency, and predict frequencies. | 3 / 1 | 3 / 2 | 3 / 1 | 2 / 2 | 2 / 2 | 1 / 1 | 2 / 2 | – / 1 | 1 / 0 |  |  |  | – / 1 | 19 |
+| NY-6.SP.8a | Use a model with equally likely outcomes to find probabilities of simple events. |  |  |  |  | 1 / 1 |  |  |  |  |  |  |  |  | 1 |
+| NY-6.SP.8b | Build a probability model from frequencies observed in data from a chance process. | 1 / 0 |  | 1 / 1 |  |  | 2 / 2 | 1 / 0 | – / 1 | 1 / 1 |  |  |  |  | 7 |
+| **Subtotal** | | **5 / 1** | **5 / 3** | **5 / 3** | **3 / 3** | **5 / 4** | **4 / 4** | **4 / 3** | **– / 2** | **4 / 3** | **– / 2** | **1 / 1** | **1 / 1** | **– / 2** | **43** |
+
+### Former standards
+
+| Standard | Summary | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2021 † | 2022 | 2023 † | 2024 | 2025 | 2026 ‡ | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6.SP.4 (former) | Former standard: display numerical data in dot plots, histograms, and box plots. | 1 / 0 |  | 1 / 1 |  |  | 1 / 1 |  |  |  |  |  |  |  | 3 |
+| 7.SP.1 (former) | Former standard: understand random sampling and why representative samples support inferences. | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 0 | 1 / 1 | – / 1 | 1 / 0 |  |  |  |  | 9 |
+| 7.SP.2 (former) | Former standard: use random samples to draw inferences about a population and gauge variation. | 2 / 0 | 2 / 2 | 1 / 0 | 1 / 1 |  | 1 / 0 | 2 / 1 | – / 1 | 1 / 1 |  |  |  |  | 11 |
+| **Subtotal** | | **4 / 0** | **3 / 2** | **3 / 1** | **2 / 2** | **1 / 1** | **3 / 1** | **3 / 2** | **– / 2** | **2 / 1** | **– / 0** | **0 / 0** | **0 / 0** | **– / 0** | **23** |
+

@@ -605,6 +605,20 @@
       "transcription_note": null
     },
     {
+      "code": "NY-6.SP.6",
+      "grade": 6,
+      "parent_code": null,
+      "domain_code": "SP",
+      "domain_name": "Statistics and Probability",
+      "cluster_heading": "Investigate chance processes and develop, use, and evaluate probability models.",
+      "description": "Understand that the probability of a chance event is a number between 0 and 1 inclusive, that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around ½ indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
+      "short_description": "Understand probability as a number from 0 to 1 that shows how likely an event is.",
+      "short_description_is_summary": true,
+      "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/nys-next-generation-mathematics-p-12-standards.pdf",
+      "source_page": 88,
+      "transcription_note": null
+    },
+    {
       "code": "NY-6.SP.7",
       "grade": 6,
       "parent_code": null,
@@ -617,6 +631,48 @@
       "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/nys-next-generation-mathematics-p-12-standards.pdf",
       "source_page": 88,
       "transcription_note": null
+    },
+    {
+      "code": "NY-6.SP.8",
+      "grade": 6,
+      "parent_code": null,
+      "domain_code": "SP",
+      "domain_name": "Statistics and Probability",
+      "cluster_heading": "Investigate chance processes and develop, use, and evaluate probability models.",
+      "description": "Develop a probability model and use it to find probabilities of simple events. Compare probabilities from a model to observed frequencies; if the agreement is not good, explain possible sources of the discrepancy.",
+      "short_description": "Build a probability model for simple events and compare it to observed frequencies.",
+      "short_description_is_summary": true,
+      "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/nys-next-generation-mathematics-p-12-standards.pdf",
+      "source_page": 88,
+      "transcription_note": null
+    },
+    {
+      "code": "NY-6.SP.8a",
+      "grade": 6,
+      "parent_code": "NY-6.SP.8",
+      "domain_code": "SP",
+      "domain_name": "Statistics and Probability",
+      "cluster_heading": "Investigate chance processes and develop, use, and evaluate probability models.",
+      "description": "Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of simple events. e.g., The probability of rolling a six-sided fair number cube and landing on a 2 is 1/6. The probability of landing on an even number is 3/6.",
+      "short_description": "Use a model with equally likely outcomes to find probabilities of simple events.",
+      "short_description_is_summary": true,
+      "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/nys-next-generation-mathematics-p-12-standards.pdf",
+      "source_page": 88,
+      "transcription_note": "Stacked fractions in this standard do not read in order from the PDF text layer; the description was transcribed from the rendered page."
+    },
+    {
+      "code": "NY-6.SP.8b",
+      "grade": 6,
+      "parent_code": "NY-6.SP.8",
+      "domain_code": "SP",
+      "domain_name": "Statistics and Probability",
+      "cluster_heading": "Investigate chance processes and develop, use, and evaluate probability models.",
+      "description": "Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. e.g., Find the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies?",
+      "short_description": "Build a probability model from frequencies observed in data from a chance process.",
+      "short_description_is_summary": true,
+      "source_pdf_url": "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/nys-next-generation-mathematics-p-12-standards.pdf",
+      "source_page": 88,
+      "transcription_note": "Stacked fractions in this standard do not read in order from the PDF text layer; the description was transcribed from the rendered page."
     }
   ]
 }

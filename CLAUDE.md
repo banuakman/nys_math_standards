@@ -24,7 +24,8 @@ though the domain is nysedregents.org.
 2. Older years: questions mapped to Common Core codes appear under the
    equivalent Next Generation standard, and the original code is always kept
    and shown. Where there is no clean one-to-one equivalent, do not guess:
-   put the item on a review list for the teacher.
+   put the item on a review list for the teacher. (The list of twelve was
+   decided on 2026-11-30; see decision 18.)
 3. Secondary standards: a question appears under its primary standard and
    under each secondary standard. Secondary matches are visibly marked.
 4. Hosting: static Next.js site on Vercel. The dataset is JSON committed to
@@ -36,8 +37,10 @@ though the domain is nysedregents.org.
    the app shows the item ID where the question number would be.
 7. 2021 repeats: keep both records. Set repeat_of (the id of the earlier
    record) only when key, standard and question text all match; never infer a
-   repeat from the map alone. The app collapses a linked pair into one row
-   marked "also on the 2021 test".
+   repeat from the map alone. The app shows a 2021 repeat under both years
+   (it does not collapse the pair into one row); keep repeat_of in the data
+   and show a note on both rows that the question also appeared in the other
+   year. (Changed 2026-12-02; this replaces the earlier "show once" rule.)
 8. 2015 percent correct: store p_value as a decimal (84% -> 0.84) and keep the
    printed string in p_value_printed.
 9. Two codes on one line (2013 "7.SP.6; 7.SP.7a"): the first is primary, the
@@ -73,6 +76,23 @@ though the domain is nysedregents.org.
     item maps. There is no 2026 report yet. The 2021 and 2023 maps do not match
     their tests: they are extracted as printed with map_matches_test false, and
     the counts report shows released counts only for those years.
+18. Teacher decisions on the twelve review standards (decided by a teacher as
+    reviewer on 2026-11-30, sent 2026-12-02; recorded in pipeline/09_crosswalk.py):
+    - Same-numbered Next Generation standard (match_type "teacher_decision"):
+      7.EE.4b -> NY-7.EE.4b, 7.G.4 -> NY-7.G.4, 7.SP.3 -> NY-7.SP.3,
+      7.SP.4 -> NY-7.SP.4, 6.SP.5c -> NY-6.SP.5c.
+    - Grade 6 standard (match_type "teacher_decision"): 7.SP.5 -> NY-6.SP.6,
+      7.SP.6 -> NY-6.SP.7, 7.SP.7a -> NY-6.SP.8a, 7.SP.7b -> NY-6.SP.8b.
+    - Former standards, tested before 2023 and no longer in Grade 7
+      (match_type "former", ngls_code null): 7.SP.1, 7.SP.2, 6.SP.4. Records
+      whose primary code is one of these have former_standard true.
+    Every teacher_decision entry carries decision_date 2026-11-30. No crosswalk
+    entry may be "review"; validate_crosswalk.py fails if one is. The counts
+    report has three groups: Grade 7 standards, Grade 6 standards tested on
+    Grade 7 tests, and former standards.
+19. Worksheets (version 2): every exported worksheet includes space to work
+    under each question, and shows each question's year and question number
+    (the item ID for 2013-2015, per decision 6).
 
 ## What an early look at the PDFs showed (verify, do not assume)
 Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
