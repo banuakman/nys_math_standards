@@ -270,8 +270,8 @@
         "--qb-size-page-max",
         "--qb-space-gap-md",
         "--qb-space-gap-sm",
-        "--qb-space-inset-page",
-        "--qb-space-inset-surface"
+        "--qb-space-inset-region-block",
+        "--qb-space-inset-region-inline"
       ]
     },
     {

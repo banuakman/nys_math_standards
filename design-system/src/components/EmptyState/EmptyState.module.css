@@ -3,7 +3,8 @@
   flex-direction: column;
   align-items: center;
   gap: var(--qb-space-gap-md);
-  padding: var(--qb-space-inset-page) var(--qb-space-inset-surface);
+  padding-block: var(--qb-space-inset-region-block);
+  padding-inline: var(--qb-space-inset-region-inline);
   border: var(--qb-border-width-default) solid var(--qb-color-border-default);
   border-radius: var(--qb-radius-surface);
   background: var(--qb-color-background-surface);

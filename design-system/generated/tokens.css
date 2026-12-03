@@ -41,6 +41,8 @@
   --qb-space-inset-cell-inline: 12px;
   --qb-space-inset-surface: 16px;
   --qb-space-inset-page: 24px;
+  --qb-space-inset-region-block: 48px;
+  --qb-space-inset-region-inline: 32px;
   --qb-radius-control: 6px;
   --qb-radius-surface: 8px;
   --qb-border-width-default: 1px;
