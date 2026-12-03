@@ -1,0 +1,10 @@
+/* Page-level base styles for the app, from semantic tokens only (design-system/docs/components.md:
+   "the app sets its own page styles"). Nothing else in /web has CSS. */
+body {
+  margin: 0;
+  background: var(--qb-color-background-page);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+}

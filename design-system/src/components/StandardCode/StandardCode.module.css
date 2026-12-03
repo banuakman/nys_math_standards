@@ -9,7 +9,9 @@
 }
 
 .code {
-  color: var(--qb-color-content-default);
+  white-space: nowrap;
+  /* Inherit so a code inside a Link takes the link colour, and a muted row greys it. */
+  color: inherit;
   font-family: var(--qb-font-family-code);
   font-size: var(--qb-font-size-body);
 }

@@ -4,7 +4,8 @@
   "description": "NYS Math Question Bank: data pipeline (Python), design system and web app (TypeScript).",
   "license": "MIT",
   "workspaces": [
-    "design-system"
+    "design-system",
+    "web"
   ],
   "engines": {
     "node": ">=20.19"

@@ -1,4 +1,5 @@
 .wrapper {
+  position: relative;
   overflow-x: auto;
   border: var(--qb-border-width-default) solid var(--qb-color-border-default);
   border-radius: var(--qb-radius-surface);
