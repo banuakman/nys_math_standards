@@ -47,6 +47,20 @@ Chosen by Claude, not yet reviewed:
   standard visually-hidden box, marked `qb-exception`. `validate` reports
   marked lines instead of failing them.
 
+## Added 2026-12-03 for the version 1 site (approved by the repo owner)
+
+- Divider (Base UI Separator, horizontal only, `color-border-default`).
+- Select (Base UI Select). Chosen by Claude, not yet reviewed: the open
+  indicator is the text character ▾ and the selected mark is ✓ (there are
+  no icons); the list opens below the trigger (`alignItemWithTrigger`
+  off), offset by `space-gap-xs`; the list items reuse the chip insets;
+  there is no z-index token, so the popup relies on Base UI's positioner.
+- Tag `hint`: a focusable tag (a Base UI Button that does nothing on press)
+  that triggers Tooltip. Its dotted underline and help cursor were chosen
+  by Claude, not yet reviewed.
+- DataTable `rowTone` (`muted` uses `color-content-muted`, 7.5:1 on surface)
+  and `onSortChange`.
+
 ## Missing pieces
 
 - No Text component: body paragraphs use plain elements. Heading covers
@@ -54,7 +68,7 @@ Chosen by Claude, not yet reviewed:
 - EmptyState was added as the benchmark 4.6 test and now composes Heading
   and the region padding tokens. It is in review on PR 6. No loading or
   error state for a region.
-- No checkbox, select, dialog or pagination.
+- No checkbox, dialog or pagination.
 - No icons.
 - Link is a plain `<a>`; it does not integrate with Next.js client
   routing yet.

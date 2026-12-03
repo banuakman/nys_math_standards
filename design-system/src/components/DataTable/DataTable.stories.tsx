@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, within } from 'storybook/test';
+import { expect, fn, userEvent, within } from 'storybook/test';
 import { Link } from '../Link/Link';
 import { StandardCode } from '../StandardCode/StandardCode';
 import { DataTable, type DataTableColumn } from './DataTable';
@@ -63,5 +63,24 @@ export const SortsOnClick: Story = {
     await expect(yearHeader).toHaveAttribute('aria-sort', 'ascending');
     const firstCell = canvas.getAllByRole('row')[1]?.querySelector('td');
     await expect(firstCell).toHaveTextContent('2015');
+  },
+};
+
+/** rowTone="muted" greys rows with nothing to show, such as a standard with no released questions. */
+export const MutedRows: Story = {
+  args: { rowTone: (r: Question) => (r.pValue === null ? 'muted' : 'default') },
+  play: async ({ canvasElement }) => {
+    const rowsEls = within(canvasElement).getAllByRole('row');
+    await expect(rowsEls.filter((r) => r.getAttribute('data-tone') === 'muted')).toHaveLength(1);
+  },
+};
+
+/** onSortChange reports the user's sort, for example so a CSV export follows the order on screen. */
+export const ReportsSortChange: Story = {
+  args: { onSortChange: fn() },
+  play: async ({ canvasElement, args }) => {
+    const yearHeader = within(canvasElement).getByRole('columnheader', { name: /Year/ });
+    await userEvent.click(within(yearHeader).getByRole('button'));
+    await expect(args.onSortChange).toHaveBeenCalledWith({ columnId: 'year', direction: 'ascending' });
   },
 };

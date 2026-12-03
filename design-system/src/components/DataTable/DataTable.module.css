@@ -74,3 +74,8 @@
   color: var(--qb-color-content-muted);
   text-align: center;
 }
+
+/* Records that exist but have nothing to show, such as a standard with no questions. */
+.row[data-tone='muted'] .td {
+  color: var(--qb-color-content-muted);
+}

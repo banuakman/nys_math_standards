@@ -108,7 +108,7 @@
       "summary": "DataTable: rows of records with the same fields, such as released questions.",
       "useWhen": "the user compares records across the same columns, such as year, question number, standard and p-value.",
       "dontUseWhen": "items are not comparable or have one field each (use Stack); the layout is not tabular data (use Columns or Grid).",
-      "options": "caption, captionVisibility (visible | hidden), columns (header, cell, sortValue, numeric), emptyMessage, initialSort.",
+      "options": "caption, captionVisibility (visible | hidden), columns (header, cell, sortValue, numeric), emptyMessage, initialSort, rowTone (default | muted), onSortChange.",
       "notes": "Renders a real <table> with <caption> and <th scope=\"col\"> in server HTML, so it reads without JavaScript. TanStack Table handles sorting; Base UI Button is the sort control.",
       "props": [
         {
@@ -164,11 +164,27 @@
         },
         {
           "name": "initialSort",
-          "type": "{ columnId: string; direction: SortDirection; }",
+          "type": "DataTableSort",
           "allowedValues": null,
           "required": false,
           "default": "undefined",
           "description": "The sort applied before any user interaction, also in server HTML."
+        },
+        {
+          "name": "onSortChange",
+          "type": "((sort: DataTableSort | null) => void)",
+          "allowedValues": null,
+          "required": false,
+          "default": null,
+          "description": "Called when the user changes the sort, with the new sort or null when unsorted."
+        },
+        {
+          "name": "rowTone",
+          "type": "((row: TData) => RowTone)",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "Tone of each row. muted greys the row's text, for records that exist but have nothing to show, such as a standard with no questions. Links keep their accent colour."
         }
       ],
       "stories": [
@@ -176,7 +192,9 @@
         "SortedByYearDescending",
         "HiddenCaption",
         "Empty",
-        "SortsOnClick"
+        "SortsOnClick",
+        "MutedRows",
+        "ReportsSortChange"
       ],
       "tokens": [
         "--qb-border-width-default",
@@ -198,6 +216,26 @@
         "--qb-space-inset-cell-block",
         "--qb-space-inset-cell-inline",
         "--qb-space-inset-surface"
+      ]
+    },
+    {
+      "name": "Divider",
+      "kind": "component",
+      "file": "src/components/Divider/Divider.tsx",
+      "import": "import { Divider } from '@qb/design-system';",
+      "summary": "Divider: a thin horizontal line between page regions.",
+      "useWhen": "two page-level regions need a visible boundary, such as under the page header and above the page footer.",
+      "dontUseWhen": "separating items in a list or rows in a table (use Stack gap or DataTable); grouping related content (use spacing); the line would be vertical (not supported).",
+      "options": "none. It is always horizontal, full width, and uses the decorative border colour.",
+      "notes": "Wraps Base UI Separator (role=\"separator\", horizontal). The line uses color-border-default, a decorative border, so it is not in the contrast list.",
+      "props": [],
+      "stories": [
+        "Default",
+        "BetweenRegions"
+      ],
+      "tokens": [
+        "--qb-border-width-default",
+        "--qb-color-border-default"
       ]
     },
     {
@@ -604,6 +642,112 @@
       ]
     },
     {
+      "name": "Select",
+      "kind": "component",
+      "file": "src/components/Select/Select.tsx",
+      "import": "import { Select } from '@qb/design-system';",
+      "summary": "Select: a labelled control for picking one value from a fixed list.",
+      "useWhen": "the user picks exactly one value from an ordered list too long for chips, such as the first and last year of a year range.",
+      "dontUseWhen": "several values can be on at once, or the list is short enough to show (use FilterChip); the setting is on or off (use Switch); the user types to find (use SearchField).",
+      "options": "value / defaultValue, name, disabled.",
+      "notes": "Wraps Base UI Select, which owns the listbox role, keyboard navigation, typeahead, focus return and the hidden form input. The popup opens below the trigger.",
+      "props": [
+        {
+          "name": "label",
+          "type": "string",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "The field's visible label, such as \"From year\"."
+        },
+        {
+          "name": "options",
+          "type": "SelectOption[]",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "The choices, in display order."
+        },
+        {
+          "name": "defaultValue",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "The value chosen at first, for an uncontrolled select."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "allowedValues": [
+            true,
+            false
+          ],
+          "required": false,
+          "default": "false",
+          "description": ""
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "The form field name, for a hidden input submitted with a form."
+        },
+        {
+          "name": "onValueChange",
+          "type": "((value: string) => void)",
+          "allowedValues": null,
+          "required": false,
+          "default": null,
+          "description": "Called with the new value when the user picks an option."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "The chosen value, for a controlled select."
+        }
+      ],
+      "stories": [
+        "Default",
+        "Disabled",
+        "YearRange",
+        "PicksAnOption"
+      ],
+      "tokens": [
+        "--qb-border-width-default",
+        "--qb-border-width-focus",
+        "--qb-color-background-accent-subtle",
+        "--qb-color-background-disabled",
+        "--qb-color-background-hover",
+        "--qb-color-background-surface",
+        "--qb-color-border-disabled",
+        "--qb-color-border-focus",
+        "--qb-color-border-strong",
+        "--qb-color-content-accent",
+        "--qb-color-content-default",
+        "--qb-color-content-disabled",
+        "--qb-color-content-muted",
+        "--qb-font-family-ui",
+        "--qb-font-line-height-body",
+        "--qb-font-numeric-tabular",
+        "--qb-font-size-body",
+        "--qb-font-weight-strong",
+        "--qb-radius-control",
+        "--qb-space-gap-md",
+        "--qb-space-gap-sm",
+        "--qb-space-gap-xs",
+        "--qb-space-inset-chip-block",
+        "--qb-space-inset-chip-inline",
+        "--qb-space-inset-control-block",
+        "--qb-space-inset-control-inline"
+      ]
+    },
+    {
       "name": "StandardCode",
       "kind": "component",
       "file": "src/components/StandardCode/StandardCode.tsx",
@@ -777,11 +921,11 @@
       "kind": "component",
       "file": "src/components/Tag/Tag.tsx",
       "import": "import { Tag } from '@qb/design-system';",
-      "summary": "Tag: a short, non-interactive label on an item.",
-      "useWhen": "an item needs a one- or two-word marker, such as \"Secondary\", \"Former standard\" or \"Repeat\".",
+      "summary": "Tag: a short label on an item, optionally with a hint.",
+      "useWhen": "an item needs a one- or two-word marker, such as \"Secondary\", \"Former standard\" or \"Repeat\"; with hint, when the marker needs a one-sentence explanation, such as \"Calculated\" next to a p-value.",
       "dontUseWhen": "the user can click it to filter (use FilterChip); the text is a standard code (use StandardCode); the text is a full sentence.",
-      "options": "tone (neutral | notice | danger). There is no accent tone: accent is for links, selection and the one primary action.",
-      "notes": "A native <span>: it has no behaviour to wrap.",
+      "options": "tone (neutral | notice | danger), hint. There is no accent tone: accent is for links, selection and the one primary action.",
+      "notes": "A native <span>. With hint it is a Base UI Button (focusable, type=\"button\", does nothing on press) used as the trigger of Tooltip, which owns the hover and focus timing and wires aria-describedby.",
       "props": [
         {
           "name": "children",
@@ -790,6 +934,14 @@
           "required": true,
           "default": null,
           "description": "One or two words, such as \"Secondary\" or \"Former standard\"."
+        },
+        {
+          "name": "hint",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "A one-sentence explanation shown in a Tooltip on hover and keyboard focus, such as how a value was calculated. When set, the tag becomes focusable so keyboard users can reach the hint. The page must also say it in text: tooltips need JavaScript and do not open on touch."
         },
         {
           "name": "tone",
@@ -808,15 +960,18 @@
         "Neutral",
         "Notice",
         "NoticeFormerStandard",
-        "Danger"
+        "Danger",
+        "WithHint"
       ],
       "tokens": [
         "--qb-border-width-default",
+        "--qb-border-width-focus",
         "--qb-color-background-danger",
         "--qb-color-background-notice",
         "--qb-color-background-surface",
         "--qb-color-border-danger",
         "--qb-color-border-default",
+        "--qb-color-border-focus",
         "--qb-color-border-notice",
         "--qb-color-content-danger",
         "--qb-color-content-muted",
