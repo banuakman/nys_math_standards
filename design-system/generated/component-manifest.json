@@ -806,7 +806,6 @@
         "ItemId"
       ],
       "tokens": [
-        "--qb-color-content-default",
         "--qb-color-content-muted",
         "--qb-font-family-code",
         "--qb-font-family-ui",
