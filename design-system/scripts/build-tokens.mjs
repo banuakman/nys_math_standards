@@ -187,7 +187,9 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       let current = '';
       try {
         current = readFileSync(join(outDir, f), 'utf8');
-      } catch {}
+      } catch {
+        // Missing file: treated as out of date.
+      }
       const expected = f.endsWith('.css') ? result.css : f.endsWith('.ts') ? result.ts : result.json;
       return current !== expected;
     });

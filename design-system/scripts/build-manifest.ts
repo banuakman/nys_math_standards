@@ -67,7 +67,7 @@ function propRecord(prop: PropItem): ManifestProp {
     type: t.raw ?? t.name,
     allowedValues: allowed,
     required: prop.required,
-    default: def === undefined || def === null || def === 'undefined' ? null : String(def),
+    default: def === undefined || def === null ? null : String(def),
     description: prop.description.replace(/\s+/g, ' ').trim(),
   };
 }

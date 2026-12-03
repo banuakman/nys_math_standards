@@ -23,7 +23,12 @@
     "build-storybook": "storybook build",
     "test": "vitest run",
     "test:stories": "vitest run --project storybook",
-    "test:unit": "vitest run --project unit"
+    "test:unit": "vitest run --project unit",
+    "validate": "tsx scripts/validate.ts",
+    "check:contrast": "tsx scripts/check-contrast.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc -p .",
+    "check": "npm run tokens:check && npm run manifest:check && npm run validate && npm run check:contrast && npm run lint && npm run typecheck && npm run test"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",

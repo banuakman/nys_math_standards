@@ -167,7 +167,7 @@
           "type": "{ columnId: string; direction: SortDirection; }",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "The sort applied before any user interaction, also in server HTML."
         }
       ],
@@ -224,7 +224,7 @@
           "type": "number",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "How many results this filter matches. Shown with tabular numerals."
         },
         {
@@ -265,7 +265,7 @@
             false
           ],
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "Whether the filter is on, for a controlled chip."
         }
       ],
@@ -387,7 +387,7 @@
           "type": "string",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "Help text under the field."
         },
         {
@@ -406,7 +406,7 @@
           "type": "string",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "An error message. When set, the field is marked invalid and the message is shown."
         },
         {
@@ -449,7 +449,7 @@
           "type": "string",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "Current value for a controlled field."
         }
       ],
@@ -521,7 +521,7 @@
           "type": "string",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "The Common Core code the source printed, when it differs from `code`. Always shown, because the original code is kept (project decision 2)."
         },
         {
@@ -582,7 +582,7 @@
             false
           ],
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "Whether it is on, for a controlled switch."
         },
         {
@@ -612,7 +612,7 @@
           "type": "string",
           "allowedValues": null,
           "required": false,
-          "default": null,
+          "default": "undefined",
           "description": "The form field name, so the value is submitted with a form."
         },
         {

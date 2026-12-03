@@ -1,0 +1,173 @@
+{
+  "$comment": "Real foreground/background token pairs used by the components. check:contrast measures each one. 'required' pairs fail the build below their minimum (WCAG 2.2 AA: 4.5:1 text, 3:1 non-text). 'advisory' pairs are reported but do not fail the build; see docs/gaps.md. Disabled tokens are not listed: WCAG exempts inactive components (1.4.3, 1.4.11).",
+  "pairs": [
+    {
+      "foreground": "color-content-default",
+      "background": "color-background-page",
+      "usedIn": "Page text, Storybook canvas",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-default",
+      "background": "color-background-surface",
+      "usedIn": "Table data, labels, tooltips, secondary buttons",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-default",
+      "background": "color-background-hover",
+      "usedIn": "Hovered secondary button and filter chip",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-muted",
+      "background": "color-background-page",
+      "usedIn": "Help text on the page",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-muted",
+      "background": "color-background-surface",
+      "usedIn": "Neutral tags, captions, descriptions, placeholders",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-accent",
+      "background": "color-background-surface",
+      "usedIn": "Links in tables and cards",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-accent",
+      "background": "color-background-page",
+      "usedIn": "Links on the page",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-accent",
+      "background": "color-background-accent-subtle",
+      "usedIn": "Selected filter chip",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-accent-hover",
+      "background": "color-background-surface",
+      "usedIn": "Hovered link in tables and cards",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-accent-hover",
+      "background": "color-background-page",
+      "usedIn": "Hovered link on the page",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-on-accent",
+      "background": "color-background-accent",
+      "usedIn": "Primary button",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-on-accent",
+      "background": "color-background-accent-hover",
+      "usedIn": "Hovered primary button",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-notice",
+      "background": "color-background-notice",
+      "usedIn": "Notice tags: Secondary, Former standard",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-danger",
+      "background": "color-background-danger",
+      "usedIn": "Danger tags, hovered danger button",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-content-danger",
+      "background": "color-background-surface",
+      "usedIn": "Danger button, field error message",
+      "kind": "text",
+      "minimum": 4.5,
+      "level": "required"
+    },
+    {
+      "foreground": "color-border-focus",
+      "background": "color-background-page",
+      "usedIn": "Focus ring on the page",
+      "kind": "non-text",
+      "minimum": 3,
+      "level": "required"
+    },
+    {
+      "foreground": "color-border-focus",
+      "background": "color-background-surface",
+      "usedIn": "Focus ring on surfaces",
+      "kind": "non-text",
+      "minimum": 3,
+      "level": "required"
+    },
+    {
+      "foreground": "color-border-accent",
+      "background": "color-background-surface",
+      "usedIn": "Selected filter chip and checked switch outline",
+      "kind": "non-text",
+      "minimum": 3,
+      "level": "required"
+    },
+    {
+      "foreground": "color-background-accent",
+      "background": "color-background-surface",
+      "usedIn": "Primary button and checked switch fill against a surface",
+      "kind": "non-text",
+      "minimum": 3,
+      "level": "required"
+    },
+    {
+      "foreground": "color-border-strong",
+      "background": "color-background-surface",
+      "usedIn": "Outline of inputs, chips and secondary buttons (WCAG 1.4.11)",
+      "kind": "non-text",
+      "minimum": 3,
+      "level": "advisory"
+    },
+    {
+      "foreground": "color-border-strong",
+      "background": "color-background-page",
+      "usedIn": "Switch track and input outline on the page (WCAG 1.4.11)",
+      "kind": "non-text",
+      "minimum": 3,
+      "level": "advisory"
+    }
+  ]
+}

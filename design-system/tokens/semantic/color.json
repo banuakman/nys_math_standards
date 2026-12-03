@@ -20,7 +20,7 @@
       },
       "accent-hover": {
         "$value": "{color.blue.800}",
-        "$description": "Use for the hover state of a control filled with background-accent. Don't use for anything that is not hovered; use background-accent at rest."
+        "$description": "Use for the hover state of a control filled with background-accent; accent is for links, selection and the one primary action. Don't use for anything at rest (use background-accent), attention, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags, or errors, because danger is for destructive actions and errors only."
       },
       "accent-subtle": {
         "$value": "{color.blue.50}",
@@ -54,11 +54,11 @@
       },
       "accent-hover": {
         "$value": "{color.blue.800}",
-        "$description": "Use for the hover state of link text. Don't use for text at rest; use content-accent."
+        "$description": "Use for the hover state of link text; accent is for links, selection and the one primary action. Don't use for text at rest (use content-accent), attention text, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags, or error text, because danger is for destructive actions and errors only."
       },
       "on-accent": {
         "$value": "{color.white}",
-        "$description": "Use for text and icons placed on background-accent or background-accent-hover. Don't use for text on any other background, including surface and page."
+        "$description": "Use for text and icons placed on background-accent or background-accent-hover; accent is for links, selection and the one primary action. Don't use for text on any other background: notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags, and takes content-notice; danger is for destructive actions and errors only, and takes content-danger."
       },
       "notice": {
         "$value": "{color.amber.800}",
