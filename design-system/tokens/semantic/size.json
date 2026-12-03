@@ -1,0 +1,21 @@
+{
+  "size": {
+    "$type": "dimension",
+    "page-max": {
+      "$value": "{size.1200}",
+      "$description": "Use for the maximum width of the page content column. Don't use for the width of a component or a column inside the page."
+    },
+    "switch-track-inline": {
+      "$value": "{space.800}",
+      "$description": "Use for the width of the switch track. Don't use for any other component."
+    },
+    "switch-track-block": {
+      "$value": "{space.400}",
+      "$description": "Use for the height of the switch track. Don't use for any other component."
+    },
+    "switch-thumb": {
+      "$value": "{space.300}",
+      "$description": "Use for the width and height of the switch thumb. Don't use for any other component."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+.chip {
+  composes: focusRing from '../../internal/focus.module.css';
+  display: inline-flex;
+  align-items: center;
+  gap: var(--qb-space-gap-sm);
+  padding-block: var(--qb-space-inset-chip-block);
+  padding-inline: var(--qb-space-inset-chip-inline);
+  border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
+  border-radius: var(--qb-radius-control);
+  background: var(--qb-color-background-surface);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+  cursor: pointer;
+}
+
+.chip:hover:not([data-disabled]):not([data-pressed]) {
+  background: var(--qb-color-background-hover);
+}
+
+.chip[data-pressed] {
+  border-color: var(--qb-color-border-accent);
+  background: var(--qb-color-background-accent-subtle);
+  color: var(--qb-color-content-accent);
+  font-weight: var(--qb-font-weight-strong);
+}
+
+.chip[data-disabled] {
+  border-color: var(--qb-color-border-disabled);
+  background: var(--qb-color-background-disabled);
+  color: var(--qb-color-content-disabled);
+  cursor: not-allowed;
+}
+
+.count {
+  color: inherit;
+  font-variant-numeric: var(--qb-font-numeric-tabular);
+}

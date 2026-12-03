@@ -1,0 +1,25 @@
+.root {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--qb-space-gap-xs);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+}
+
+.code {
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-code);
+  font-size: var(--qb-font-size-body);
+}
+
+.original {
+  color: var(--qb-color-content-muted);
+  font-size: var(--qb-font-size-caption);
+}
+
+.original .code {
+  color: inherit;
+  font-size: inherit;
+}

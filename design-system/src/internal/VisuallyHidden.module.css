@@ -1,0 +1,12 @@
+/* Hides content visually and keeps it for screen readers. */
+.visuallyHidden {
+  position: absolute;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+  width: 1px; /* qb-exception: the standard visually-hidden pattern needs a 1px box, not a design value */
+  height: 1px; /* qb-exception: the standard visually-hidden pattern needs a 1px box, not a design value */
+  margin: 0;
+  padding: 0;
+  border: 0;
+}

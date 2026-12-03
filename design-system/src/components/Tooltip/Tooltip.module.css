@@ -1,0 +1,12 @@
+.popup {
+  max-width: calc(var(--qb-size-page-max) / 4);
+  padding-block: var(--qb-space-inset-chip-block);
+  padding-inline: var(--qb-space-inset-chip-inline);
+  border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
+  border-radius: var(--qb-radius-control);
+  background: var(--qb-color-background-surface);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-caption);
+  line-height: var(--qb-font-line-height-body);
+}

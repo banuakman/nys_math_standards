@@ -1,0 +1,66 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "ui": {
+        "$value": "{font-family.inter}",
+        "$description": "Use for all interface text: labels, body, headings and table data. Don't use for standard codes such as NY-7.EE.4a (use code)."
+      },
+      "code": {
+        "$value": "{font-family.system-mono}",
+        "$description": "Use for standard codes such as NY-7.EE.4a and item IDs. Don't use for prose, labels or numbers in tables (use ui with numeric-tabular)."
+      }
+    },
+    "size": {
+      "$type": "dimension",
+      "caption": {
+        "$value": "{font-size.100}",
+        "$description": "Use for tags, captions, table footnotes and help text. Don't use for body text or anything the reader must read in full."
+      },
+      "body": {
+        "$value": "{font-size.200}",
+        "$description": "Use for body text, labels, controls and table data. Don't use for page titles or section headings."
+      },
+      "body-large": {
+        "$value": "{font-size.300}",
+        "$description": "Use for introductory text and the text of empty and error states. Don't use for table data or dense lists (use body)."
+      },
+      "heading": {
+        "$value": "{font-size.400}",
+        "$description": "Use for section headings. Don't use for the page title (use title) or body text."
+      },
+      "title": {
+        "$value": "{font-size.500}",
+        "$description": "Use for the single page title. Don't use for section headings (use heading)."
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": "{font-weight.400}",
+        "$description": "Use for body text, table data and most labels. Don't use for headings and emphasis (use strong)."
+      },
+      "strong": {
+        "$value": "{font-weight.600}",
+        "$description": "Use for headings, table headers, button labels and emphasis. Don't use for whole paragraphs of body text."
+      }
+    },
+    "line-height": {
+      "$type": "number",
+      "heading": {
+        "$value": "{line-height.135}",
+        "$description": "Use for headings and titles. Don't use for body text and table data (use body)."
+      },
+      "body": {
+        "$value": "{line-height.150}",
+        "$description": "Use for body text, labels, controls and table data. Don't use for headings (use heading)."
+      }
+    },
+    "numeric": {
+      "tabular": {
+        "$value": "{font-variant-numeric.tabular-nums}",
+        "$description": "Use for numbers that are compared down a column, such as years, question numbers and p-values. Don't use for prose, where proportional figures read better."
+      }
+    }
+  }
+}

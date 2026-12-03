@@ -1,0 +1,17 @@
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--layout-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cluster[data-justify='start'] { justify-content: flex-start; }
+.cluster[data-justify='center'] { justify-content: center; }
+.cluster[data-justify='end'] { justify-content: flex-end; }
+.cluster[data-justify='space-between'] { justify-content: space-between; }
+.cluster[data-align='center'] { align-items: center; }
+.cluster[data-align='start'] { align-items: flex-start; }
+.cluster[data-align='end'] { align-items: flex-end; }
+.cluster[data-align='baseline'] { align-items: baseline; }

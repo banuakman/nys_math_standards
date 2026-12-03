@@ -1,0 +1,6 @@
+{
+  "$description": "Light theme, the default. The semantic tier is written in light values, so this theme overrides nothing. A theme file may override semantic tokens only; the token build rejects a primitive or an unknown name.",
+  "$extensions": {
+    "qb": { "theme": "light", "default": true }
+  }
+}

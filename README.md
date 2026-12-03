@@ -39,6 +39,24 @@ python3 -I pipeline/check_json.py
 `validate.py` also rewrites `reports/02-validation.json`; it is unchanged when the
 data has not changed.
 
+## Design system
+
+`design-system/` is an npm workspace (`@qb/design-system`) with the design
+tokens, React components and their checks. Docs: `design-system/docs/`.
+Requires Node.js 20.19 or later.
+
+```sh
+npm install                                # from the repository root
+npm run storybook -w design-system         # opens http://localhost:6006
+npm run check -w design-system             # every design-system check
+```
+
+The story tests need Chromium: run `npx playwright install chromium` once
+inside `design-system/`.
+
+The CI job "Design system checks" runs the same checks on every pull
+request, separately from the data checks.
+
 ## License
 
 MIT, see `LICENSE`.

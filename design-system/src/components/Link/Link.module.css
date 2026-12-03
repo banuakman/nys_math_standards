@@ -1,0 +1,12 @@
+.link {
+  composes: focusRing from '../../internal/focus.module.css';
+  color: var(--qb-color-content-accent);
+  font-family: var(--qb-font-family-ui);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  border-radius: var(--qb-radius-control);
+}
+
+.link:hover {
+  color: var(--qb-color-content-accent-hover);
+}

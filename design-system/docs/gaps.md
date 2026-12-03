@@ -1,0 +1,73 @@
+# Gaps and judgement calls
+
+What the system does not cover yet, and values chosen without a written
+source. Each line says who decided. Update this file when a gap closes.
+
+## Contrast
+
+- Control outlines: closed 2026-12-03. The repo owner added primitive
+  slate-450 (#7C8BA1) for `color-border-strong`: 3.46:1 on surface and
+  3.31:1 on page (`check:contrast` floors to two decimals and prints
+  3.30). Both pairs are required. `color-border-default` (#E2E8F0) stays
+  for dividers and table lines, described as decorative, so it is not in
+  the contrast list (WCAG 1.4.11 does not cover decorative lines).
+- Disabled tokens (`*-disabled`) are not in the contrast list, because
+  WCAG 1.4.3 and 1.4.11 exempt inactive components. Disabled text is 4.3:1
+  on its fill: readable, but not guaranteed.
+- Text pairs are required at 4.5:1. Control outlines, focus ring, selected
+  outline and the accent fill are required at 3:1. All 21 pass.
+
+## Values chosen in the build (not in the brief)
+
+Approved by the repo owner 2026-12-02: 1px border, 2px accent focus ring,
+1200px page width, white content on accent, heading line height 1.35,
+body 1.5, danger #FEF2F2 / #B91C1C / #FCA5A5.
+
+Approved by the repo owner 2026-12-03: disabled values (background
+slate-100 #F1F5F9, content slate-500 #64748B, border slate-200 #E2E8F0),
+`color-background-hover` (slate-100), slate-450 #7C8BA1 for control
+outlines, region padding tokens (`inset-region-inline` 32px,
+`inset-region-block` 48px), and a Heading component with levels 1-3.
+
+Chosen by Claude, not yet reviewed:
+- Heading sizes by level: 1 = `title` (28), 2 = `heading` (20),
+  3 = `body-large` (16). Level 3 is the same size as body-large text and is
+  set apart only by weight.
+- Names of the gap steps (`xs` … `3xl`), insets (`control`, `chip`,
+  `tag`, `cell`, `surface`, `page`) and font sizes (`caption`, `body`,
+  `body-large`, `heading`, `title`).
+- Switch track 32 × 16 and thumb 12, from the space scale.
+- Tooltip max width and Split side width: a quarter of the page width.
+  Grid minimum widths: a quarter, third or half of it.
+- `font-variant-numeric` is untyped: DTCG has no type for it.
+
+## Exceptions to the checks
+
+- `src/internal/VisuallyHidden.module.css` uses `1px` twice for the
+  standard visually-hidden box, marked `qb-exception`. `validate` reports
+  marked lines instead of failing them.
+
+## Missing pieces
+
+- No Text component: body paragraphs use plain elements. Heading covers
+  levels 1-3 only; there is no level 4.
+- EmptyState was added as the benchmark 4.6 test and now composes Heading
+  and the region padding tokens. It is in review on PR 6. No loading or
+  error state for a region.
+- No checkbox, select, dialog or pagination.
+- No icons.
+- Link is a plain `<a>`; it does not integrate with Next.js client
+  routing yet.
+- DataTable sorting needs JavaScript; without it the server's initial sort
+  stands.
+- Light theme only; the theme mechanism is tested with a fixture theme.
+
+## Tool versions
+
+- Storybook stays on 10.6.10: 11.0.0 shipped 2026-12-01. Revisit after a
+  few 11.x patches.
+- TypeScript stays on 5.9.3: the manifest generator
+  (react-docgen-typescript) is not confirmed on TypeScript 7.
+- `npm audit` reports moderate advisories in Style Dictionary's
+  development-only dependencies (glob/minimatch). Nothing ships to the
+  browser from them.

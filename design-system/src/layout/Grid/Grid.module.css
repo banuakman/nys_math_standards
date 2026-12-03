@@ -1,0 +1,12 @@
+.grid {
+  display: grid;
+  gap: var(--layout-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--grid-min)), 1fr));
+}
+
+.grid[data-min='quarter'] { --grid-min: calc(var(--qb-size-page-max) / 4 - var(--layout-gap)); }
+.grid[data-min='third'] { --grid-min: calc(var(--qb-size-page-max) / 3 - var(--layout-gap)); }
+.grid[data-min='half'] { --grid-min: calc(var(--qb-size-page-max) / 2 - var(--layout-gap)); }

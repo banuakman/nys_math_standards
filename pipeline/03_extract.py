@@ -3,7 +3,7 @@
 Two parsers share one output schema (see make_record):
   - Family A (2013-2015): reads the released-questions PDF item by item. Each item
     carries its own item ID, Key, "Measured CCLS" / "Primary CCLS" line and, in 2015,
-    the statewide percent correct or average points (CLAUDE.md decisions 6, 8, 9, 15).
+    the statewide percent correct or average points (docs/data-decisions.md, decisions 6, 8, 9, 15).
   - Family B (2016-2026): reads the "Map to the Standards" table at the end of the
     released-questions PDF with pdfplumber. Columns are matched by header name, so the
     variants the audit found (Cluster/Domain, Subscore, Secondary, P-value columns)

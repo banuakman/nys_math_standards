@@ -1,0 +1,86 @@
+{
+  "space": {
+    "$type": "dimension",
+    "100": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "200": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "300": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "400": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "600": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "800": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "1200": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "100": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      }
+    },
+    "200": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "100": {
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      }
+    },
+    "200": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      }
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "1200": {
+      "$value": {
+        "value": 1200,
+        "unit": "px"
+      }
+    }
+  }
+}

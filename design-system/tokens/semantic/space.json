@@ -1,0 +1,81 @@
+{
+  "space": {
+    "$type": "dimension",
+    "gap": {
+      "xs": {
+        "$value": "{space.100}",
+        "$description": "Use for the gap between tightly related items, such as a code and its tag. Don't use for separating unrelated groups."
+      },
+      "sm": {
+        "$value": "{space.200}",
+        "$description": "Use for the gap between items in a row of chips, tags or buttons. Don't use for separating sections of a page."
+      },
+      "md": {
+        "$value": "{space.300}",
+        "$description": "Use for the gap between a label and its control, or between form fields. Don't use for separating sections of a page."
+      },
+      "lg": {
+        "$value": "{space.400}",
+        "$description": "Use for the gap between related blocks, such as a filter bar and the table below it. Don't use for the gap inside a row of chips (use sm)."
+      },
+      "xl": {
+        "$value": "{space.600}",
+        "$description": "Use for the gap between sections of a page. Don't use for the gap between items in a row."
+      },
+      "2xl": {
+        "$value": "{space.800}",
+        "$description": "Use for the gap between major regions, such as a sidebar and the main column. Don't use for the gap between items in a section."
+      },
+      "3xl": {
+        "$value": "{space.1200}",
+        "$description": "Use for the gap above and below whole page regions, such as the header and footer. Don't use for anything inside a section."
+      }
+    },
+    "inset": {
+      "control-block": {
+        "$value": "{space.200}",
+        "$description": "Use for the top and bottom padding of buttons and text inputs. Don't use for chips and tags, which are more compact (use chip-block)."
+      },
+      "control-inline": {
+        "$value": "{space.400}",
+        "$description": "Use for the left and right padding of buttons and text inputs. Don't use for chips and tags (use chip-inline)."
+      },
+      "chip-block": {
+        "$value": "{space.100}",
+        "$description": "Use for the top and bottom padding of filter chips and tooltips. Don't use for buttons and inputs (use control-block)."
+      },
+      "chip-inline": {
+        "$value": "{space.300}",
+        "$description": "Use for the left and right padding of filter chips and tooltips. Don't use for buttons and inputs (use control-inline)."
+      },
+      "tag-inline": {
+        "$value": "{space.200}",
+        "$description": "Use for the left and right padding of tags and standard codes. Don't use for interactive controls, which need a larger target."
+      },
+      "cell-block": {
+        "$value": "{space.200}",
+        "$description": "Use for the top and bottom padding of table cells. Don't use for padding around a whole table (use surface)."
+      },
+      "cell-inline": {
+        "$value": "{space.300}",
+        "$description": "Use for the left and right padding of table cells. Don't use for padding around a whole table (use surface)."
+      },
+      "surface": {
+        "$value": "{space.400}",
+        "$description": "Use for the padding inside cards and other surfaces. Don't use for table cells (use cell-block and cell-inline)."
+      },
+      "page": {
+        "$value": "{space.600}",
+        "$description": "Use for the padding between the browser edge and the page content. Don't use for padding inside a surface (use surface)."
+      },
+      "region-block": {
+        "$value": "{space.1200}",
+        "$description": "Use for the top and bottom padding of a standalone region that needs room around it, such as an empty state. Don't use for cards, cells or controls (use surface, cell-block or control-block)."
+      },
+      "region-inline": {
+        "$value": "{space.800}",
+        "$description": "Use for the left and right padding of a standalone region that needs room around it, such as an empty state. Don't use for cards, cells or controls (use surface, cell-inline or control-inline)."
+      }
+    }
+  }
+}

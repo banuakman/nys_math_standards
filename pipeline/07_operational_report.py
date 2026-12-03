@@ -4,7 +4,7 @@ reports/02b-operational-counts.md (scored and released questions per standard pe
 Cross-check (neither data file is changed):
   - 2016-2025: every released question must have a map row with the same year, question
     number and standard (compared as printed). Type and points differences are listed too.
-  - 2013-2015: released questions have no question numbers (CLAUDE.md decision 6), so they
+  - 2013-2015: released questions have no question numbers (docs/data-decisions.md, decision 6), so they
     are checked by standard only: for each standard, the number of released questions must
     not exceed the number of map rows. Codes are compared in short form for this check only
     (CCSS.Math.Content.7.NS.A.1d and the released "7.NS,1,d" both become 7.NS.1d).
