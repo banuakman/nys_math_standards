@@ -22,7 +22,8 @@ export interface TagProps {
  * standard code (use StandardCode); the text is a full sentence.
  * Options: tone (neutral | notice | danger). There is no accent tone: accent is for
  * links, selection and the one primary action.
- * A native <span>: it has no behaviour to wrap.
+ *
+ * Notes: A native <span>: it has no behaviour to wrap.
  */
 export function Tag({ children, tone = 'neutral' }: TagProps) {
   return (

@@ -1,0 +1,9 @@
+.box {
+  padding: var(--qb-space-inset-surface);
+  border: var(--qb-border-width-default) solid var(--qb-color-border-default);
+  border-radius: var(--qb-radius-surface);
+  background: var(--qb-color-background-surface);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+}

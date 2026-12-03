@@ -23,7 +23,8 @@ export interface SwitchProps {
  * Don't use when: the user narrows a list by one of several values (use FilterChip);
  * the change needs a submit step (use a checkbox in a form, not yet in this system).
  * Options: checked / defaultChecked, name, disabled.
- * Wraps Base UI Switch, which owns role="switch", aria-checked, focus and keyboard.
+ *
+ * Notes: Wraps Base UI Switch, which owns role="switch", aria-checked, focus and keyboard.
  */
 export function Switch({
   label,

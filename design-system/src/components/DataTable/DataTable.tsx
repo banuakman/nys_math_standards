@@ -61,7 +61,8 @@ const features = tableFeatures({
  * not tabular data (use Columns or Grid).
  * Options: caption, captionVisibility (visible | hidden), columns (header, cell, sortValue,
  * numeric), emptyMessage, initialSort.
- * Renders a real <table> with <caption> and <th scope="col"> in server HTML, so it reads
+ *
+ * Notes: Renders a real <table> with <caption> and <th scope="col"> in server HTML, so it reads
  * without JavaScript. TanStack Table handles sorting; Base UI Button is the sort control.
  */
 export function DataTable<TData extends RowData>({
@@ -83,6 +84,7 @@ export function DataTable<TData extends RowData>({
           cell: ({ row }) => col.cell(row.original),
           enableSorting: Boolean(col.sortValue),
           sortFn: 'alphanumeric',
+          sortDescFirst: false,
         }),
       ),
     [columns],

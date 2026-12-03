@@ -1,7 +1,11 @@
+import type { ComponentPropsWithRef } from 'react';
 import { Toggle } from '@base-ui/react/toggle';
 import styles from './FilterChip.module.css';
 
-export interface FilterChipProps {
+/** Native attributes passed through (aria-*, data-*, ref, event handlers) so Base UI can compose it, e.g. as a Tooltip trigger. className and style are not accepted. */
+type PassThrough = Omit<ComponentPropsWithRef<'button'>, 'className' | 'style' | 'children' | 'disabled' | 'value' | 'defaultValue' | 'color'>;
+
+export interface FilterChipProps extends PassThrough {
   /** The filter's name, such as "2024" or "Multiple choice". */
   label: string;
   /** How many results this filter matches. Shown with tabular numerals. @default undefined */
@@ -24,7 +28,8 @@ export interface FilterChipProps {
  * Don't use when: the user runs an action (use Button); the setting is a single
  * on/off preference (use Switch); the label is a read-only marker (use Tag).
  * Options: count, pressed / defaultPressed, disabled.
- * Wraps Base UI Toggle, which owns aria-pressed, focus and keyboard.
+ *
+ * Notes: Wraps Base UI Toggle, which owns aria-pressed, focus and keyboard.
  */
 export function FilterChip({
   label,
@@ -33,9 +38,11 @@ export function FilterChip({
   defaultPressed = false,
   onPressedChange,
   disabled = false,
+  ...rest
 }: FilterChipProps) {
   return (
     <Toggle
+      {...rest}
       className={styles.chip}
       disabled={disabled}
       {...(pressed !== undefined ? { pressed } : { defaultPressed })}

@@ -27,7 +27,8 @@ export interface StandardCodeProps {
  * Use when: showing any standard code or item ID, in a table cell, a heading or a list.
  * Don't use when: the text is not a code (use plain text or Tag).
  * Options: relation (primary | secondary), originalCode, former.
- * A native <code>; composes Tag for the "Secondary" and "Former standard" markers.
+ *
+ * Notes: A native <code>; composes Tag for the "Secondary" and "Former standard" markers.
  */
 export function StandardCode({ code, relation = 'primary', originalCode, former = false }: StandardCodeProps) {
   return (

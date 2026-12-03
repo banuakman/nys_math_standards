@@ -38,7 +38,8 @@ export interface SearchFieldProps {
  * Don't use when: the user picks from a short fixed list (use FilterChip); the
  * input is not a search.
  * Options: labelVisibility (visible | hidden), description, error, disabled.
- * Wraps Base UI Field and Input, which own the label, description and error wiring.
+ *
+ * Notes: Wraps Base UI Field and Input, which own the label, description and error wiring.
  */
 export function SearchField({
   label,

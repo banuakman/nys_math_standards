@@ -1,11 +1,14 @@
-import type { MouseEventHandler, ReactNode } from 'react';
+import type { ComponentPropsWithRef, MouseEventHandler, ReactNode } from 'react';
 import { Button as BaseButton } from '@base-ui/react/button';
 import styles from './Button.module.css';
 
 export type ButtonVariant = 'primary' | 'secondary' | 'danger';
 export type ButtonType = 'button' | 'submit' | 'reset';
 
-export interface ButtonProps {
+/** Native attributes passed through (aria-*, data-*, ref, event handlers) so Base UI can compose it, e.g. as a Tooltip trigger. className and style are not accepted: styling comes from tokens. */
+type PassThrough = Omit<ComponentPropsWithRef<'button'>, 'className' | 'style' | 'children' | 'type' | 'disabled' | 'onClick' | 'color'>;
+
+export interface ButtonProps extends PassThrough {
   /** The visible label. Keep it to a verb and an object, such as "Export worksheet". */
   children: ReactNode;
   /**
@@ -30,7 +33,8 @@ export interface ButtonProps {
  * turns a filter on or off (use FilterChip); the user changes a setting that
  * applies at once (use Switch).
  * Options: variant (primary | secondary | danger), type (button | submit | reset), disabled.
- * Wraps Base UI Button, which owns focus, keyboard and disabled semantics.
+ *
+ * Notes: Wraps Base UI Button, which owns focus, keyboard and disabled semantics.
  */
 export function Button({
   children,
@@ -38,9 +42,11 @@ export function Button({
   type = 'button',
   disabled = false,
   onClick,
+  ...rest
 }: ButtonProps) {
   return (
     <BaseButton
+      {...rest}
       type={type}
       disabled={disabled}
       onClick={onClick}

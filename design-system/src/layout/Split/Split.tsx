@@ -24,7 +24,8 @@ export interface SplitProps {
  * Don't use when: there are more than two parts or the parts are equal (use Columns or Grid);
  * the items are a row of chips or buttons (use Cluster).
  * Options: sidePosition (start | end), gap (space token).
- * The narrow part's width is a quarter of the page width token; no breakpoints are needed.
+ *
+ * Notes: The narrow part's width is a quarter of the page width token; no breakpoints are needed.
  */
 export function Split({ side, main, sidePosition = 'start', gap = '2xl' }: SplitProps) {
   return (

@@ -1,0 +1,9 @@
+/* Storybook canvas only. The app sets its own page styles in /web. */
+body {
+  margin: 0;
+  background: var(--qb-color-background-page);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+}

@@ -12,8 +12,8 @@ export interface TooltipProps {
   /** A short supplementary hint, one sentence at most. */
   content: string;
   /**
-   * The element the hint describes. It must be focusable (a Button, Link or
-   * FilterChip) and already have its own accessible name.
+   * The element the hint describes: a Button, Link or FilterChip (they pass Base UI's
+   * props through). It must already have its own accessible name.
    */
   children: ReactElement;
   /** @default 'top' */
@@ -27,7 +27,8 @@ export interface TooltipProps {
  * Don't use when: the information is needed to complete the task (show it on the page);
  * the trigger is not focusable; the content has links or buttons.
  * Options: side (top | bottom | left | right).
- * Wraps Base UI Tooltip, which owns hover and focus timing, Escape and positioning.
+ *
+ * Notes: Wraps Base UI Tooltip, which owns hover and focus timing, Escape and positioning.
  */
 export function Tooltip({ content, children, side = 'top' }: TooltipProps) {
   return (

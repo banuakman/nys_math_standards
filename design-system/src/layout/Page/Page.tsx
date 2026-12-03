@@ -19,7 +19,8 @@ export interface PageProps {
  * Use when: wrapping the content of every page, once.
  * Don't use when: laying out content inside the page (use Stack, Split, Columns or Grid).
  * Options: gap (space token), as (main | div).
- * Max width is the size-page-max token; side padding is the space-inset-page token.
+ *
+ * Notes: Max width is the size-page-max token; side padding is the space-inset-page token.
  */
 export function Page({ children, gap = 'xl', as: Element = 'main' }: PageProps) {
   return (
