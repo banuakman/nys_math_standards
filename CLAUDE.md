@@ -1,5 +1,18 @@
 # NYS Math Question Bank
 
+## Index
+Read only what the task needs.
+- Data pipeline and project decisions: the sections below in this file.
+- Design system (any UI work): the "Design system" section at the end, then
+  these files in /design-system/docs:
+  - foundations.md: token tiers, naming grammar, accent/notice/danger
+  - components.md: where the component manifest is, composition rules
+  - patterns.md: screen patterns built from components (check first)
+  - layout.md: which layout component to use, gap scale
+  - decisions.md: why Base UI, who owns and decides, versioning, deprecation
+  - gaps.md: what is missing, values not yet reviewed, check exceptions
+  - benchmark.md: the design-system criteria and the file or command that proves each
+
 ## What this is
 A tool for secondary education math teachers. They pick a New York State
 math learning standard and see every released state test question that has
@@ -151,4 +164,25 @@ Corrected after the step 1 audit (reports/01-audit.md, 2026-11-29).
 /data/crosswalk.json  Common Core to Next Generation mapping
 /data/operational_items.json  one record per operational item-map row (full test)
 /reports         audit and validation reports (Markdown)
-/web             Next.js app
+/design-system   npm workspace @qb/design-system: tokens, components, Storybook, checks
+/web             Next.js app (consumes /design-system)
+
+## Design system
+Package @qb/design-system in /design-system (npm workspace, consumed by
+/web). Token prefix qb. Source of truth: /design-system/tokens (DTCG).
+Generated, never edited: /design-system/generated/tokens.json, tokens.css,
+tokens.ts and component-manifest.json.
+
+Agent rules for any UI work:
+1. Before generating UI, read design-system/generated/component-manifest.json
+   and design-system/generated/tokens.json. If either cannot be read, stop
+   and say so; do not generate UI from memory.
+2. Look in this order: docs/patterns.md, then the manifest's components,
+   then semantic tokens. Use the first thing that fits.
+3. Never invent a component, variant, prop value or token. Never use a
+   primitive token, raw hex, raw px, className or style to get a look.
+4. If something is missing, build the closest thing from what exists and
+   list everything you had to invent or approximate in your reply and in
+   docs/gaps.md. New components, variants and tokens need the repo owner's
+   approval (docs/decisions.md).
+5. Run `npm run check -w design-system` before you finish; it must pass.
