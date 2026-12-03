@@ -8,6 +8,7 @@ export * from './components/Link';
 export * from './components/Tooltip';
 export * from './components/StandardCode';
 export * from './components/DataTable';
+export * from './components/EmptyState';
 export * from './layout/Stack';
 export * from './layout/Cluster';
 export * from './layout/Split';

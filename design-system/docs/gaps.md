@@ -43,9 +43,11 @@ Chosen by Claude, not yet reviewed:
 ## Missing pieces
 
 - No Heading or Text component: headings use plain elements styled by the
-  app. An agent building a screen will have to invent one.
-- No empty, loading or error state for a region (the EmptyState test in
-  `benchmark.md` shows this).
+  app. EmptyState had to improvise one (`headingLevel`, see `benchmark.md`).
+- EmptyState was added as the benchmark 4.6 test and is not yet reviewed.
+  No loading or error state for a region.
+- No inset token larger than 24px, so roomy blocks (empty states, page
+  headers) cannot get more padding without a new token.
 - No checkbox, select, dialog or pagination.
 - No icons.
 - Link is a plain `<a>`; it does not integrate with Next.js client

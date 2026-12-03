@@ -201,6 +201,80 @@
       ]
     },
     {
+      "name": "EmptyState",
+      "kind": "component",
+      "file": "src/components/EmptyState/EmptyState.tsx",
+      "import": "import { EmptyState } from '@qb/design-system';",
+      "summary": "EmptyState: what a region shows when it has nothing to display.",
+      "useWhen": "a list, table or search returns no results, such as a standard with no released questions.",
+      "dontUseWhen": "the region is loading or failed to load (not yet in this system); a table only needs a one-line message (use DataTable's emptyMessage).",
+      "options": "title, description, action, headingLevel (2 | 3 | 4).",
+      "notes": "built from the context kit only, as the benchmark 4.6 test.",
+      "props": [
+        {
+          "name": "title",
+          "type": "string",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "What is empty, as a short sentence, such as \"No released questions on this standard yet\"."
+        },
+        {
+          "name": "action",
+          "type": "ReactNode",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "One optional action, such as a Button that clears the filters."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "Why it is empty or what to try next."
+        },
+        {
+          "name": "headingLevel",
+          "type": "EmptyStateHeadingLevel",
+          "allowedValues": [
+            2,
+            3,
+            4
+          ],
+          "required": false,
+          "default": "3",
+          "description": "The heading level of the title, to fit the page outline."
+        }
+      ],
+      "stories": [
+        "TitleOnly",
+        "WithDescription",
+        "WithAction",
+        "HeadingLevel2"
+      ],
+      "tokens": [
+        "--qb-border-width-default",
+        "--qb-color-background-surface",
+        "--qb-color-border-default",
+        "--qb-color-content-default",
+        "--qb-color-content-muted",
+        "--qb-font-family-ui",
+        "--qb-font-line-height-body",
+        "--qb-font-line-height-heading",
+        "--qb-font-size-body-large",
+        "--qb-font-size-heading",
+        "--qb-font-weight-strong",
+        "--qb-radius-surface",
+        "--qb-size-page-max",
+        "--qb-space-gap-md",
+        "--qb-space-gap-sm",
+        "--qb-space-inset-page",
+        "--qb-space-inset-surface"
+      ]
+    },
+    {
       "name": "FilterChip",
       "kind": "component",
       "file": "src/components/FilterChip/FilterChip.tsx",

@@ -40,7 +40,9 @@ Page
     Split  side = Filter bar   main = Results
 ```
 
-## Not yet a pattern
+## Nothing to show
 
-Empty, loading and error states for a whole region have no pattern yet;
-see `gaps.md`.
+When a whole region (results, a search) is empty, render EmptyState in its
+place, with one Button to recover when there is one ("Clear filters"). A
+table that only needs one line uses DataTable's `emptyMessage`. Loading and
+error states have no pattern yet; see `gaps.md`.

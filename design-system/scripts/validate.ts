@@ -13,8 +13,9 @@
 //   C1 every var(--qb-*) is a semantic token that exists
 //   C2 no primitive token, raw hex, rgb()/hsl() colour or raw px value
 //      (a line marked "qb-exception: <reason>" is allowed and reported)
-//   C3 colour tokens are used for their property: background-* on backgrounds,
-//      content-* on text colour, border-* on borders and outlines
+//   C3 tokens are used for their property: background-* on backgrounds,
+//      content-* on text colour, border-* on borders and outlines, space-gap-*
+//      on gap and margin, space-inset-* on padding
 //   C4 every component and layout component has a story, a doc comment with
 //      Use when / Don't use when / Options, and is exported from src/index.ts
 //   C5 every optional prop that is not a callback declares a default
@@ -159,6 +160,13 @@ export function validateSource(
           const kind = m[1]!;
           if (!COLOR_PROPS[kind]!.test(prop)) {
             findings.push({ rule: 'C3', ...at, message: `${m[0]} is a ${kind} token used on "${prop}".` });
+          }
+        }
+        for (const m of value.matchAll(/var\(--qb-space-(gap|inset)-[a-z0-9-]+\)/g)) {
+          const kind = m[1]!;
+          const ok = kind === 'gap' ? /^(gap|row-gap|column-gap|margin(-[a-z-]+)?)$/ : /^padding(-[a-z-]+)?$/;
+          if (!ok.test(prop) && !/^--/.test(prop)) {
+            findings.push({ rule: 'C3', ...at, message: `${m[0]} is a space-${kind} token used on "${prop}" (gap is for space between items, inset for padding).` });
           }
         }
       }

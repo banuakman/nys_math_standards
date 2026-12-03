@@ -18,6 +18,8 @@ describe('validate: component sources', () => {
   it('fails rgb()', () => expect(rules('.a { color: rgb(0 0 0); }')).toEqual(['C2']));
   it('fails a colour token on the wrong property', () =>
     expect(rules('.a { color: var(--qb-color-background-surface); }')).toEqual(['C3']));
+  it('fails a space-gap token used as padding', () =>
+    expect(rules('.a { padding: var(--qb-space-gap-sm); }')).toEqual(['C3']));
   it('allows a marked exception and reports it', () => {
     const r = validateSource('x.module.css', '.a { width: 1px; /* qb-exception: reason */ }', semantic, primitive);
     expect(r.findings).toEqual([]);
