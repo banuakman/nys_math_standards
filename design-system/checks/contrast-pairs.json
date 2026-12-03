@@ -1,5 +1,5 @@
 {
-  "$comment": "Real foreground/background token pairs used by the components. check:contrast measures each one. 'required' pairs fail the build below their minimum (WCAG 2.2 AA: 4.5:1 text, 3:1 non-text). 'advisory' pairs are reported but do not fail the build; see docs/gaps.md. Disabled tokens are not listed: WCAG exempts inactive components (1.4.3, 1.4.11).",
+  "$comment": "Real foreground/background token pairs used by the components. check:contrast measures each one. 'required' pairs fail the build below their minimum (WCAG 2.2 AA: 4.5:1 text, 3:1 non-text). 'advisory' pairs are reported but do not fail the build. color-border-default is not listed: it is decorative (dividers, table lines), which WCAG 1.4.11 does not cover. Disabled tokens are not listed: WCAG exempts inactive components (1.4.3, 1.4.11).",
   "pairs": [
     {
       "foreground": "color-content-default",
@@ -159,15 +159,15 @@
       "usedIn": "Outline of inputs, chips and secondary buttons (WCAG 1.4.11)",
       "kind": "non-text",
       "minimum": 3,
-      "level": "advisory"
+      "level": "required"
     },
     {
       "foreground": "color-border-strong",
       "background": "color-background-page",
-      "usedIn": "Switch track and input outline on the page (WCAG 1.4.11)",
+      "usedIn": "Switch track and control outlines on the page (WCAG 1.4.11)",
       "kind": "non-text",
       "minimum": 3,
-      "level": "advisory"
+      "level": "required"
     }
   ]
 }

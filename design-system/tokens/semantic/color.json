@@ -76,11 +76,11 @@
     "border": {
       "default": {
         "$value": "{color.slate.200}",
-        "$description": "Use for dividers, table rules and the outline of surfaces. Don't use for the outline of inputs and controls that need to stand out (use strong)."
+        "$description": "Use for decorative lines that only separate content, such as dividers, table lines and the outline of tags and surfaces. Don't use for the outline of an input, chip, switch or button, which must meet 3:1 contrast to show where the control is (use strong)."
       },
       "strong": {
-        "$value": "{color.slate.300}",
-        "$description": "Use for the outline of inputs, chips, switches, tooltips and secondary buttons. Don't use for dividers between rows and sections (use default)."
+        "$value": "{color.slate.450}",
+        "$description": "Use for the outline that shows where a control is: inputs, filter chips, switches, secondary buttons and tooltips (3:1 or more on surface and page). Don't use for dividers, table lines or other decorative separation (use default)."
       },
       "accent": {
         "$value": "{color.blue.700}",

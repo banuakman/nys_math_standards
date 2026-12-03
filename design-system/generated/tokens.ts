@@ -96,7 +96,7 @@ export const tokenValues: Record<TokenName, string> = {
   "color-content-danger": "#b91c1c",
   "color-content-disabled": "#64748b",
   "color-border-default": "#e2e8f0",
-  "color-border-strong": "#cbd5e1",
+  "color-border-strong": "#7c8ba1",
   "color-border-accent": "#1d4ed8",
   "color-border-notice": "#fcd34d",
   "color-border-danger": "#fca5a5",
