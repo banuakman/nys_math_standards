@@ -3,7 +3,7 @@
 Check here first, then components, then tokens. Each pattern is built only
 from existing components.
 
-## Standard markers (project decisions 2, 3 and 18)
+## Standard markers (project decisions 2, 3 and 18 in docs/data-decisions.md)
 
 Always render a standard code with StandardCode:
 

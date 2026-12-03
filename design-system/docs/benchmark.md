@@ -1,6 +1,6 @@
 # Design-system benchmark
 
-Checked 2026-12-03 on branch `claude/project-thread-jfe3hi`. Commands run
+Checked 2026-12-03 (updated after the repo owner's four changes) on branch `claude/project-thread-jfe3hi`. Commands run
 from the repository root; `npm run check -w design-system` runs every check
 (it needs Chromium for the story tests, see the README).
 
@@ -24,18 +24,18 @@ from the repository root; `npm run check -w design-system` runs every check
 | 2.2 | Typed props | met | Union types with defaults in every component; `validate` rule C5 (optional props declare a default), C6 (no className or style) |
 | 2.3 | Generated manifest | met | `generated/component-manifest.json`; `npm run manifest:check -w design-system` |
 | 2.4 | Every component states intent | met | Doc comments, copied to the manifest; `validate` rule C4 |
-| 2.5 | Compose downward | partly | StandardCode composes Tag; stories compose layout and components. No check stops a component importing a screen-level module. |
+| 2.5 | Compose downward | partly | StandardCode composes Tag and EmptyState composes Heading; stories compose layout and components. No check stops a component importing a screen-level module. |
 | 2.6 | Layout vocabulary | met | Stack, Cluster, Split, Columns, Grid, Page; `layout.md`; gaps take space token names only (typed `SpaceGap`) |
 | 2.7 | Lean docs | met | Six docs in `design-system/docs`, about 2,200 words in all; the inventory itself is generated |
 | 3.1 | Root context file | met | `CLAUDE.md` |
-| 3.2 | Context file is an index | partly | `CLAUDE.md` opens with an index to the docs, but it also holds the project's data decisions, which were kept intact on purpose |
+| 3.2 | Context file is an index | met | `CLAUDE.md` opens with an index; the 19 data decisions moved word for word to `docs/data-decisions.md`. What remains (sources, PDF findings, working rules, layout, agent rules) is short and needed on every task. |
 | 3.3 | Only what the model doesn't know | partly | Docs point to the manifest and tokens instead of repeating them; judged by hand, no check |
 | 3.4 | Ground before writing | partly | Agent rule 1 in `CLAUDE.md` (read manifest and tokens, stop if unreadable). Written, not enforceable by code. |
 | 3.5 | Decisions in plain text | met | `decisions.md`, `gaps.md` |
 | 3.6 | Say what not to do | met | Every token's "Don't use for", every component's "Don't use when", agent rules 3 and 4 |
 | 4.1 | Rules enforced by code | met | `scripts/validate.ts`, `scripts/check-contrast.ts`, ESLint; CI job "Design system checks" |
-| 4.2 | Contrast measured | partly | `npm run check:contrast -w design-system`: all 19 required pairs pass WCAG AA. `border-strong` is 1.48:1, below the 3:1 for input outlines, kept as advisory pending the owner's call (`gaps.md`). |
-| 4.3 | Accessibility check per story | met | `.storybook/preview.ts` `a11y.test: 'error'`; `npm run test:stories -w design-system` runs axe on all 64 stories |
+| 4.2 | Contrast measured | met | `npm run check:contrast -w design-system`: all 21 required pairs pass WCAG AA, including control outlines (`border-strong`, slate-450, 3.46:1 and 3.31:1) |
+| 4.3 | Accessibility check per story | met | `.storybook/preview.ts` `a11y.test: 'error'`; `npm run test:stories -w design-system` runs axe on all 68 stories |
 | 4.4 | Generated output checked against manifest and tokens | met | `validate` runs on every file in `src/`, new ones included; it caught the EmptyState below |
 | 7.1 | Decision owners written | met | `decisions.md` "Who owns and decides" |
 | 7.2 | Breaking-change rules written | met | `decisions.md` "Versioning" and "Deprecation" |
@@ -73,3 +73,12 @@ Had to invent or approximate:
   no inset token is larger.
 - Description width capped at half the page width token.
 - The kit says nothing about loading or error states; EmptyState says so.
+
+Follow-up, 2026-12-03 (the repo owner's changes):
+- The improvised heading is replaced by a Heading component (levels 1-3,
+  size from the type scale). EmptyState's `headingLevel` is now 2 or 3 and
+  renders Heading.
+- The padding is now `space-inset-region-block` (48px) and
+  `space-inset-region-inline` (32px), new tokens for standalone regions.
+- Still approximated: the description's width cap (half the page width
+  token).
