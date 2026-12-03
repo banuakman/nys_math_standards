@@ -77,3 +77,39 @@ jobs:
 
       - name: Story tests with an accessibility check on every story
         run: npm run test:stories -w design-system
+
+  web:
+    name: Web checks
+    runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Data stamp matches /data
+        run: npm run stamp:check -w web
+
+      - name: Lint (UI only from the design system, no className or style)
+        run: npm run lint -w web
+
+      - name: Type check
+        run: npm run typecheck -w web
+
+      - name: Unit tests (lookup rules, acceptance counts, design-system-only imports)
+        run: npm run test -w web
+
+      # prebuild fails on a record whose standard is missing from standards.json;
+      # postbuild fails on invalid JSON-LD, missing h1/title/canonical or robots mismatch.
+      - name: Production build with data and page checks
+        run: npm run build -w web
+
+      - name: Built pages read as plain HTML (no JavaScript)
+        run: npm run test:html -w web
