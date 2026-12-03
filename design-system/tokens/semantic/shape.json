@@ -1,0 +1,24 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "control": {
+      "$value": "{radius.100}",
+      "$description": "Use for buttons, inputs, chips, tags, tooltips and the switch thumb. Don't use for cards, tables and other surfaces (use surface)."
+    },
+    "surface": {
+      "$value": "{radius.200}",
+      "$description": "Use for cards, tables, the switch track and other surfaces. Don't use for controls (use control)."
+    }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "default": {
+      "$value": "{border-width.100}",
+      "$description": "Use for every border and divider. Don't use for the focus ring (use focus)."
+    },
+    "focus": {
+      "$value": "{border-width.200}",
+      "$description": "Use for the width and offset of the keyboard focus ring. Don't use for ordinary borders or dividers (use default)."
+    }
+  }
+}

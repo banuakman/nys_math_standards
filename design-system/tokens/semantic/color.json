@@ -1,0 +1,107 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "page": {
+        "$value": "{color.slate.50}",
+        "$description": "Use for the page canvas behind all surfaces. Don't use for cards, tables, inputs or any surface that holds content (use surface)."
+      },
+      "surface": {
+        "$value": "{color.white}",
+        "$description": "Use for cards, tables, inputs, tooltips and other surfaces that hold content. Don't use for the page canvas (use page) or to show state such as selection or attention."
+      },
+      "hover": {
+        "$value": "{color.slate.100}",
+        "$description": "Use for the hover state of neutral controls, such as a secondary button or an unselected filter chip. Don't use for disabled controls (use disabled) or selection (use accent-subtle)."
+      },
+      "accent": {
+        "$value": "{color.blue.700}",
+        "$description": "Use for the fill of the one primary action on a view; accent is for links, selection and the one primary action. Don't use for attention or warnings, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags; or errors and destructive actions, because danger is for destructive actions and errors only."
+      },
+      "accent-hover": {
+        "$value": "{color.blue.800}",
+        "$description": "Use for the hover state of a control filled with background-accent. Don't use for anything that is not hovered; use background-accent at rest."
+      },
+      "accent-subtle": {
+        "$value": "{color.blue.50}",
+        "$description": "Use for selected rows, selected filter chips and other selection fills; accent is for links, selection and the one primary action. Don't use for attention, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags; or errors, because danger is for destructive actions and errors only."
+      },
+      "notice": {
+        "$value": "{color.amber.50}",
+        "$description": "Use for the fill of tags and callouts that need attention; notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags. Don't use for links, selection or the primary action, because accent is for links, selection and the one primary action; or errors and destructive actions, because danger is for destructive actions and errors only."
+      },
+      "danger": {
+        "$value": "{color.red.50}",
+        "$description": "Use for the fill of error messages and destructive-action areas; danger is for destructive actions and errors only. Don't use for links, selection or the primary action, because accent is for links, selection and the one primary action; or tags such as \"Secondary\", because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags."
+      },
+      "disabled": {
+        "$value": "{color.slate.100}",
+        "$description": "Use for the fill of a control that cannot be used right now. Don't use for read-only content that is still meaningful, or hover states (use hover)."
+      }
+    },
+    "content": {
+      "default": {
+        "$value": "{color.slate.900}",
+        "$description": "Use for body text, headings and table data. Don't use for secondary details such as metadata labels (use muted) or text on a coloured fill."
+      },
+      "muted": {
+        "$value": "{color.slate.600}",
+        "$description": "Use for secondary text such as metadata labels, help text and table captions. Don't use for the main text of a view or anything the reader must not miss."
+      },
+      "accent": {
+        "$value": "{color.blue.700}",
+        "$description": "Use for link text and selected-state text; accent is for links, selection and the one primary action. Don't use for attention text, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags; or error text, because danger is for destructive actions and errors only."
+      },
+      "accent-hover": {
+        "$value": "{color.blue.800}",
+        "$description": "Use for the hover state of link text. Don't use for text at rest; use content-accent."
+      },
+      "on-accent": {
+        "$value": "{color.white}",
+        "$description": "Use for text and icons placed on background-accent or background-accent-hover. Don't use for text on any other background, including surface and page."
+      },
+      "notice": {
+        "$value": "{color.amber.800}",
+        "$description": "Use for text inside notice tags and callouts; notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags. Don't use for links or selection, because accent is for links, selection and the one primary action; or errors, because danger is for destructive actions and errors only."
+      },
+      "danger": {
+        "$value": "{color.red.700}",
+        "$description": "Use for error text and the label of a destructive action; danger is for destructive actions and errors only. Don't use for links or selection, because accent is for links, selection and the one primary action; or tags such as \"Former standard\", because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags."
+      },
+      "disabled": {
+        "$value": "{color.slate.500}",
+        "$description": "Use for text and icons of a control that cannot be used right now. Don't use for read-only text the reader needs, because disabled text is exempt from contrast rules and may be hard to read."
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.slate.200}",
+        "$description": "Use for dividers, table rules and the outline of surfaces. Don't use for the outline of inputs and controls that need to stand out (use strong)."
+      },
+      "strong": {
+        "$value": "{color.slate.300}",
+        "$description": "Use for the outline of inputs, chips, switches, tooltips and secondary buttons. Don't use for dividers between rows and sections (use default)."
+      },
+      "accent": {
+        "$value": "{color.blue.700}",
+        "$description": "Use for the outline of a selected control; accent is for links, selection and the one primary action. Don't use for attention outlines, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags; or error outlines, because danger is for destructive actions and errors only."
+      },
+      "notice": {
+        "$value": "{color.amber.300}",
+        "$description": "Use for the outline of notice tags and callouts; notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags. Don't use for selection, because accent is for links, selection and the one primary action; or errors, because danger is for destructive actions and errors only."
+      },
+      "danger": {
+        "$value": "{color.red.300}",
+        "$description": "Use for the outline of an input with an error or a destructive-action area; danger is for destructive actions and errors only. Don't use for selection, because accent is for links, selection and the one primary action; or tags such as \"Secondary\", because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags."
+      },
+      "disabled": {
+        "$value": "{color.slate.200}",
+        "$description": "Use for the outline of a control that cannot be used right now. Don't use for dividers or enabled controls."
+      },
+      "focus": {
+        "$value": "{color.blue.700}",
+        "$description": "Use for the keyboard focus ring on every interactive element. Don't use for selection or hover states, which are not focus."
+      }
+    }
+  }
+}

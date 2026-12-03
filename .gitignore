@@ -15,3 +15,8 @@ out/
 .env*
 .DS_Store
 .vercel
+
+# Design system build output
+design-system/storybook-static/
+design-system/.vitest-attachments/
+design-system/test-results/

@@ -1,0 +1,12 @@
+{
+  "name": "nys-math-standards",
+  "private": true,
+  "description": "NYS Math Question Bank: data pipeline (Python), design system and web app (TypeScript).",
+  "license": "MIT",
+  "workspaces": [
+    "design-system"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  }
+}

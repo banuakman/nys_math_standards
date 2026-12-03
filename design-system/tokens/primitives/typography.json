@@ -1,0 +1,82 @@
+{
+  "font-family": {
+    "$type": "fontFamily",
+    "inter": {
+      "$value": [
+        "Inter Variable",
+        "Inter",
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Roboto",
+        "sans-serif"
+      ]
+    },
+    "system-mono": {
+      "$value": [
+        "ui-monospace",
+        "SFMono-Regular",
+        "Menlo",
+        "Consolas",
+        "Liberation Mono",
+        "monospace"
+      ]
+    }
+  },
+  "font-size": {
+    "$type": "dimension",
+    "100": {
+      "$value": {
+        "value": 13,
+        "unit": "px"
+      }
+    },
+    "200": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      }
+    },
+    "300": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "400": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "500": {
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    }
+  },
+  "font-weight": {
+    "$type": "fontWeight",
+    "400": {
+      "$value": 400
+    },
+    "600": {
+      "$value": 600
+    }
+  },
+  "line-height": {
+    "$type": "number",
+    "135": {
+      "$value": 1.35
+    },
+    "150": {
+      "$value": 1.5
+    }
+  },
+  "font-variant-numeric": {
+    "tabular-nums": {
+      "$value": "tabular-nums"
+    }
+  }
+}
