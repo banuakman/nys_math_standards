@@ -20,6 +20,11 @@ A few descriptions contain stacked fractions that the text layer cannot read in 
 short_description is a plain one-sentence summary written for this project (SHORT below).
 It is not NYSED's wording and is labelled as a summary in the JSON.
 
+former_standards lists the three Common Core standards that were tested before 2023 and are no
+longer in Grade 7 (decision 18: 7.SP.1, 7.SP.2, 6.SP.4), each with a one-sentence summary
+written for this project (FORMER_SHORT below; moved here from 07_operational_report.py on
+2026-12-03). Their full Common Core text is ccss_text in data/crosswalk.json.
+
 Run: python3 -I pipeline/08_standards.py
 """
 import json
@@ -43,6 +48,14 @@ DOMAIN_NAMES = {}        # filled from the page headings, e.g. "EE" -> "Expressi
 # Grade 6 codes to keep (printed in the data, crosswalk targets, and their parents).
 GRADE6_KEEP = {"NY-6.SP.2", "NY-6.SP.3", "NY-6.SP.5", "NY-6.SP.5a", "NY-6.SP.5b", "NY-6.SP.5c", "NY-6.SP.6", "NY-6.SP.7",
                "NY-6.SP.8", "NY-6.SP.8a", "NY-6.SP.8b"}
+
+# Former standards (decision 18): Common Core codes tested before 2023 and no longer in Grade 7.
+# One-sentence summaries written for this project, not NYSED's wording.
+FORMER_SHORT = {
+    "6.SP.4": ("Display numerical data in dot plots, histograms, and box plots.", 6),
+    "7.SP.1": ("Understand random sampling and why representative samples support inferences.", 7),
+    "7.SP.2": ("Use random samples to draw inferences about a population and gauge variation.", 7),
+}
 
 # Text-layer garbles from stacked fractions, transcribed from the rendered PDF page.
 TRANSCRIBED = {
@@ -261,19 +274,31 @@ def main():
     assert not missing, f"standards not found in the PDF: {missing}"
     for r in out:
         assert len(r["short_description"].split()) <= 20, r["code"]
+    former = [{
+        "code": code,
+        "framework": "CCSS",
+        "grade": grade,
+        "domain_code": "SP",
+        "domain_name": DOMAIN_NAMES["SP"],
+        "short_description": text,
+        "short_description_is_summary": True,
+    } for code, (text, grade) in sorted(FORMER_SHORT.items(), key=lambda kv: (-kv[1][1], kv[0]))]
     doc = {
         "about": ("NYS Next Generation Mathematics Learning Standards: every Grade 7 standard, plus the Grade 6 "
                   "standards that released or operational items map to (directly or through the crosswalk). "
                   "description is the text as printed (statement, examples and notes; Coherence references "
                   "left out). short_description is a one-sentence summary written for this project, not "
-                  "NYSED's wording. source_page is the PDF page number."),
+                  "NYSED's wording. source_page is the PDF page number. former_standards are the Common Core "
+                  "standards tested before 2023 that are no longer in Grade 7 (decision 18), with a short_description "
+                  "written for this project; their full Common Core text is ccss_text in data/crosswalk.json."),
         "source_pdf_url": PDF_URL,
         "standards": out,
+        "former_standards": former,
     }
     with open(OUT, "w") as f:
         json.dump(doc, f, indent=2, ensure_ascii=False)
         f.write("\n")
-    print(f"{len(out)} standards ({sum(r['grade'] == 7 for r in out)} Grade 7) -> {OUT}")
+    print(f"{len(out)} standards ({sum(r['grade'] == 7 for r in out)} Grade 7), {len(former)} former -> {OUT}")
 
 
 if __name__ == "__main__":

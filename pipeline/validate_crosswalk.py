@@ -132,6 +132,22 @@ def main():
         fails.append("no Grade 7 standards")
     check("standards.json codes are unique and complete; short descriptions are one sentence, at most 20 words", fails)
 
+    # 7. former_standards: exactly the crosswalk's "former" short codes, each with a one-sentence summary
+    former_std = load("standards.json").get("former_standards") or []
+    fails = []
+    want = sorted({e["short_code"] for e in cw_entries if e["match_type"] == "former"})
+    got = sorted(s.get("code") for s in former_std)
+    if got != want:
+        fails.append(f"former_standards codes {got} but the crosswalk's former codes are {want}")
+    for s in former_std:
+        for f in ("code", "framework", "grade", "domain_code", "domain_name", "short_description"):
+            if s.get(f) in (None, ""):
+                fails.append(f"{s.get('code')}: {f} is empty")
+        sd = s.get("short_description") or ""
+        if len(sd.split()) > 20 or not sd.endswith(".") or sd.count(". ") > 0:
+            fails.append(f"{s.get('code')}: short_description is not one sentence of at most 20 words")
+    check("standards.json former_standards match the crosswalk's former codes; each has a one-sentence summary", fails)
+
     bad = False
     for name, fails in results:
         print(("PASS " if not fails else "FAIL ") + name)

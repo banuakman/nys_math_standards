@@ -33,13 +33,6 @@ STANDARDS = os.path.join(ROOT, "data", "standards.json")
 YEARS = [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]
 NO_QNUM_YEARS = (2013, 2014, 2015)
 
-# One-sentence summaries of the three former standards (Common Core wording, tested before 2023 and
-# no longer in Grade 7). Written for this project, not NYSED's wording.
-FORMER_SUMMARY = {
-    "6.SP.4": "Former standard: display numerical data in dot plots, histograms, and box plots.",
-    "7.SP.1": "Former standard: understand random sampling and why representative samples support inferences.",
-    "7.SP.2": "Former standard: use random samples to draw inferences about a population and gauge variation.",
-}
 
 # Inventory reported before parsing (PDF pages; printed page numbers in brackets).
 INVENTORY = {
@@ -128,8 +121,11 @@ def main():
     # Counting key: the Next Generation code; "former" (and any "review") codes keep their own
     # Common Core row.
     cw = {e["original_code"]: e for e in json.load(open(CROSSWALK))["entries"]}
-    standards = json.load(open(STANDARDS))["standards"]
+    std_doc = json.load(open(STANDARDS))
+    standards = std_doc["standards"]
     summary = {st["code"]: st["short_description"] for st in standards}
+    # Former standards' summaries live in data/standards.json (former_standards), written by 08_standards.py.
+    former_summary = {st["code"]: st["short_description"] for st in std_doc["former_standards"]}
 
     def row_key(code):
         e = cw[code]
@@ -186,7 +182,7 @@ def main():
             if k.startswith("review:"):
                 label, summ = f"{k[7:]} (review)", "Common Core code waiting on review; see reports/03-crosswalk.md"
             elif k.startswith("former:"):
-                label, summ = f"{k[7:]} (former)", FORMER_SUMMARY[k[7:]]
+                label, summ = f"{k[7:]} (former)", "Former standard: " + former_summary[k[7:]][0].lower() + former_summary[k[7:]][1:]
             else:
                 label, summ = k, summary[k]
             lines.append(f"| {label} | {summ} | " + " | ".join(cells) + f" | {total or ''} |")
