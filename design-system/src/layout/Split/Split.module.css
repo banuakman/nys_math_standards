@@ -1,0 +1,20 @@
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--layout-gap);
+}
+
+.split[data-side='end'] {
+  flex-direction: row-reverse;
+}
+
+.side {
+  flex-basis: calc(var(--qb-size-page-max) / 4);
+  flex-grow: 1;
+}
+
+.main {
+  flex-basis: 0;
+  flex-grow: 999;
+  min-inline-size: 50%;
+}

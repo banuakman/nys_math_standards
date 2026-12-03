@@ -1,0 +1,49 @@
+.button {
+  composes: focusRing from '../../internal/focus.module.css';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--qb-space-gap-sm);
+  padding-block: var(--qb-space-inset-control-block);
+  padding-inline: var(--qb-space-inset-control-inline);
+  border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
+  border-radius: var(--qb-radius-control);
+  background: var(--qb-color-background-surface);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  font-weight: var(--qb-font-weight-strong);
+  line-height: var(--qb-font-line-height-body);
+  cursor: pointer;
+}
+
+.button:hover:not([data-disabled]) {
+  background: var(--qb-color-background-hover);
+}
+
+.button[data-variant='primary'] {
+  border-color: var(--qb-color-border-accent);
+  background: var(--qb-color-background-accent);
+  color: var(--qb-color-content-on-accent);
+}
+
+.button[data-variant='primary']:hover:not([data-disabled]) {
+  background: var(--qb-color-background-accent-hover);
+}
+
+.button[data-variant='danger'] {
+  border-color: var(--qb-color-border-danger);
+  color: var(--qb-color-content-danger);
+}
+
+.button[data-variant='danger']:hover:not([data-disabled]) {
+  background: var(--qb-color-background-danger);
+}
+
+.button[data-disabled],
+.button[data-variant][data-disabled] {
+  border-color: var(--qb-color-border-disabled);
+  background: var(--qb-color-background-disabled);
+  color: var(--qb-color-content-disabled);
+  cursor: not-allowed;
+}

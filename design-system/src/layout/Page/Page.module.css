@@ -1,0 +1,14 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-gap);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--qb-size-page-max);
+  margin-inline: auto;
+  padding: var(--qb-space-inset-page);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+}
