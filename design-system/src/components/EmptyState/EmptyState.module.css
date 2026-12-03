@@ -12,14 +12,6 @@
   text-align: center;
 }
 
-.title {
-  margin: 0;
-  color: var(--qb-color-content-default);
-  font-size: var(--qb-font-size-heading);
-  font-weight: var(--qb-font-weight-strong);
-  line-height: var(--qb-font-line-height-heading);
-}
-
 .description {
   margin: 0;
   max-width: calc(var(--qb-size-page-max) / 2);

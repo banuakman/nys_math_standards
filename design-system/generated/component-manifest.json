@@ -208,8 +208,8 @@
       "summary": "EmptyState: what a region shows when it has nothing to display.",
       "useWhen": "a list, table or search returns no results, such as a standard with no released questions.",
       "dontUseWhen": "the region is loading or failed to load (not yet in this system); a table only needs a one-line message (use DataTable's emptyMessage).",
-      "options": "title, description, action, headingLevel (2 | 3 | 4).",
-      "notes": "built from the context kit only, as the benchmark 4.6 test.",
+      "options": "title, description, action, headingLevel (2 | 3).",
+      "notes": "composes Heading for the title. First built from the context kit as the benchmark 4.6 test.",
       "props": [
         {
           "name": "title",
@@ -240,32 +240,28 @@
           "type": "EmptyStateHeadingLevel",
           "allowedValues": [
             2,
-            3,
-            4
+            3
           ],
           "required": false,
           "default": "3",
-          "description": "The heading level of the title, to fit the page outline."
+          "description": "The title's Heading level: 2 when the empty state replaces a whole section, 3 when it sits inside a section that already has a level 2 heading."
         }
       ],
       "stories": [
         "TitleOnly",
         "WithDescription",
         "WithAction",
-        "HeadingLevel2"
+        "HeadingLevel2",
+        "HeadingLevel3"
       ],
       "tokens": [
         "--qb-border-width-default",
         "--qb-color-background-surface",
         "--qb-color-border-default",
-        "--qb-color-content-default",
         "--qb-color-content-muted",
         "--qb-font-family-ui",
         "--qb-font-line-height-body",
-        "--qb-font-line-height-heading",
         "--qb-font-size-body-large",
-        "--qb-font-size-heading",
-        "--qb-font-weight-strong",
         "--qb-radius-surface",
         "--qb-size-page-max",
         "--qb-space-gap-md",
@@ -375,6 +371,53 @@
         "--qb-space-gap-sm",
         "--qb-space-inset-chip-block",
         "--qb-space-inset-chip-inline"
+      ]
+    },
+    {
+      "name": "Heading",
+      "kind": "component",
+      "file": "src/components/Heading/Heading.tsx",
+      "import": "import { Heading } from '@qb/design-system';",
+      "summary": "Heading: a title in the page outline, sized from the type scale by its level.",
+      "useWhen": "naming a page (level 1, once per page), a section (level 2) or a region inside a section (level 3).",
+      "dontUseWhen": "the text only needs emphasis (use body text with strong weight); the text labels a form field (use the component's label); a table needs a title (use DataTable's caption).",
+      "options": "level (1 | 2 | 3).",
+      "notes": "renders h1, h2 or h3. Size follows level; there is no separate size prop, so the visual hierarchy always matches the outline.",
+      "props": [
+        {
+          "name": "children",
+          "type": "ReactNode",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "The heading text."
+        },
+        {
+          "name": "level",
+          "type": "HeadingLevel",
+          "allowedValues": [
+            1,
+            2,
+            3
+          ],
+          "required": true,
+          "default": null,
+          "description": "The level in the page outline, which also sets the size: 1 is the page title (font-size-title), 2 a section (font-size-heading), 3 a subsection or region such as an empty state (font-size-body-large). Required, so the outline is always a decision."
+        }
+      ],
+      "stories": [
+        "Level1",
+        "Level2",
+        "Level3"
+      ],
+      "tokens": [
+        "--qb-color-content-default",
+        "--qb-font-family-ui",
+        "--qb-font-line-height-heading",
+        "--qb-font-size-body-large",
+        "--qb-font-size-heading",
+        "--qb-font-size-title",
+        "--qb-font-weight-strong"
       ]
     },
     {

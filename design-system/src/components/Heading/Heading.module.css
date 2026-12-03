@@ -1,0 +1,11 @@
+.heading {
+  margin: 0;
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-weight: var(--qb-font-weight-strong);
+  line-height: var(--qb-font-line-height-heading);
+}
+
+.heading[data-level='1'] { font-size: var(--qb-font-size-title); }
+.heading[data-level='2'] { font-size: var(--qb-font-size-heading); }
+.heading[data-level='3'] { font-size: var(--qb-font-size-body-large); }

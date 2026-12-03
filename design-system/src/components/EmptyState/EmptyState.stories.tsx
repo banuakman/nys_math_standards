@@ -22,3 +22,4 @@ export const WithAction: Story = {
   },
 };
 export const HeadingLevel2: Story = { args: { headingLevel: 2 } };
+export const HeadingLevel3: Story = { args: { headingLevel: 3 } };
