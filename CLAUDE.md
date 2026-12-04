@@ -2,7 +2,7 @@
 
 ## Index
 Read only what the task needs.
-- Project decisions 1-19 (data, scope, display rules): docs/data-decisions.md
+- Project decisions 1-20 (data, scope, display rules): docs/data-decisions.md
 - Data pipeline sources, PDF findings and working rules: the sections below in this file.
 - Design system (any UI work): the "Design system" section at the end, then
   these files in /design-system/docs:
@@ -34,7 +34,7 @@ These are the Grades 3-8 state tests, not the high-school Regents exams, even
 though the domain is nysedregents.org.
 
 ## Decisions already made
-The numbered project decisions (1-19) are in docs/data-decisions.md. Read
+The numbered project decisions (1-20) are in docs/data-decisions.md. Read
 them before any data or app work; code and reports cite them by number.
 
 ## What an early look at the PDFs showed (verify, do not assume)

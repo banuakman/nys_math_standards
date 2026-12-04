@@ -20,3 +20,6 @@ out/
 design-system/storybook-static/
 design-system/.vitest-attachments/
 design-system/test-results/
+
+# Web app
+*.tsbuildinfo

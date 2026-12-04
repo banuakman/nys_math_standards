@@ -57,6 +57,69 @@ inside `design-system/`.
 The CI job "Design system checks" runs the same checks on every pull
 request, separately from the data checks.
 
+## Web app
+
+`web/` is the site: a Next.js app (npm workspace `@qb/web`) that builds to fully
+static HTML in `web/out/`. It has no server code, database, API routes,
+environment variables, login or analytics. Pages read data only through
+`web/src/data`, which imports the JSON in `data/` at build time. Its UI comes
+only from `@qb/design-system`. Requires Node.js 20.19 or later.
+
+### Run it locally
+
+```sh
+npm install                  # from the repository root
+npm run dev -w web           # opens http://localhost:3000
+npm run build -w web         # the static site in web/out/
+npx serve web/out            # look at the built site
+npm run check -w web         # every web check, the same as CI
+```
+
+### Rebuild the data
+
+The data is built by the Python pipeline (see Checks above). After any change
+to `data/`:
+
+1. Re-run the pipeline steps that changed, in order: `03_extract.py` /
+   `06_extract_operational.py`, `08_standards.py`, `09_crosswalk.py`,
+   `10_apply_crosswalk.py`, then the reports `07_operational_report.py` and
+   `11_crosswalk_report.py` (all with `python3 -I pipeline/<script>`).
+2. Run the four data checks.
+3. Run `npm run stamp -w web` to record today's date and the data's hash in
+   `web/data-stamp.json`. The site shows that date as "Data last updated".
+   CI and the build fail if `data/` changed without a new stamp.
+4. Commit `data/`, `reports/` and `web/data-stamp.json` together.
+
+### Deploy to Vercel
+
+1. In Vercel, choose **Add New… → Project** and import
+   `banuakman/nys_math_standards` from GitHub.
+2. Under **Root Directory**, click **Edit**, choose `web`, and click
+   **Continue**. Vercel detects Next.js; leave the build and output settings
+   at their defaults.
+3. Leave **Environment Variables** empty (the site uses none).
+4. Click **Deploy**. Every push to `main` then deploys again, and every pull
+   request gets a preview URL.
+
+The build reads `../data`, which works because Vercel's "Include files outside
+the root directory in the Build Step" setting is on by default (Project
+Settings → Build and Deployment → Root Directory). Leave it on.
+
+### Go public
+
+Everything is in `web/src/site.config.ts`:
+
+1. Set `name` and `tagline`.
+2. Set `baseUrl` to the site's address, such as `https://example.org` (no
+   trailing slash). Canonical URLs, the sitemap, llms.txt and JSON-LD use it.
+3. Set `indexable` to `true`. robots.txt then allows search and AI crawlers
+   and lists the sitemap, and the noindex tags disappear. No other change is
+   needed.
+
+The CI job "Web checks" runs the stamp check, lint, type check, unit tests,
+the production build (with its data and page checks) and the plain-HTML page
+test on every pull request.
+
 ## License
 
 MIT, see `LICENSE`.

@@ -1,0 +1,96 @@
+.field {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--qb-space-gap-xs);
+  font-family: var(--qb-font-family-ui);
+}
+
+.label {
+  color: var(--qb-color-content-default);
+  font-size: var(--qb-font-size-body);
+  font-weight: var(--qb-font-weight-strong);
+  line-height: var(--qb-font-line-height-body);
+}
+
+.trigger {
+  composes: focusRing from '../../internal/focus.module.css';
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--qb-space-gap-md);
+  padding-block: var(--qb-space-inset-control-block);
+  padding-inline: var(--qb-space-inset-control-inline);
+  border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
+  border-radius: var(--qb-radius-control);
+  background: var(--qb-color-background-surface);
+  color: var(--qb-color-content-default);
+  font: inherit;
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+  font-variant-numeric: var(--qb-font-numeric-tabular);
+  cursor: pointer;
+}
+
+.trigger:hover:not([data-disabled]) {
+  background: var(--qb-color-background-hover);
+}
+
+.trigger[data-disabled] {
+  border-color: var(--qb-color-border-disabled);
+  background: var(--qb-color-background-disabled);
+  color: var(--qb-color-content-disabled);
+  cursor: not-allowed;
+}
+
+.value[data-placeholder] {
+  color: var(--qb-color-content-muted);
+}
+
+.icon {
+  color: var(--qb-color-content-muted);
+}
+
+.positioner {
+  outline: none;
+}
+
+.popup {
+  min-width: var(--anchor-width);
+  border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
+  border-radius: var(--qb-radius-control);
+  background: var(--qb-color-background-surface);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+  font-variant-numeric: var(--qb-font-numeric-tabular);
+}
+
+.list {
+  max-height: var(--available-height);
+  overflow-y: auto;
+  padding-block: var(--qb-space-inset-chip-block);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--qb-space-gap-sm);
+  padding-block: var(--qb-space-inset-chip-block);
+  padding-inline: var(--qb-space-inset-chip-inline);
+  cursor: pointer;
+  outline: none;
+}
+
+.item[data-highlighted] {
+  background: var(--qb-color-background-accent-subtle);
+  color: var(--qb-color-content-accent);
+}
+
+.item[data-selected] {
+  font-weight: var(--qb-font-weight-strong);
+}
+
+.indicator {
+  color: var(--qb-color-content-accent);
+}

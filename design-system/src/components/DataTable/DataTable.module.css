@@ -1,4 +1,5 @@
 .wrapper {
+  position: relative;
   overflow-x: auto;
   border: var(--qb-border-width-default) solid var(--qb-color-border-default);
   border-radius: var(--qb-radius-surface);
@@ -73,4 +74,9 @@
   padding-inline: var(--qb-space-inset-cell-inline);
   color: var(--qb-color-content-muted);
   text-align: center;
+}
+
+/* Records that exist but have nothing to show, such as a standard with no questions. */
+.row[data-tone='muted'] .td {
+  color: var(--qb-color-content-muted);
 }

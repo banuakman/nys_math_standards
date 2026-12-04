@@ -1,4 +1,4 @@
-import { useMemo, type ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import { Button as BaseButton } from '@base-ui/react/button';
 import {
   createSortedRowModel,
@@ -15,6 +15,11 @@ import styles from './DataTable.module.css';
 
 export type SortDirection = 'ascending' | 'descending';
 export type CaptionVisibility = 'visible' | 'hidden';
+export type RowTone = 'default' | 'muted';
+export interface DataTableSort {
+  columnId: string;
+  direction: SortDirection;
+}
 
 export interface DataTableColumn<TData extends RowData> {
   /** Stable id, also used by initialSort. */
@@ -43,7 +48,14 @@ export interface DataTableProps<TData extends RowData> {
   /** Shown in a single cell when data is empty. @default 'No rows to show.' */
   emptyMessage?: string;
   /** The sort applied before any user interaction, also in server HTML. @default undefined */
-  initialSort?: { columnId: string; direction: SortDirection };
+  initialSort?: DataTableSort;
+  /**
+   * Tone of each row. muted greys the row's text, for records that exist but have nothing to
+   * show, such as a standard with no questions. Links keep their accent colour. @default undefined
+   */
+  rowTone?: (row: TData) => RowTone;
+  /** Called when the user changes the sort, with the new sort or null when unsorted. */
+  onSortChange?: (sort: DataTableSort | null) => void;
 }
 
 const features = tableFeatures({
@@ -60,7 +72,7 @@ const features = tableFeatures({
  * Don't use when: items are not comparable or have one field each (use Stack); the layout is
  * not tabular data (use Columns or Grid).
  * Options: caption, captionVisibility (visible | hidden), columns (header, cell, sortValue,
- * numeric), emptyMessage, initialSort.
+ * numeric), emptyMessage, initialSort, rowTone (default | muted), onSortChange.
  *
  * Notes: Renders a real <table> with <caption> and <th scope="col"> in server HTML, so it reads
  * without JavaScript. TanStack Table handles sorting; Base UI Button is the sort control.
@@ -73,6 +85,8 @@ export function DataTable<TData extends RowData>({
   getRowId,
   emptyMessage = 'No rows to show.',
   initialSort,
+  rowTone,
+  onSortChange,
 }: DataTableProps<TData>) {
   const columnDefs = useMemo(
     () =>
@@ -89,16 +103,22 @@ export function DataTable<TData extends RowData>({
       ),
     [columns],
   );
-  const initialSorting: SortingState = initialSort
-    ? [{ id: initialSort.columnId, desc: initialSort.direction === 'descending' }]
-    : [];
+  const [sorting, setSorting] = useState<SortingState>(() =>
+    initialSort ? [{ id: initialSort.columnId, desc: initialSort.direction === 'descending' }] : [],
+  );
 
   const table = useTable({
     features,
     columns: columnDefs,
     data,
     getRowId: (row: TData) => getRowId(row),
-    initialState: { sorting: initialSorting },
+    state: { sorting },
+    onSortingChange: (updater) => {
+      const next = typeof updater === 'function' ? updater(sorting) : updater;
+      setSorting(next);
+      const first = next[0];
+      onSortChange?.(first ? { columnId: first.id, direction: first.desc ? 'descending' : 'ascending' } : null);
+    },
   });
 
   const numericById = new Map(columns.map((c) => [c.id, Boolean(c.numeric)]));
@@ -151,7 +171,7 @@ export function DataTable<TData extends RowData>({
             </tr>
           ) : (
             rows.map((row) => (
-              <tr key={row.id} className={styles.row}>
+              <tr key={row.id} className={styles.row} data-tone={rowTone?.(row.original) ?? undefined}>
                 {row.getAllCells().map((cell) => (
                   <td key={cell.id} className={styles.td} data-numeric={numericById.get(cell.column.id) || undefined}>
                     <table.FlexRender cell={cell} />

@@ -77,3 +77,10 @@ comments and reports cite them as "decision N".
 19. Worksheets (version 2): every exported worksheet includes space to work
     under each question, and shows each question's year and question number
     (the item ID for 2013-2015, per decision 6).
+20. Former standards' summaries (2026-12-03, a one-time exception to "the app
+    step does not edit /data"): the one-sentence summaries of 7.SP.1, 7.SP.2
+    and 6.SP.4 moved from pipeline/07_operational_report.py into
+    pipeline/08_standards.py, which writes them to `former_standards` in
+    data/standards.json. The app shows that summary on the home page and the
+    full Common Core text (ccss_text in data/crosswalk.json) on /former.
+    validate_crosswalk.py checks the list matches the crosswalk's former codes.

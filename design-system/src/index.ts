@@ -10,6 +10,8 @@ export * from './components/StandardCode';
 export * from './components/DataTable';
 export * from './components/EmptyState';
 export * from './components/Heading';
+export * from './components/Divider';
+export * from './components/Select';
 export * from './layout/Stack';
 export * from './layout/Cluster';
 export * from './layout/Split';

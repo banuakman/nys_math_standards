@@ -1,0 +1,5 @@
+.divider {
+  width: 100%;
+  border: none;
+  border-block-start: var(--qb-border-width-default) solid var(--qb-color-border-default);
+}
