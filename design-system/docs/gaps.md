@@ -86,6 +86,16 @@ reviewed:
 - It renders nothing for one page. No pattern says where it goes on a
   page, so the site does not use it yet.
 
+## Closed 2026-12-20 from the context kit test (approved by the repo owner)
+
+Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
+
+- Paged results: `patterns.md` "Paged results" (all rows up to 50, then
+  25 per page, `?page=N`, Pagination under the table with a "Showing"
+  line). Chosen by Claude, not yet reviewed: an invalid or out-of-range
+  `page` shows the nearest valid page; on the static site page 1 shows
+  until JavaScript reads `?page`; Stack gaps `md` and `sm` in the pattern.
+
 ## Missing pieces
 
 - No Text component: body paragraphs use plain elements. Heading covers
