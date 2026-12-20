@@ -84,3 +84,28 @@ comments and reports cite them as "decision N".
     data/standards.json. The app shows that summary on the home page and the
     full Common Core text (ccss_text in data/crosswalk.json) on /former.
     validate_crosswalk.py checks the list matches the crosswalk's former codes.
+21. Question content store (decided 2026-12-20, plan "2026-12-20 Question
+    database plan"): each released question is scrubbed once into a private
+    GitHub repository, banuakman/nys_math_questions_content, never into this
+    public repository. Nothing from it is shown publicly until the NYSED
+    terms check is done. pipeline/12_crop_questions.py refuses an output
+    folder inside this repository.
+22. Content tiers: a cropped PNG of each question (200 dpi) is the master
+    copy, because no year's PDF text layer is complete (2016 is scanned;
+    numbers, fractions and graphs are drawn as shapes in most later years).
+    Question text (LaTeX plus alt text) and constructed-response rubric text
+    come later, after the terms check. Scored student responses from the
+    scoring materials are never stored.
+23. Crop records: questions.json in the content repository has one record
+    per question, keyed by the id in data/items.json, with the source PDF URL
+    and sha256 and the page and box (PDF points) the crop was cut from, so any
+    crop can be remade and checked by hand. Text, alt text and rubric stay
+    null until captured; crop_checked and text_checked record human checks.
+24. Matching crops to records: 2016-2026 crops are found by the gray number
+    box and matched to records in question-number order; a year whose box
+    count differs from its record count fails and is not matched. Where the
+    PDF has a text layer, the number printed in the box must equal the
+    record's (number_check "text"); otherwise the match rests on order and a
+    check by eye (number_check "order"). 2013-2015 crops are the frame that
+    holds the record's printed item ID (number_check "item_id", decision 6).
+    Every run's contact sheets are checked by eye before the crops are used.
