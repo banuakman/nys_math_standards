@@ -24,7 +24,7 @@
       },
       "accent-subtle": {
         "$value": "{color.blue.50}",
-        "$description": "Use for selected rows, selected filter chips and other selection fills; accent is for links, selection and the one primary action. Don't use for attention, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags; or errors, because danger is for destructive actions and errors only."
+        "$description": "Use for selected rows, selected filter chips, the current page or tab, and other selection fills; accent is for links, selection and the one primary action. Don't use for attention, because notice is for information that needs attention, such as the \"Secondary\" and \"Former standard\" tags; or errors, because danger is for destructive actions and errors only."
       },
       "notice": {
         "$value": "{color.amber.50}",

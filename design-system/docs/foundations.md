@@ -41,7 +41,7 @@ colour token used on the wrong property (a `background-*` token on `color`).
 
 | Family | For | Tokens |
 | --- | --- | --- |
-| accent | links, selection and the one primary action | `background-accent`, `-accent-hover`, `-accent-subtle`, `content-accent`, `-accent-hover`, `-on-accent`, `border-accent`, `border-focus` |
+| accent | links, selection (including the current location, such as the current page or tab) and the one primary action | `background-accent`, `-accent-hover`, `-accent-subtle`, `content-accent`, `-accent-hover`, `-on-accent`, `border-accent`, `border-focus` |
 | notice | information that needs attention, such as the "Secondary" and "Former standard" tags | `background-notice`, `content-notice`, `border-notice` |
 | danger | destructive actions and errors only | `background-danger`, `content-danger`, `border-danger` |
 

@@ -33,6 +33,37 @@ meaningful state, and `index.ts`; export it from `src/index.ts`; run
 `npm run manifest -w design-system`. `validate` fails if any of these is
 missing.
 
+### Designing a new component
+
+The rules above say what to use; a new component still has to choose its
+look and behaviour. Decide each point below from what exists, in this
+order, and list every choice that no doc or token description decides in
+`gaps.md` under "Chosen by Claude, not yet reviewed" (or your name).
+
+1. **Closest existing component.** Find the component it most resembles
+   (a control in a row is like FilterChip; a block of text like EmptyState)
+   and match its tokens unless the description of a token rules it out.
+2. **Markup and behaviour.** Use the Base UI part if one exists. If none
+   does, use the native element that already has the role and keyboard
+   behaviour (`<a>` for navigation, `<button>` for actions); do not add
+   `role` or `tabIndex` to a `<div>`.
+3. **Insets.** Buttons and inputs use the `control` insets; compact
+   controls in a row (chips, list items, page links) use the `chip`
+   insets; tags and codes that are not interactive use `tag`.
+4. **States.** Rest, hover (`background-hover`), keyboard focus (the
+   shared focus ring), selected or current, and disabled. "Selected"
+   includes the current location (the current page or tab): use
+   `background-accent-subtle`, `border-accent` and `content-accent`.
+   Disabled colours only go on markup that is disabled (see
+   `foundations.md`).
+5. **Wording.** Plain words, no icons (there are none yet). Visible text
+   is the accessible name where possible; add an `aria-label` only for a
+   landmark or a control whose text alone is unclear.
+6. **Empty or single cases.** Say what it renders with no data or one
+   item, in the Notes of its doc comment.
+7. **Tests.** Stories for every state; a file in `test/` if it must work
+   without JavaScript or has logic (see below).
+
 ### The doc comment
 
 The manifest reads the JSDoc block right above the exported function. The
