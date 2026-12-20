@@ -109,11 +109,11 @@ Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
   `page` shows the nearest valid page; on the static site page 1 shows
   until JavaScript reads `?page`; Stack gaps `md` and `sm` in the pattern.
 - Target size: `size-target-min` (24px, WCAG 2.5.8). Measured in
-  Storybook on 2026-12-20, these existing targets are under 24px tall and
-  pass WCAG only through its spacing exception (no other target within a
-  24px circle) or its inline-link exception, not by size: DataTable sort
-  button (21px), Switch label (21px), Tag `hint` (23.5px), and Link in
-  text or a table cell (17px). Pagination items are about 31px.
+  Storybook on 2026-12-20, the DataTable sort button and Switch label
+  (21px) and Tag `hint` (23.5px) were under it; they now set
+  `min-block-size` to it (approved by the repo owner 2026-12-20). Links in
+  text or a table cell (17px tall) stay as they are under WCAG's inline
+  exception. Pagination items are about 31px.
 
 ## Missing pieces
 

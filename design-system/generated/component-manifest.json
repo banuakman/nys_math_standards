@@ -212,6 +212,7 @@
         "--qb-font-weight-strong",
         "--qb-radius-control",
         "--qb-radius-surface",
+        "--qb-size-target-min",
         "--qb-space-gap-xs",
         "--qb-space-inset-cell-block",
         "--qb-space-inset-cell-inline",
@@ -992,6 +993,7 @@
         "--qb-size-switch-thumb",
         "--qb-size-switch-track-block",
         "--qb-size-switch-track-inline",
+        "--qb-size-target-min",
         "--qb-space-gap-sm"
       ]
     },
@@ -1060,6 +1062,7 @@
         "--qb-font-size-caption",
         "--qb-font-weight-strong",
         "--qb-radius-control",
+        "--qb-size-target-min",
         "--qb-space-inset-tag-inline"
       ]
     },
