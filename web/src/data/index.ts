@@ -11,13 +11,14 @@ import stampJson from '../../data-stamp.json';
 import {
   RELEASED_ONLY_REASONS as RELEASED_ONLY_REASONS_INTERNAL,
   buildDataset,
+  sheetItems,
   standardDetail,
   summarize,
   yearsWithoutPValues,
   type Dataset,
   type RawData,
 } from './lookup';
-import type { RawCrosswalkEntry, RawItem, RawOperationalItem, RawStandardsFile, Standard, StandardDetail, StandardSummary } from './types';
+import type { RawCrosswalkEntry, RawItem, RawOperationalItem, RawStandardsFile, SheetItem, Standard, StandardDetail, StandardSummary } from './types';
 
 export type * from './types';
 export { RELEASED_ONLY_REASONS } from './lookup';
@@ -59,6 +60,15 @@ export async function getFormerStandards(): Promise<StandardDetail[]> {
 
 export async function getStandard(code: string): Promise<Standard | null> {
   return dataset().byCode.get(code) ?? null;
+}
+
+/** Every released question for the study sheet (private build only, decision 25). */
+export async function getSheetItems(): Promise<SheetItem[]> {
+  const scoring = new Map<number, string>();
+  for (const f of (manifestJson as unknown as { files: Array<{ year: number | null; document_type: string; source_url: string }> }).files) {
+    if (f.document_type === 'scoring_materials' && f.year !== null) scoring.set(f.year, f.source_url);
+  }
+  return sheetItems(dataset(), scoring);
 }
 
 export interface SourceInfo {

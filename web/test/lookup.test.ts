@@ -36,6 +36,7 @@ const item = (id: string, year: number, q: number | null, primary: string, ngls:
   question_number: q,
   item_id: q === null ? `${id}-item` : null,
   question_type: 'multiple_choice',
+  answer_key: 'A',
   points: 1,
   standard_original: primary,
   secondary_standards_original: [],

@@ -11,6 +11,7 @@ import type {
   RawItem,
   RawOperationalItem,
   RawStandardsFile,
+  SheetItem,
   Standard,
   StandardDetail,
   StandardSummary,
@@ -251,6 +252,31 @@ export function questionRows(ds: Dataset, codes: string[]): QuestionRow[] {
   }
   // Default order: year newest first, then question.
   return rows.sort((a, b) => b.year - a.year || a.questionSort - b.questionSort || a.questionLabel.localeCompare(b.questionLabel));
+}
+
+/** Every released question, newest year first, for the study sheet. */
+export function sheetItems(ds: Dataset, scoringPdfs: Map<number, string>): SheetItem[] {
+  return ds.items
+    .map((it) => {
+      const q = questionLabel(it);
+      return {
+        item: {
+          id: it.id,
+          year: it.year,
+          questionLabel: q.label,
+          questionIsItemId: q.isItemId,
+          questionType: it.question_type,
+          points: it.points,
+          answerKey: it.question_type === 'multiple_choice' ? it.answer_key : null,
+          standardCode: ds.primaryKey.get(it.id)!,
+          pdfUrl: it.source_pdf_url,
+          scoringPdfUrl: scoringPdfs.get(it.year) ?? null,
+        },
+        sort: q.sort,
+      };
+    })
+    .sort((a, b) => b.item.year - a.item.year || a.sort - b.sort || a.item.questionLabel.localeCompare(b.item.questionLabel))
+    .map((x) => x.item);
 }
 
 export function standardDetail(ds: Dataset, code: string): StandardDetail | null {
