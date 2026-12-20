@@ -519,7 +519,7 @@
       "useWhen": "a list or table is split into pages and the user moves between them, such as the released questions on a standard with many years of data.",
       "dontUseWhen": "everything fits on one page (show it all); the user narrows the list (use FilterChip); the user moves through steps of a task (not yet in this system).",
       "options": "page, pageCount, getHref, label.",
-      "notes": "a native <nav> with a list of <a> elements. Base UI has no pagination part, and links already carry the right role and keyboard behaviour. The current page has aria-current=\"page\". Previous and Next are plain text, not links, on the first and last page.",
+      "notes": "a native <nav> with a list of <a> elements. Base UI has no pagination part, and links already carry the right role and keyboard behaviour. The current page has aria-current=\"page\". Previous and Next are an <a> with no href and aria-disabled on the first and last page, so they are not focusable.",
       "props": [
         {
           "name": "getHref",

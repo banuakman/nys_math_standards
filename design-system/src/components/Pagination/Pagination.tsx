@@ -21,11 +21,13 @@ export interface PaginationProps {
 }
 
 /**
- * Work out which page numbers to show: always the first and last page, and the
- * current page with one neighbour on each side; anything else collapses into a gap.
+ * Work out which page numbers to show. Up to seven pages are all shown. Beyond
+ * that: the first and last page, and the current page with one neighbour on each
+ * side; anything else collapses into a gap.
  */
 export function paginationItems(page: number, pageCount: number): PaginationItem[] {
   const current = Math.min(Math.max(page, 1), pageCount);
+  if (pageCount <= 7) return Array.from({ length: pageCount }, (_, i) => i + 1);
   const shown = new Set([1, pageCount, current - 1, current, current + 1]);
   const items: PaginationItem[] = [];
   let previous = 0;
@@ -53,8 +55,8 @@ export function paginationItems(page: number, pageCount: number): PaginationItem
  *
  * Notes: a native <nav> with a list of <a> elements. Base UI has no pagination
  * part, and links already carry the right role and keyboard behaviour. The current
- * page has aria-current="page". Previous and Next are plain text, not links, on the
- * first and last page.
+ * page has aria-current="page". Previous and Next are an <a> with no href and
+ * aria-disabled on the first and last page, so they are not focusable.
  */
 export function Pagination({ page, pageCount, getHref, label = 'Pagination' }: PaginationProps) {
   if (pageCount <= 1) return null;
@@ -70,7 +72,9 @@ export function Pagination({ page, pageCount, getHref, label = 'Pagination' }: P
               Previous
             </a>
           ) : (
-            <span className={styles.unavailable}>Previous</span>
+            <a className={styles.unavailable} aria-disabled="true">
+              Previous
+            </a>
           )}
         </li>
         {items.map((item, index) =>
@@ -97,7 +101,9 @@ export function Pagination({ page, pageCount, getHref, label = 'Pagination' }: P
               Next
             </a>
           ) : (
-            <span className={styles.unavailable}>Next</span>
+            <a className={styles.unavailable} aria-disabled="true">
+              Next
+            </a>
           )}
         </li>
       </ul>
