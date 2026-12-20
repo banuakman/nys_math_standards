@@ -61,6 +61,26 @@ Chosen by Claude, not yet reviewed:
 - DataTable `rowTone` (`muted` uses `color-content-muted`, 7.5:1 on surface)
   and `onSortChange`.
 
+## Added 2026-12-20 as the context kit test (approved by the repo owner for the test)
+
+Pagination, built from the kit only (report:
+`reports/2026-12-20-context-kit-test.md`). Chosen by Claude, not yet
+reviewed:
+- Page links are its own `<a>` elements, not Link, because Link takes no
+  styling props and cannot look like a control.
+- Items reuse the chip insets, `border-strong` and `radius-control`; the
+  current page uses the selection tokens (`accent-subtle`, `border-accent`,
+  `content-accent`).
+- Previous and Next at the ends are an `<a>` with no href and
+  `aria-disabled="true"` in the disabled tokens. A plain `<span>` failed
+  axe colour contrast (4.34:1), because axe only exempts elements it knows
+  are disabled.
+- Up to seven pages are all shown; beyond that, the first, last, current
+  and one neighbour each side, with "…" for the rest.
+- The labels "Previous" and "Next" (no icons) and the link names "Page N".
+- It renders nothing for one page. No pattern says where it goes on a
+  page, so the site does not use it yet.
+
 ## Missing pieces
 
 - No Text component: body paragraphs use plain elements. Heading covers
@@ -68,7 +88,7 @@ Chosen by Claude, not yet reviewed:
 - EmptyState was added as the benchmark 4.6 test and now composes Heading
   and the region padding tokens. It is in review on PR 6. No loading or
   error state for a region.
-- No checkbox, dialog or pagination.
+- No checkbox or dialog.
 - No icons.
 - Link is a plain `<a>`; it does not integrate with Next.js client
   routing yet.
