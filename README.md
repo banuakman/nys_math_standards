@@ -52,7 +52,8 @@ npm run check -w design-system             # every design-system check
 ```
 
 The story tests need Chromium: run `npx playwright install chromium` once
-inside `design-system/`.
+inside `design-system/`, or set `QB_CHROMIUM_PATH` to the executable of a
+Chromium you already have.
 
 The CI job "Design system checks" runs the same checks on every pull
 request, separately from the data checks.

@@ -75,7 +75,29 @@ number, p-value) are `numeric` columns. The standard column renders
 StandardCode. The PDF column renders `<Link external>` to the NYSED file
 (decision 5: link, do not rehost).
 
-## Standard page skeleton
+## Paged results
+
+Show every row up to 50. Beyond 50, split the rows into pages of 25
+(approved by the repo owner 2026-12-20).
+
+```
+Stack gap="md"
+  DataTable (the rows of this page only; the caption still names the standard)
+  Stack gap="sm"
+    <p> "Showing 26–46 of 46"
+    Pagination page pageCount getHref
+```
+
+- The page number is the URL parameter `page`, counted from 1:
+  `?page=2`. Page 1 has no parameter. Keep every other parameter (filters,
+  search) in each page link, and drop `page` whenever a filter, the search
+  or the sort changes, so the list starts again at page 1.
+- The "Showing" line uses an en dash and the total after filtering.
+- A `page` value that is not a whole number, or is out of range, shows the
+  nearest valid page (1 or the last).
+- On the static site, reading `?page` needs JavaScript; without it page 1
+  shows, and the page links still work once JavaScript loads.
+
 
 ```
 Page

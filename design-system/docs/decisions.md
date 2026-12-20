@@ -36,6 +36,7 @@ tokens, one set of components and rules that the build enforces.
 | A new component, variant or token | the repo owner approves before it is built |
 | A breaking change | the repo owner approves; it needs a major version |
 | Merging | the repo owner |
+| The version bump | the pull request's author proposes it; the repo owner checks it when merging |
 
 An agent never decides these. It lists what it needed and could not find
 (see the agent rules in the root `CLAUDE.md`).
@@ -50,6 +51,15 @@ An agent never decides these. It lists what it needed and could not find
   value; a changed default; a token value change that alters meaning (not
   a tint adjustment). While below 1.0.0, breaking changes bump the minor
   version and are listed in the PR description.
+
+**Who bumps it (approved by the repo owner 2026-12-20):** the pull request
+that changes the package bumps `version` in `design-system/package.json`
+in the same pull request, by the rules above, and says which kind of bump
+and why in its description. Run
+`npm version <patch|minor|major> -w design-system --no-git-tag-version`
+from the repository root so `package-lock.json` follows. The repo owner
+checks the bump when merging. A pull request that changes only docs,
+stories or tests does not bump it.
 
 ## Deprecation
 

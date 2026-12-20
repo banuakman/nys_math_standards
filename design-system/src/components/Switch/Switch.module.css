@@ -7,6 +7,7 @@
   font-size: var(--qb-font-size-body);
   line-height: var(--qb-font-line-height-body);
   cursor: pointer;
+  min-block-size: var(--qb-size-target-min);
 }
 
 .label[data-disabled] {

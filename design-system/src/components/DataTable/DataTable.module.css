@@ -63,6 +63,7 @@
   color: inherit;
   font: inherit;
   cursor: pointer;
+  min-block-size: var(--qb-size-target-min);
 }
 
 .sortIcon {

@@ -41,7 +41,7 @@ colour token used on the wrong property (a `background-*` token on `color`).
 
 | Family | For | Tokens |
 | --- | --- | --- |
-| accent | links, selection and the one primary action | `background-accent`, `-accent-hover`, `-accent-subtle`, `content-accent`, `-accent-hover`, `-on-accent`, `border-accent`, `border-focus` |
+| accent | links, selection (including the current location, such as the current page or tab) and the one primary action | `background-accent`, `-accent-hover`, `-accent-subtle`, `content-accent`, `-accent-hover`, `-on-accent`, `border-accent`, `border-focus` |
 | notice | information that needs attention, such as the "Secondary" and "Former standard" tags | `background-notice`, `content-notice`, `border-notice` |
 | danger | destructive actions and errors only | `background-danger`, `content-danger`, `border-danger` |
 
@@ -50,7 +50,11 @@ names (`accent`, `notice`, `danger`) are separate from the hue primitives
 they point at, so the brand hue can change in one place.
 
 Disabled tokens (`background-disabled`, `content-disabled`,
-`border-disabled`) are for controls that cannot be used right now.
+`border-disabled`) are for controls that cannot be used right now. Use
+them only on an element the markup marks as inactive: a native `disabled`
+attribute, or `aria-disabled="true"` on a button or link. That is what
+makes WCAG's contrast exemption apply, and what axe checks; disabled
+colours on a plain `<span>` or `<div>` fail the contrast test.
 
 ## Descriptions and deprecation
 
@@ -77,5 +81,6 @@ Inter for UI with tabular numerals for numbers compared in columns; system
 monospace for standard codes. Sizes 13, 14, 16, 20, 28. Weights 400 and
 600. Line height 1.35 for headings, 1.5 for body. Spacing 4, 8, 12, 16, 24,
 32, 48. Radius 6 and 8. 1px borders, 2px accent focus ring. Borders, no
-shadows. Page content is at most 1200px wide. The exact name of each is in
+shadows. Page content is at most 1200px wide. Anything pressable is at least 24px
+wide and tall (`size-target-min`, WCAG 2.5.8). The exact name of each is in
 `generated/tokens.json`.

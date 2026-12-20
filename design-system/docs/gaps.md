@@ -13,7 +13,12 @@ source. Each line says who decided. Update this file when a gap closes.
   the contrast list (WCAG 1.4.11 does not cover decorative lines).
 - Disabled tokens (`*-disabled`) are not in the contrast list, because
   WCAG 1.4.3 and 1.4.11 exempt inactive components. Disabled text is 4.3:1
-  on its fill: readable, but not guaranteed.
+  on its fill: readable, but not guaranteed. The exemption only holds where
+  the markup says the control is inactive: a native `disabled` attribute,
+  or `aria-disabled="true"` on an element with a role that can be disabled
+  (a button, or an `<a>`). axe checks the markup, not the colours, so a
+  plain `<span>` or `<div>` in the disabled tokens fails colour contrast
+  (Pagination's first version did, at 4.34:1). Clarified 2026-12-20.
 - Text pairs are required at 4.5:1. Control outlines, focus ring, selected
   outline and the accent fill are required at 3:1. All 21 pass.
 
@@ -80,6 +85,35 @@ reviewed:
 - The labels "Previous" and "Next" (no icons) and the link names "Page N".
 - It renders nothing for one page. No pattern says where it goes on a
   page, so the site does not use it yet.
+
+## Closed 2026-12-20 from the context kit test (approved by the repo owner)
+
+Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
+
+- Doc comment and story format, the shared focus ring, tests beyond
+  stories and `QB_CHROMIUM_PATH`: `components.md`.
+- New component look: `components.md` "Designing a new component".
+  The current location (current page or tab) counts as selection.
+- Disabled contrast exemption needs disabled markup: "Contrast" above and
+  `foundations.md`.
+- Version bumps: `decisions.md` "Who bumps it". 0.3.0 adds Pagination and
+  `size-target-min`.
+- Pagination now composes the shared focus ring and sets the minimum target
+  size; it looks the same.
+- Still open: a link that must look like a control (Link takes no styling
+  props), which Pagination solves with its own `<a>` elements.
+
+- Paged results: `patterns.md` "Paged results" (all rows up to 50, then
+  25 per page, `?page=N`, Pagination under the table with a "Showing"
+  line). Chosen by Claude, not yet reviewed: an invalid or out-of-range
+  `page` shows the nearest valid page; on the static site page 1 shows
+  until JavaScript reads `?page`; Stack gaps `md` and `sm` in the pattern.
+- Target size: `size-target-min` (24px, WCAG 2.5.8). Measured in
+  Storybook on 2026-12-20, the DataTable sort button and Switch label
+  (21px) and Tag `hint` (23.5px) were under it; they now set
+  `min-block-size` to it (approved by the repo owner 2026-12-20). Links in
+  text or a table cell (17px tall) stay as they are under WCAG's inline
+  exception. Pagination items are about 31px.
 
 ## Missing pieces
 
