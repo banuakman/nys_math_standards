@@ -1,0 +1,12 @@
+// The private site (decision 25): a Cloudflare Worker that serves the private build's static
+// files, behind Cloudflare Access. Used by the Workers Build connected to the private content
+// repository; see docs/2026-12-20-private-site-setup.md. Paths are relative to this file.
+{
+  "name": "question-bank-private",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "../out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
