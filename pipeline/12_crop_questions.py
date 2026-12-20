@@ -7,7 +7,7 @@ was cut from so any crop can be remade and checked by hand. No text, no rubrics.
 The images are NOT written into this repository (it is public). Pass --out-dir to a
 private location. Only this script and the summary report live in the repo.
 
-How a question is found (Grades 3-8 layout, checked on 2016 and 2019):
+How a question is found (2016-2026 layout, checked on every year):
   - Each question starts with a gray number box in the left margin (fill about 200-215
     on a 0-255 gray scale, about 0.3 inch square). Boxes are found by pixel colour, so
     scanned pages (2016) work the same as text pages.
@@ -19,12 +19,19 @@ How a question is found (Grades 3-8 layout, checked on 2016 and 2019):
   - A question whose last box is at the bottom of a page and that continues on the next
     page is not handled yet; the report lists any crop that looks cut off.
 
+2013-2015 (Family A, decision 6): questions have no number box; each sits in a drawn
+frame with its item ID printed inside the top-left corner. The record's released_pdf_page
+gives the page; the crop is the smallest frame (from the PDF's vector rectangles) that
+contains that item ID, or sits just below it (constructed-response frames print the ID
+above the frame). A missing ID or frame is reported, never guessed.
+
 Usage:
   python3 -I pipeline/12_crop_questions.py --raw-dir DIR --out-dir DIR --years 2016 2019
 """
 import argparse, datetime, hashlib, json, os, sys
 
 import numpy as np
+import pdfplumber
 import pypdfium2 as pdfium
 from PIL import Image, ImageDraw
 
@@ -47,10 +54,13 @@ def render(page):
 def find_boxes(a):
     """Return [(top, bottom, left, right)] of gray number boxes in the left margin, in pixels."""
     H, W = a.shape
-    x0, x1 = int(0.04 * W), int(0.14 * W)
+    x0, x1 = int(0.04 * W), int(0.115 * W)   # stop before the question text
     band = a[:, x0:x1]
     gray = (band >= GRAY_LO) & (band <= GRAY_HI)
-    rows = gray.sum(1) >= int(0.15 * DPI)          # a box row has >= 0.15 in of gray
+    filled = band <= GRAY_HI                       # gray fill or the dark digits on it
+    # a box row: >= 0.15 in filled, of which >= 0.04 in is gray (bold two-digit numbers
+    # such as 44 cover much of the fill)
+    rows = (filled.sum(1) >= int(0.15 * DPI)) & (gray.sum(1) >= int(0.04 * DPI))
     boxes, start = [], None
     for y, on in enumerate(list(rows) + [False]):
         if on and start is None:
@@ -107,14 +117,68 @@ def sha256(path):
     return h.hexdigest()
 
 
+FAMILY_A_YEARS = (2013, 2014, 2015)
+
+
+def crop_family_a(year, recs, src, pdf_path, out_dir):
+    """2013-2015: crop the frame that holds the record's printed item ID."""
+    result = {"year": year, "records": len(recs), "boxes": 0, "crops": [], "problems": []}
+    pdf, plumb = pdfium.PdfDocument(pdf_path), pdfplumber.open(pdf_path)
+    pad = PAD_IN * 72
+    os.makedirs(os.path.join(out_dir, "grade-7", str(year)), exist_ok=True)
+    for rec in recs:
+        pno = rec["released_pdf_page"]
+        page = plumb.pages[pno - 1]
+        words = [w for w in page.extract_words() if w["text"] == rec["item_id"]]
+        if len(words) != 1:
+            result["problems"].append(f"{rec['id']}: item ID printed {len(words)} times on page {pno}")
+            continue
+        w = words[0]
+        frames = [o for o in page.rects + page.curves
+                  if o["width"] > 150 and o["x0"] <= w["x0"] and o["x1"] >= w["x1"]
+                  and o["top"] <= w["bottom"] + 20 and o["bottom"] > w["bottom"]]
+        if not frames:
+            result["problems"].append(f"{rec['id']}: no frame around the item ID on page {pno}")
+            continue
+        result["boxes"] += 1
+        f = min(frames, key=lambda o: o["width"] * o["height"])
+        box = [max(0, f["x0"] - pad), max(0, min(f["top"], w["top"]) - pad),
+               min(page.width, f["x1"] + pad), min(page.height, f["bottom"] + pad)]
+        a = render(pdf[pno - 1])
+        k = DPI / 72
+        crop = Image.fromarray(a[int(box[1] * k):int(box[3] * k), int(box[0] * k):int(box[2] * k)])
+        rel = f"grade-7/{year}/{rec['id']}.png"
+        crop.save(os.path.join(out_dir, rel))
+        result["crops"].append(entry_for(rec, src, pno, [round(v, 1) for v in box], rel, crop, "item_id"))
+    return result
+
+
+def entry_for(rec, src, pno, box_pt, rel, crop, number_check):
+    return {
+        "id": rec["id"],
+        "source_pdf_url": src["source_url"],
+        "source_pdf_sha256": src["sha256"],
+        "regions": [{"page": pno, "box_pt": box_pt}],
+        "image": {"path": rel, "dpi": DPI, "width": crop.width, "height": crop.height},
+        "number_check": number_check,
+        "crop_checked": False,
+        "text_latex": None, "text_checked": False, "alt_text": None, "rubric": None,
+        "extracted_at": datetime.date.today().isoformat(),
+        "extractor_version": EXTRACTOR_VERSION,
+    }
+
+
 def crop_year(year, items, manifest, raw_dir, out_dir):
     src = next(m for m in manifest
                if m["year"] == year and m["document_type"] == "released_questions")
     pdf_path = os.path.join(raw_dir, os.path.basename(src["local_file"]))
     if sha256(pdf_path) != src["sha256"]:
         sys.exit(f"{year}: cached PDF does not match manifest sha256; re-download first")
+    if year in FAMILY_A_YEARS:
+        return crop_family_a(year, [r for r in items if r["year"] == year], src, pdf_path, out_dir)
     recs = sorted((r for r in items if r["year"] == year), key=lambda r: r["question_number"])
     pdf = pdfium.PdfDocument(pdf_path)
+    plumb = pdfplumber.open(pdf_path)
     found = []  # (page_no, box, page_array)
     pages = {}
     for i in range(len(pdf)):
@@ -149,27 +213,32 @@ def crop_year(year, items, manifest, raw_dir, out_dir):
         bottom = min(cb + pad, cb + 1 + below[0] - 1 if len(below) else limit, limit)
         if same_page_next:
             tops[k + 1] = limit
+        # a split through a tall blank gap leaves white space at the top; trim it to the pad
+        ink_rows = np.where((a[top:b[0]] < INK).sum(1) > 0)[0]
+        top = max(top, (top + ink_rows[0] if len(ink_rows) else b[0]) - pad)
         left, right = max(0, b[2] - pad), int(0.94 * W)
         crop = Image.fromarray(a[top:bottom, left:right])
         rel = f"grade-7/{year}/{rec['id']}.png"
         crop.save(os.path.join(out_dir, rel))
         to_pt = 72 / DPI
-        entry = {
-            "id": rec["id"],
-            "source_pdf_url": src["source_url"],
-            "source_pdf_sha256": src["sha256"],
-            "regions": [{"page": pno, "box_pt": [round(v * to_pt, 1) for v in (left, top, right, bottom)]}],
-            "image": {"path": rel, "dpi": DPI, "width": crop.width, "height": crop.height},
-            "crop_checked": False,
-            "text_latex": None, "text_checked": False, "alt_text": None, "rubric": None,
-            "extracted_at": datetime.date.today().isoformat(),
-            "extractor_version": EXTRACTOR_VERSION,
-        }
+        entry = entry_for(rec, src, pno, [round(v * to_pt, 1) for v in (left, top, right, bottom)],
+                          rel, crop, "order")
         # flag crops that may be cut off: ink right at the bottom limit
         if bottom >= limit and not same_page_next:
             result["problems"].append(f"{rec['id']}: ink reaches the page footer; may continue on next page")
         if crop.height < 0.6 * DPI:
             result["problems"].append(f"{rec['id']}: crop under 0.6 inch tall")
+        # where the PDF has a text layer, the number printed in the box must equal the record's
+        x0, y0, x1, y1 = (v * 72 / DPI for v in (b[2], b[0], b[3], b[1]))
+        chars = plumb.pages[pno - 1].crop((x0 - 2, y0 - 2, x1 + 2, y1 + 2)).chars
+        # some PDFs draw a bold digit twice at the same spot; keep one per position
+        seen = {(c["text"], round(c["x0"])) for c in chars}
+        printed = "".join(t for t, _ in sorted(seen, key=lambda k: k[1]))
+        if printed.isdigit():
+            entry["number_check"] = "text"
+            if int(printed) != rec["question_number"]:
+                result["problems"].append(f"{rec['id']}: box prints {printed}")
+        # otherwise "order": no text in the box (scan or outlined digits)
         result["crops"].append(entry)
     return result
 
@@ -197,7 +266,8 @@ def contact_sheet(out_dir, year, crops, width=1600, cols=4):
         sheet.paste(im, (x + 5, yy + 22))
         d.rectangle([x + 4, yy + 21, x + 5 + im.width, yy + 22 + im.height], outline=(200, 0, 0))
         d.text((x + 5, yy + 4), cid, fill=(0, 0, 0))
-    path = os.path.join(out_dir, f"contact-sheet-{year}.png")
+    os.makedirs(os.path.join(out_dir, "contact-sheets"), exist_ok=True)
+    path = os.path.join(out_dir, "contact-sheets", f"contact-sheet-{year}.png")
     sheet.save(path)
     return path
 
@@ -236,7 +306,7 @@ def main():
 
 
 def write_report(results):
-    lines = ["# Question crop prototype", "",
+    lines = ["# Question crops, Grade 7", "",
              "Generated by pipeline/12_crop_questions.py. Images are kept in a private store, "
              "not in this repository.", "",
              "| Year | Records in items.json | Number boxes found | Crops | Flags |",
@@ -251,12 +321,19 @@ def write_report(results):
         lines.append("None.")
     lines += ["", "## Check by eye", "",
               "Counts only prove that every record got one crop. Each run writes a contact sheet "
-              "per year (contact-sheet-YEAR.png in the private store) showing every crop with its id; "
+              "per year (contact-sheets/contact-sheet-YEAR.png in the private store) showing every crop with its id; "
               "a person checks that the printed number matches the id and nothing is cut off.", "",
-              "2026-12-20, 2016 and 2019: all 75 crops checked; numbers match ids. Two fixes came "
-              "from this check: 2016 Q15's stacked fraction rose above its number box and was split "
-              "into Q14 (cuts now go through the blank band above the next box), and 2016 Q59 kept "
-              "part of the page's GO ON (now blanked above the footer line)."]
+              "2026-12-20, all 13 years (435 crops): checked by eye; no question cut off or "
+              "mixed with another. Fixes that came from these checks: a stacked fraction rising "
+              "above its number box (2016 Q15) is kept whole by cutting through the blank band "
+              "above the next box; the page's GO ON is blanked above the footer line; box "
+              "detection allows bold two-digit numbers (2018 Q44) and stops before the question "
+              "text (2022 Q34, 2023 Q2); white space left at the top of a crop is trimmed.", "",
+              "Number check: where the PDF has a text layer, the number printed in each box is "
+              "compared with the record (number_check \"text\" in questions.json). Scanned "
+              "or outlined numbers (all of 2016 and 2018, some of 2017 and 2019-2024) rely on "
+              "box order (number_check \"order\") and the contact-sheet check. For 2013-2015 "
+              "the item ID printed in each frame is matched exactly (number_check \"item_id\")."]
     with open(REPORT, "w") as f:
         f.write("\n".join(lines) + "\n")
 
