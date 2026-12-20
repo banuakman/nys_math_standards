@@ -120,6 +120,33 @@ Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
   text or a table cell (17px tall) stay as they are under WCAG's inline
   exception. Pagination items are about 31px.
 
+## Added 2026-12-20 for the question picker and study sheet (approved by the repo owner)
+
+Checkbox, QuestionFigure and PrintRegion; patterns "Pick and print" and
+"Printed page". Chosen by Claude, not yet reviewed:
+- Checkbox box size is `1em` of the body text (16px): there is no size
+  token for a box, and adding one needs approval. Ticked uses the accent
+  fill with the ✓ character in `content-on-accent` (no icons), like the
+  Select mark. Its corner is `radius-control`.
+- QuestionFigure is framed like EmptyState (`border-default`,
+  `radius-surface`, `inset-surface`). Its caption is body text in the
+  strong weight; the footnote is caption size in `content-muted`. On paper
+  the frame and the action are dropped. The site shows each image at
+  96/200 of its pixel width, so a 200 dpi crop prints at its original size.
+  Its `loading` prop (lazy by default) is eager on the study sheet, so
+  every image has loaded before the print window opens.
+- PrintRegion only sets `@media print` rules (display none, break-inside
+  avoid, break-before page); browser default page margins are kept, since
+  there is no token for them.
+- Question images have no real alt text yet (alt_text is null in the
+  content repository): the site uses "Grade 7, 2019, question 14" until
+  alt text is captured (project decision 22).
+- No text field: the study sheet title is fixed ("Study sheet" plus the
+  standards it covers) because SearchField is for searching. A TextField
+  would let the reader name the sheet.
+- No dialog: removing a question from the sheet happens at once, with no
+  confirmation; it can be added again from its standard page.
+
 ## Missing pieces
 
 - No Text component: body paragraphs use plain elements. Heading covers
@@ -127,7 +154,7 @@ Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
 - EmptyState was added as the benchmark 4.6 test and now composes Heading
   and the region padding tokens. It is in review on PR 6. No loading or
   error state for a region.
-- No checkbox or dialog.
+- No dialog. No text field (see the study sheet title above).
 - No icons.
 - Link is a plain `<a>`; it does not integrate with Next.js client
   routing yet.

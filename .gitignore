@@ -23,3 +23,6 @@ design-system/test-results/
 
 # Web app
 *.tsbuildinfo
+
+# Question images copied in by the private build (decision 25); never committed
+web/public/questions/

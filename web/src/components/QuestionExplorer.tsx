@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import {
   Button,
+  Checkbox,
   Cluster,
   DataTable,
   EmptyState,
@@ -10,6 +11,7 @@ import {
   Heading,
   Link,
   Pagination,
+  QuestionFigure,
   Select,
   Stack,
   StandardCode,
@@ -20,6 +22,8 @@ import {
 } from '@qb/design-system';
 import type { MatchKind, QuestionRow, QuestionType, YearCount } from '@/data';
 import { percent, TYPE_LABEL } from '@/lib/format';
+import { altFor, questionName, type QuestionImage } from '@/lib/questionImages';
+import { useStudySheet } from '@/lib/studySheet';
 import { PAGE_PARAM, pageCountFor, pageRange, pageRows, pageSearch, parsePage } from '@/lib/paging';
 
 export interface ExplorerView {
@@ -40,6 +44,11 @@ export interface QuestionExplorerProps {
    * the others page without changing the URL.
    */
   pageInUrl?: boolean;
+  /**
+   * Private build only (decision 25): the image of each released question by id. When set, the
+   * results can show the images and every question can be picked for the study sheet.
+   */
+  images?: Record<string, QuestionImage>;
 }
 
 const DASH = '–';
@@ -133,6 +142,18 @@ const questionColumns: Array<DataTableColumn<QuestionRow>> = [
   },
 ];
 
+function pickLabel(r: QuestionRow): string {
+  return `Add ${questionName(r.year, r.questionLabel, r.questionIsItemId)} to the study sheet`;
+}
+
+function figureCaption(r: QuestionRow): string {
+  const q = r.questionIsItemId ? `item ${r.questionLabel}` : `question ${r.questionLabel}`;
+  const pts = r.points === null ? null : `${r.points} ${r.points === 1 ? 'point' : 'points'}`;
+  return [`${r.year}, ${q}`, TYPE_LABEL[r.questionType], pts, r.match === 'secondary' ? 'Secondary match' : null]
+    .filter(Boolean)
+    .join(' · ');
+}
+
 const yearColumns: Array<DataTableColumn<YearCount>> = [
   { id: 'year', header: 'Year', cell: (y) => y.year, numeric: true },
   {
@@ -219,7 +240,25 @@ function sortRows(rows: QuestionRow[], sort: DataTableSort | null): QuestionRow[
   });
 }
 
-export function QuestionExplorer({ code, childCodes, own, withChildren, headingLevel, pageInUrl = false }: QuestionExplorerProps) {
+export function QuestionExplorer({ code, childCodes, own, withChildren, headingLevel, pageInUrl = false, images }: QuestionExplorerProps) {
+  const sheet = useStudySheet();
+  const picked = useMemo(() => new Set(sheet.ids), [sheet.ids]);
+  const [showImages, setShowImages] = useState(true);
+  const imagesOn = images !== undefined && showImages;
+  const columns = useMemo<Array<DataTableColumn<QuestionRow>>>(
+    () =>
+      images === undefined
+        ? questionColumns
+        : [
+            {
+              id: 'pick',
+              header: 'Study sheet',
+              cell: (r) => <Checkbox label={pickLabel(r)} checked={picked.has(r.id)} onCheckedChange={(on) => sheet.set(r.id, on)} />,
+            },
+            ...questionColumns,
+          ],
+    [images, picked, sheet],
+  );
   const [includeChildren, setIncludeChildren] = useState(withChildren !== null);
   const view = includeChildren && withChildren ? withChildren : own;
   const yearOptions = view.years.map((y) => ({ value: String(y.year), label: String(y.year) }));
@@ -344,6 +383,12 @@ export function QuestionExplorer({ code, childCodes, own, withChildren, headingL
 
       <Stack as="section" gap="lg">
         <Heading level={headingLevel}>Released questions</Heading>
+        {images !== undefined ? (
+          <Stack gap="sm">
+            <Switch label="Show question images" checked={showImages} onCheckedChange={setShowImages} />
+            <p>Tick a question to add it to the study sheet. Picks are kept in this browser until you clear them.</p>
+          </Stack>
+        ) : null}
         <Stack gap="md">
           <Cluster gap="md" align="end">
             <Select label="From year" options={yearOptions} value={from} onValueChange={setFrom} />
@@ -400,15 +445,39 @@ export function QuestionExplorer({ code, childCodes, own, withChildren, headingL
         ) : (
           <div ref={resultsRef} onClick={onPageLinkClick}>
             <Stack gap="md">
-              <DataTable
-                caption={`Released questions on ${scope}`}
-                columns={questionColumns}
-                data={pageData}
-                getRowId={(r) => r.id}
-                emptyMessage={`No released questions on ${scope}.`}
-                initialSort={DEFAULT_SORT}
-                onSortChange={setSort}
-              />
+              {imagesOn ? (
+                <Stack as="ul" gap="lg">
+                  {pageData.map((r) => {
+                    const im = images[r.id];
+                    return (
+                      <li key={r.id}>
+                        {im ? (
+                          <QuestionFigure
+                            src={im.src}
+                            width={im.width}
+                            height={im.height}
+                            alt={altFor(r.year, r.questionLabel, r.questionIsItemId)}
+                            caption={figureCaption(r)}
+                            action={<Checkbox label={pickLabel(r)} checked={picked.has(r.id)} onCheckedChange={(on) => sheet.set(r.id, on)} />}
+                          />
+                        ) : (
+                          <p>{`${figureCaption(r)}: no image.`}</p>
+                        )}
+                      </li>
+                    );
+                  })}
+                </Stack>
+              ) : (
+                <DataTable
+                  caption={`Released questions on ${scope}`}
+                  columns={columns}
+                  data={pageData}
+                  getRowId={(r) => r.id}
+                  emptyMessage={`No released questions on ${scope}.`}
+                  initialSort={DEFAULT_SORT}
+                  onSortChange={setSort}
+                />
+              )}
               {pageCount > 1 ? (
                 <Stack gap="sm">
                   <p>{`Showing ${range.first}${DASH}${range.last} of ${shown.length}`}</p>

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import '@fontsource-variable/inter';
+import { PrintRegion } from '@qb/design-system';
 import '@qb/design-system/tokens.css';
 import './globals.css';
 import { SiteHeader } from '@/components/SiteHeader';
@@ -19,7 +20,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body>
-        <SiteHeader />
+        <PrintRegion print="hide">
+          <SiteHeader />
+        </PrintRegion>
         {children}
       </body>
     </html>

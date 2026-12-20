@@ -109,3 +109,16 @@ comments and reports cite them as "decision N".
     check by eye (number_check "order"). 2013-2015 crops are the frame that
     holds the record's printed item ID (number_check "item_id", decision 6).
     Every run's contact sheets are checked by eye before the crops are used.
+25. Private build with question images (decided 2026-12-20, plan "2026-12-20
+    Question picker and study sheet plan"): the site in /web builds two
+    ways. The public build (Vercel, deploys on merge) never contains a
+    question image; a build check fails if one is in its output. The
+    private build is made only when QB_QUESTION_CONTENT points at a
+    checkout of the private content repository (decision 21); it copies
+    the images in, adds the question images, picking and the study sheet,
+    and is always noindex. It runs on Cloudflare Pages behind Cloudflare
+    Access: only email addresses the repo owner lists can open it, with a
+    one-time code sent by email. Cenk reviews it first and names
+    colleagues to invite. Open sign-up waits for the NYSED terms check;
+    if the terms allow it, the images move to the public build and this
+    decision is replaced.

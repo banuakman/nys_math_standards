@@ -1,0 +1,25 @@
+# Rebuilds the private site (decision 25) after every merge to main, so it shows the same site
+# as the public one plus the question images. It does nothing until the repo owner adds the
+# repository secret CF_DEPLOY_HOOK_URL (docs/2026-12-20-private-site-setup.md, step 6).
+name: Private site rebuild
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask Cloudflare to rebuild the private site
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "CF_DEPLOY_HOOK_URL is not set; nothing to do."
+            exit 0
+          fi
+          curl --fail --silent --show-error -X POST "$HOOK" > /dev/null
+          echo "Rebuild requested."

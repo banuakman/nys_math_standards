@@ -3,7 +3,9 @@
 //   - lacks a BreadcrumbList, or the home/standard pages lack their Dataset/LearningResource,
 //   - does not have exactly one h1, a title, a meta description and a canonical URL,
 //   - repeats another page's title or description,
-//   - disagrees with siteConfig.indexable (noindex tags, robots.txt).
+//   - disagrees with siteConfig.indexable (noindex tags, robots.txt),
+//   - (decision 25) holds a question image or the study sheet in the public build, or lacks them
+//     in the private build.
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -65,8 +67,31 @@ const robots = readFileSync(path.join(OUT, 'robots.txt'), 'utf8');
 if (!siteConfig.indexable && !/User-Agent: \*\nDisallow: \/\n/.test(robots)) fails.push('robots.txt must disallow everything');
 if (siteConfig.indexable && /Disallow: \/\n/.test(robots)) fails.push('robots.txt disallows crawling but the site is indexable');
 
+// Decision 25: question images and the study sheet exist in the private build only.
+const files = (function walkAll(dir: string): string[] {
+  return readdirSync(dir).flatMap((n) => {
+    const p = path.join(dir, n);
+    return statSync(p).isDirectory() ? walkAll(p) : [p];
+  });
+})(OUT);
+const images = files.filter((f) => path.relative(OUT, f).split(path.sep)[0] === 'questions' || /\.png$/i.test(f));
+const mentions = pages.filter((f) => readFileSync(f, 'utf8').includes('/questions/grade-'));
+const hasSheet = pages.some((f) => path.relative(OUT, f).split(path.sep)[0] === 'sheet');
+if (!siteConfig.privateBuild) {
+  if (images.length) fails.push(`public build holds ${images.length} image file(s), e.g. ${path.relative(OUT, images[0]!)}`);
+  if (mentions.length) fails.push(`public build links question images on ${mentions.length} page(s)`);
+  if (hasSheet) fails.push('public build has the study sheet page');
+} else {
+  if (!images.length) fails.push('private build has no question images');
+  if (!hasSheet) fails.push('private build has no study sheet page');
+  if (siteConfig.indexable) fails.push('private build must not be indexable');
+}
+
 if (fails.length) {
   for (const f of fails) console.error('FAIL ' + f);
   process.exit(1);
 }
-console.log(`PASS ${pages.length} built pages: JSON-LD valid, one h1, unique title and description, canonical, robots match indexable=${siteConfig.indexable}`);
+console.log(
+  `PASS ${pages.length} built pages: JSON-LD valid, one h1, unique title and description, canonical, robots match indexable=${siteConfig.indexable}; ` +
+    (siteConfig.privateBuild ? `private build with ${images.length} question images and the study sheet` : 'public build with no question images'),
+);

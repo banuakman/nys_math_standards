@@ -52,6 +52,7 @@ export interface RawItem {
   question_number: number | null;
   item_id: string | null;
   question_type: 'multiple_choice' | 'constructed_response';
+  answer_key: string | null;
   points: number | null;
   standard_original: string;
   secondary_standards_original: string[];
@@ -154,6 +155,24 @@ export interface QuestionRow {
   pdfUrl: string;
   /** "Also on the 2019 test as question 1." for a question asked in two years (decision 7). */
   repeatNote: string | null;
+}
+
+/** One released question as the study sheet needs it (private build, decision 25). */
+export interface SheetItem {
+  id: string;
+  year: number;
+  /** Question number, or the item ID for 2013-2015 (decision 6). */
+  questionLabel: string;
+  questionIsItemId: boolean;
+  questionType: QuestionType;
+  points: number | null;
+  /** Multiple-choice key as printed in NYSED's map; null for constructed response or where none is printed. */
+  answerKey: string | null;
+  /** The primary standard as shown on the site. */
+  standardCode: string;
+  pdfUrl: string;
+  /** That year's NYSED scoring materials (rubrics), where the manifest has them. */
+  scoringPdfUrl: string | null;
 }
 
 export interface StandardDetail {
