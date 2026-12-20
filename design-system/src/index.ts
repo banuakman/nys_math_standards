@@ -12,6 +12,7 @@ export * from './components/EmptyState';
 export * from './components/Heading';
 export * from './components/Divider';
 export * from './components/Select';
+export * from './components/Pagination';
 export * from './layout/Stack';
 export * from './layout/Cluster';
 export * from './layout/Split';
