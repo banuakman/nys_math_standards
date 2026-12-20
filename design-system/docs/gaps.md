@@ -133,6 +133,8 @@ Checkbox, QuestionFigure and PrintRegion; patterns "Pick and print" and
   strong weight; the footnote is caption size in `content-muted`. On paper
   the frame and the action are dropped. The site shows each image at
   96/200 of its pixel width, so a 200 dpi crop prints at its original size.
+  Its `loading` prop (lazy by default) is eager on the study sheet, so
+  every image has loaded before the print window opens.
 - PrintRegion only sets `@media print` rules (display none, break-inside
   avoid, break-before page); browser default page margins are kept, since
   there is no token for them.

@@ -737,8 +737,8 @@
       "summary": "QuestionFigure: one test question shown as its image, with a caption line.",
       "useWhen": "showing a released test question as a picture, on a page or on a printed sheet.",
       "dontUseWhen": "the item is a row compared field by field with others (use DataTable); the picture is decoration (use a plain image with empty alt text).",
-      "options": "action (a control beside the caption), footnote (a line under the image).",
-      "notes": "Renders a <figure> with a <figcaption>; the image loads lazily and never grows past its width or the column. On screen it is framed like EmptyState (border-default, radius-surface, surface background); on paper the frame and the action are dropped and the figure is kept on one page. With no action or footnote those parts render nothing.",
+      "options": "action (a control beside the caption), footnote (a line under the image), loading (lazy by default; eager on a page meant for printing, so every image is there).",
+      "notes": "Renders a <figure> with a <figcaption>; the image never grows past its width or the column. On screen it is framed like EmptyState (border-default, radius-surface, surface background); on paper the frame and the action are dropped and the figure is kept on one page. With no action or footnote those parts render nothing.",
       "props": [
         {
           "name": "alt",
@@ -795,6 +795,17 @@
           "required": false,
           "default": "undefined",
           "description": "A line under the image, such as the source."
+        },
+        {
+          "name": "loading",
+          "type": "QuestionFigureLoading",
+          "allowedValues": [
+            "lazy",
+            "eager"
+          ],
+          "required": false,
+          "default": "lazy",
+          "description": "lazy waits until the image is near the screen; eager loads it at once (a page meant for printing)."
         }
       ],
       "stories": [
