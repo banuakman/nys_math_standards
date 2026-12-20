@@ -48,6 +48,7 @@
   --qb-border-width-default: 1px;
   --qb-border-width-focus: 2px;
   --qb-size-page-max: 1200px;
+  --qb-size-target-min: 24px;
   --qb-size-switch-track-inline: 32px;
   --qb-size-switch-track-block: 16px;
   --qb-size-switch-thumb: 12px;

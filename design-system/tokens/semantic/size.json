@@ -5,6 +5,10 @@
       "$value": "{size.1200}",
       "$description": "Use for the maximum width of the page content column. Don't use for the width of a component or a column inside the page."
     },
+    "target-min": {
+      "$value": "{space.600}",
+      "$description": "Use for the minimum width and height of anything a pointer or finger can press, such as a page link or a chip (WCAG 2.5.8, 24px). Don't use for the visible size of a non-interactive element or as padding (use the inset tokens)."
+    },
     "switch-track-inline": {
       "$value": "{space.800}",
       "$description": "Use for the width of the switch track. Don't use for any other component."

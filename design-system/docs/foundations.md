@@ -81,5 +81,6 @@ Inter for UI with tabular numerals for numbers compared in columns; system
 monospace for standard codes. Sizes 13, 14, 16, 20, 28. Weights 400 and
 600. Line height 1.35 for headings, 1.5 for body. Spacing 4, 8, 12, 16, 24,
 32, 48. Radius 6 and 8. 1px borders, 2px accent focus ring. Borders, no
-shadows. Page content is at most 1200px wide. The exact name of each is in
+shadows. Page content is at most 1200px wide. Anything pressable is at least 24px
+wide and tall (`size-target-min`, WCAG 2.5.8). The exact name of each is in
 `generated/tokens.json`.

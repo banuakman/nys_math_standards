@@ -56,12 +56,15 @@ order, and list every choice that no doc or token description decides in
    `background-accent-subtle`, `border-accent` and `content-accent`.
    Disabled colours only go on markup that is disabled (see
    `foundations.md`).
-5. **Wording.** Plain words, no icons (there are none yet). Visible text
+5. **Target size.** Anything a pointer or finger presses is at least
+   `size-target-min` (24px, WCAG 2.5.8) wide and tall: set
+   `min-block-size` and `min-inline-size` to it.
+6. **Wording.** Plain words, no icons (there are none yet). Visible text
    is the accessible name where possible; add an `aria-label` only for a
    landmark or a control whose text alone is unclear.
-6. **Empty or single cases.** Say what it renders with no data or one
+7. **Empty or single cases.** Say what it renders with no data or one
    item, in the Notes of its doc comment.
-7. **Tests.** Stories for every state; a file in `test/` if it must work
+8. **Tests.** Stories for every state; a file in `test/` if it must work
    without JavaScript or has logic (see below).
 
 ### The doc comment
