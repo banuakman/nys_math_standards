@@ -104,6 +104,7 @@ export default async function StandardPage({ params }: Props) {
           own={{ years: d.own.years, rows: d.own.rows }}
           withChildren={d.withChildren ? { years: d.withChildren.years, rows: d.withChildren.rows } : null}
           headingLevel={2}
+          pageInUrl
         />
       </Page>
       <SiteFooter

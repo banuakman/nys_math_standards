@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import {
   Button,
   Cluster,
@@ -9,6 +9,7 @@ import {
   FilterChip,
   Heading,
   Link,
+  Pagination,
   Select,
   Stack,
   StandardCode,
@@ -19,6 +20,7 @@ import {
 } from '@qb/design-system';
 import type { MatchKind, QuestionRow, QuestionType, YearCount } from '@/data';
 import { percent, TYPE_LABEL } from '@/lib/format';
+import { PAGE_PARAM, pageCountFor, pageRange, pageRows, pageSearch, parsePage } from '@/lib/paging';
 
 export interface ExplorerView {
   years: YearCount[];
@@ -33,6 +35,11 @@ export interface QuestionExplorerProps {
   withChildren: ExplorerView | null;
   /** Heading level for the two table headings (2 on a standard page, 3 inside a section). */
   headingLevel: 2 | 3;
+  /**
+   * Keep the page number in the URL (`?page=N`). Only one explorer on a page may set it;
+   * the others page without changing the URL.
+   */
+  pageInUrl?: boolean;
 }
 
 const DASH = '–';
@@ -212,7 +219,7 @@ function sortRows(rows: QuestionRow[], sort: DataTableSort | null): QuestionRow[
   });
 }
 
-export function QuestionExplorer({ code, childCodes, own, withChildren, headingLevel }: QuestionExplorerProps) {
+export function QuestionExplorer({ code, childCodes, own, withChildren, headingLevel, pageInUrl = false }: QuestionExplorerProps) {
   const [includeChildren, setIncludeChildren] = useState(withChildren !== null);
   const view = includeChildren && withChildren ? withChildren : own;
   const yearOptions = view.years.map((y) => ({ value: String(y.year), label: String(y.year) }));
@@ -239,6 +246,60 @@ export function QuestionExplorer({ code, childCodes, own, withChildren, headingL
     [view, lo, hi, types, matches],
   );
   const filtered = shown.length !== view.rows.length;
+
+  // Paged results (design-system/docs/patterns.md): every row up to 50, then pages of 25.
+  // DataTable sorts only the rows it is given, so the rows are sorted here before slicing.
+  const [page, setPage] = useState(1);
+  const pageCount = pageCountFor(shown.length);
+  const current = Math.min(page, pageCount);
+  const pageData = useMemo(() => pageRows(sortRows(shown, sort), current), [shown, sort, current]);
+  const range = pageRange(shown.length, current);
+  const resultsRef = useRef<HTMLDivElement>(null);
+
+  // A change of filters, sub-standards or sort starts again at page 1 (adjusted during
+  // render, as React recommends for state derived from other state).
+  const [query, setQuery] = useState({ shown, sort });
+  if (query.shown !== shown || query.sort !== sort) {
+    setQuery({ shown, sort });
+    setPage(1);
+  }
+
+  // Keep `?page` in step with the page shown. It waits until the URL has been read once.
+  const urlRead = useRef(false);
+  useEffect(() => {
+    if (!pageInUrl || !urlRead.current) return;
+    const search = pageSearch(location.search, current);
+    if (location.search !== search) window.history.replaceState(null, '', `${location.pathname}${search}${location.hash}`);
+  }, [pageInUrl, current]);
+
+  // Read the page from the URL after the static HTML hydrates, and again on Back and Forward.
+  useEffect(() => {
+    if (!pageInUrl) return;
+    const read = () => setPage(parsePage(new URLSearchParams(location.search).get(PAGE_PARAM), Infinity));
+    read();
+    urlRead.current = true;
+    window.addEventListener('popstate', read);
+    return () => {
+      urlRead.current = false;
+      window.removeEventListener('popstate', read);
+    };
+  }, [pageInUrl]);
+
+  const changePage = (next: number) => {
+    setPage(next);
+    if (pageInUrl) window.history.pushState(null, '', `${location.pathname}${pageSearch(location.search, next)}${location.hash}`);
+  };
+
+  // Pagination renders real links; with JavaScript a plain click changes the page in place,
+  // so the filters and sort stay as they are. Modified clicks (new tab) keep the link.
+  const onPageLinkClick = (e: MouseEvent<HTMLDivElement>) => {
+    const link = (e.target as Element).closest('nav a[href]');
+    if (!(link instanceof HTMLAnchorElement)) return;
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    changePage(parsePage(new URL(link.href).searchParams.get(PAGE_PARAM), pageCount));
+    resultsRef.current?.scrollIntoView({ block: 'start' });
+  };
 
   const toggle = <T,>(set: Set<T>, value: T, on: boolean) => {
     const next = new Set(set);
@@ -337,15 +398,30 @@ export function QuestionExplorer({ code, childCodes, own, withChildren, headingL
             action={<Button onClick={clear}>Clear filters</Button>}
           />
         ) : (
-          <DataTable
-            caption={`Released questions on ${scope}`}
-            columns={questionColumns}
-            data={shown}
-            getRowId={(r) => r.id}
-            emptyMessage={`No released questions on ${scope}.`}
-            initialSort={DEFAULT_SORT}
-            onSortChange={setSort}
-          />
+          <div ref={resultsRef} onClick={onPageLinkClick}>
+            <Stack gap="md">
+              <DataTable
+                caption={`Released questions on ${scope}`}
+                columns={questionColumns}
+                data={pageData}
+                getRowId={(r) => r.id}
+                emptyMessage={`No released questions on ${scope}.`}
+                initialSort={DEFAULT_SORT}
+                onSortChange={setSort}
+              />
+              {pageCount > 1 ? (
+                <Stack gap="sm">
+                  <p>{`Showing ${range.first}${DASH}${range.last} of ${shown.length}`}</p>
+                  <Pagination
+                    page={current}
+                    pageCount={pageCount}
+                    getHref={(p) => (p === 1 ? '?' : `?${PAGE_PARAM}=${p}`)}
+                    label="Pages of released questions"
+                  />
+                </Stack>
+              ) : null}
+            </Stack>
+          </div>
         )}
         <Stack as="ul" gap="xs">
           <li>Percent correct is NYSED&apos;s P-value shown as a percentage. A dash means NYSED published none; it is never 0.</li>

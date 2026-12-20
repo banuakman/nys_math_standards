@@ -100,6 +100,11 @@ Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
   `size-target-min`.
 - Pagination now composes the shared focus ring and sets the minimum target
   size; it looks the same.
+- Pagination on the site (2026-12-20): Pagination has no `onPageChange`, so
+  `/web` catches plain clicks on its links in a wrapper and changes the page
+  in place (keeping filters and sort), updating `?page` with the History
+  API. An optional `onPageChange` prop would remove that wrapper; it needs
+  the repo owner's approval.
 - Still open: a link that must look like a control (Link takes no styling
   props), which Pagination solves with its own `<a>` elements.
 
