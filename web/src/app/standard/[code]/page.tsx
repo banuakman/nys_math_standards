@@ -6,7 +6,8 @@ import { QuestionExplorer } from '@/components/QuestionExplorer';
 import { SiteFooter } from '@/components/SiteFooter';
 import { childrenSentence, standardPath, summarySentence } from '@/lib/format';
 import { breadcrumbs, pageMetadata } from '@/lib/seo';
-import { absoluteUrl } from '@/site.config';
+import { getQuestionImages } from '@/content';
+import { absoluteUrl, siteConfig } from '@/site.config';
 
 export const dynamicParams = false;
 
@@ -31,7 +32,11 @@ export default async function StandardPage({ params }: Props) {
   const { code: raw } = await params;
   const d = await getStandardDetail(decodeURIComponent(raw));
   if (!d || d.standard.group === 'former') notFound();
-  const [facts, sources] = await Promise.all([getDatasetFacts(), getSources()]);
+  const [facts, sources, allImages] = await Promise.all([getDatasetFacts(), getSources(), getQuestionImages()]);
+  // Private build only (decision 25): the images of this page's questions.
+  const images = siteConfig.privateBuild
+    ? Object.fromEntries([...d.own.rows, ...(d.withChildren?.rows ?? [])].flatMap((r) => (allImages.has(r.id) ? [[r.id, allImages.get(r.id)!]] : [])))
+    : undefined;
   const s = d.standard;
   const childCodes = d.children.map((c) => c.code);
   const parent = s.parentCode;
@@ -105,6 +110,7 @@ export default async function StandardPage({ params }: Props) {
           withChildren={d.withChildren ? { years: d.withChildren.years, rows: d.withChildren.rows } : null}
           headingLevel={2}
           pageInUrl
+          images={images}
         />
       </Page>
       <SiteFooter
