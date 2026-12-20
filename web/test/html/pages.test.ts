@@ -7,6 +7,7 @@ import path from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { getFormerStandards, getStandardDetail } from '@/data';
 import { summarySentence } from '@/lib/format';
+import { pageCountFor, pageRows } from '@/lib/paging';
 
 const OUT = path.join(__dirname, '..', '..', 'out');
 let server: Server;
@@ -54,9 +55,19 @@ describe('built pages read without JavaScript', () => {
     const view = d.withChildren ?? d.own;
     const scope = d.withChildren ? `${code} and its sub-standards` : code;
     const rows = tableRows(html, `Released questions on ${scope}`);
-    expect(rows).toHaveLength(view.rows.length);
+    // Over 50 rows the static HTML holds page 1 only (patterns.md "Paged results").
+    const firstPage = pageRows(view.rows, 1);
+    expect(rows).toHaveLength(firstPage.length);
     expect(rows.length).toBeGreaterThan(0);
-    for (const r of view.rows) expect(html).toContain(`${r.year} released questions (PDF)`);
+    for (const r of firstPage) expect(html).toContain(`${r.year} released questions (PDF)`);
+    const pages = pageCountFor(view.rows.length);
+    if (pages > 1) {
+      expect(html).toContain(`Showing 1–25 of ${view.rows.length}`);
+      expect(html).toContain('aria-label="Pages of released questions"');
+      expect(html).toContain(`href="?page=${pages}"`);
+    } else {
+      expect(html).not.toContain('Pages of released questions');
+    }
     expect(tableRows(html, `Questions on ${scope} by year`)).toHaveLength(view.years.length);
   });
 
