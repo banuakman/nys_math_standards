@@ -106,6 +106,46 @@ Page
     Split  side = Filter bar   main = Results
 ```
 
+## Pick and print (approved by the repo owner 2026-12-20)
+
+Lets a reader pick questions from several pages and print them as one
+sheet. Question images exist only in the private build (project decisions
+21 and 25 in docs/data-decisions.md).
+
+```
+Results, when images are on:
+  Stack gap="lg"
+    QuestionFigure per question
+      caption "2019, question 14 · Multiple choice · 1 point"
+      action  Checkbox "Add 2019 question 14 to the study sheet"
+  (paged as in "Paged results")
+
+Page header: a Link "Study sheet (N)" after the other sections.
+
+Study sheet page:
+  PrintRegion print="hide"   heading, options (Switch per option), Buttons
+  sheet title, optional name and date line
+  PrintRegion print="keep-together" per question
+    QuestionFigure (action: Buttons "Move up", "Move down", "Remove")
+  PrintRegion print="new-page"   answer key (optional)
+```
+
+- The pick is kept in the browser (localStorage), in the order picked.
+- A "Show question images" Switch above the results swaps the table for the
+  figures. The table keeps a Checkbox column, so picking works in both.
+- The study sheet prints with the browser's print dialog ("Save as PDF"
+  gives a PDF). The header, footer, options and buttons are left off paper.
+- With nothing picked, the study sheet page shows EmptyState with a Link
+  back to the standards.
+
+## Printed page
+
+A page meant for paper wraps each region in PrintRegion: `hide` for
+anything that only works on screen (header, footer, controls),
+`keep-together` for a block that must not split across pages, `new-page`
+for a part that starts its own page. QuestionFigure already drops its frame
+and its action on paper.
+
 ## Nothing to show
 
 When a whole region (results, a search) is empty, render EmptyState in its

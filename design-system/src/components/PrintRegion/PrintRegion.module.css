@@ -1,0 +1,17 @@
+.region {
+  display: block;
+}
+
+@media print {
+  .region[data-print='hide'] {
+    display: none;
+  }
+
+  .region[data-print='keep-together'] {
+    break-inside: avoid;
+  }
+
+  .region[data-print='new-page'] {
+    break-before: page;
+  }
+}

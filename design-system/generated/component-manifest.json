@@ -101,6 +101,113 @@
       ]
     },
     {
+      "name": "Checkbox",
+      "kind": "component",
+      "file": "src/components/Checkbox/Checkbox.tsx",
+      "import": "import { Checkbox } from '@qb/design-system';",
+      "summary": "Checkbox: one item the user picks or leaves out of a set.",
+      "useWhen": "the user picks some items from a list to act on later, such as the questions that go on a study sheet; or ticks one option in a form that is submitted.",
+      "dontUseWhen": "the change is a view preference that takes effect at once (use Switch); the user narrows a list by a value (use FilterChip); the user picks one value of several (use Select).",
+      "options": "checked / defaultChecked, name, value, disabled.",
+      "notes": "Wraps Base UI Checkbox, which owns role=\"checkbox\", aria-checked, focus, Space to toggle and the hidden form input. The visible label is the accessible name. Ticked uses the accent fill (selection) with the ✓ character, since there are no icons. The box is one em of the body text; the label row is at least size-target-min tall.",
+      "props": [
+        {
+          "name": "label",
+          "type": "string",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "What ticking the box does, such as \"Add 2019 question 14 to the study sheet\"."
+        },
+        {
+          "name": "checked",
+          "type": "boolean",
+          "allowedValues": [
+            true,
+            false
+          ],
+          "required": false,
+          "default": "undefined",
+          "description": "Whether it is ticked, for a controlled checkbox."
+        },
+        {
+          "name": "defaultChecked",
+          "type": "boolean",
+          "allowedValues": [
+            true,
+            false
+          ],
+          "required": false,
+          "default": "false",
+          "description": "Whether it starts ticked, for an uncontrolled checkbox."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "allowedValues": [
+            true,
+            false
+          ],
+          "required": false,
+          "default": "false",
+          "description": ""
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "The form field name, so the value is submitted with a form."
+        },
+        {
+          "name": "onCheckedChange",
+          "type": "((checked: boolean) => void)",
+          "allowedValues": null,
+          "required": false,
+          "default": null,
+          "description": "Called with the new state when the user ticks or clears it."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "The value submitted when ticked."
+        }
+      ],
+      "stories": [
+        "Unchecked",
+        "Checked",
+        "Disabled",
+        "DisabledChecked",
+        "Ticks"
+      ],
+      "tokens": [
+        "--qb-border-width-default",
+        "--qb-border-width-focus",
+        "--qb-color-background-accent",
+        "--qb-color-background-disabled",
+        "--qb-color-background-surface",
+        "--qb-color-border-accent",
+        "--qb-color-border-disabled",
+        "--qb-color-border-focus",
+        "--qb-color-border-strong",
+        "--qb-color-content-default",
+        "--qb-color-content-disabled",
+        "--qb-color-content-on-accent",
+        "--qb-font-family-ui",
+        "--qb-font-line-height-body",
+        "--qb-font-size-body",
+        "--qb-font-size-caption",
+        "--qb-font-weight-strong",
+        "--qb-radius-control",
+        "--qb-size-target-min",
+        "--qb-space-gap-sm"
+      ]
+    },
+    {
       "name": "DataTable",
       "kind": "component",
       "file": "src/components/DataTable/DataTable.tsx",
@@ -589,6 +696,127 @@
         "--qb-space-gap-sm",
         "--qb-space-inset-chip-block",
         "--qb-space-inset-chip-inline"
+      ]
+    },
+    {
+      "name": "PrintRegion",
+      "kind": "component",
+      "file": "src/components/PrintRegion/PrintRegion.tsx",
+      "import": "import { PrintRegion } from '@qb/design-system';",
+      "summary": "PrintRegion: a block whose behaviour on paper differs from the screen.",
+      "useWhen": "a page is meant to be printed (a study sheet) and a region must be left off paper, kept on one page, or start a new page.",
+      "dontUseWhen": "the page is not meant to be printed; hiding something on screen (render it conditionally instead); spacing or layout (use Stack and the other layout components).",
+      "options": "print = hide | keep-together | new-page.",
+      "notes": "Renders a <div> that changes nothing on screen. Only `@media print` rules apply: display none, break-inside avoid, or break-before page. It reads no tokens.",
+      "props": [
+        {
+          "name": "print",
+          "type": "PrintBehaviour",
+          "allowedValues": [
+            "hide",
+            "keep-together",
+            "new-page"
+          ],
+          "required": true,
+          "default": null,
+          "description": "What happens to the region on paper: hide (screen only, such as the site header and controls), keep-together (never split across two pages), new-page (starts a new page)."
+        }
+      ],
+      "stories": [
+        "Hide",
+        "KeepTogether",
+        "NewPage"
+      ],
+      "tokens": []
+    },
+    {
+      "name": "QuestionFigure",
+      "kind": "component",
+      "file": "src/components/QuestionFigure/QuestionFigure.tsx",
+      "import": "import { QuestionFigure } from '@qb/design-system';",
+      "summary": "QuestionFigure: one test question shown as its image, with a caption line.",
+      "useWhen": "showing a released test question as a picture, on a page or on a printed sheet.",
+      "dontUseWhen": "the item is a row compared field by field with others (use DataTable); the picture is decoration (use a plain image with empty alt text).",
+      "options": "action (a control beside the caption), footnote (a line under the image).",
+      "notes": "Renders a <figure> with a <figcaption>; the image loads lazily and never grows past its width or the column. On screen it is framed like EmptyState (border-default, radius-surface, surface background); on paper the frame and the action are dropped and the figure is kept on one page. With no action or footnote those parts render nothing.",
+      "props": [
+        {
+          "name": "alt",
+          "type": "string",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "Text alternative for the image. Required: say at least which question it is."
+        },
+        {
+          "name": "caption",
+          "type": "string",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "One line naming the question, such as \"2019, question 14 · Multiple choice · 1 point\"."
+        },
+        {
+          "name": "height",
+          "type": "number",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "Height the image is shown at, in CSS pixels."
+        },
+        {
+          "name": "src",
+          "type": "string",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "URL of the question image."
+        },
+        {
+          "name": "width",
+          "type": "number",
+          "allowedValues": null,
+          "required": true,
+          "default": null,
+          "description": "Width the image is shown at, in CSS pixels (keeps its printed size)."
+        },
+        {
+          "name": "action",
+          "type": "ReactNode",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "A control beside the caption, such as a Checkbox. Hidden on paper."
+        },
+        {
+          "name": "footnote",
+          "type": "string",
+          "allowedValues": null,
+          "required": false,
+          "default": "undefined",
+          "description": "A line under the image, such as the source."
+        }
+      ],
+      "stories": [
+        "Default",
+        "WithCheckbox",
+        "WithFootnote"
+      ],
+      "tokens": [
+        "--qb-border-width-default",
+        "--qb-color-background-surface",
+        "--qb-color-border-default",
+        "--qb-color-content-default",
+        "--qb-color-content-muted",
+        "--qb-font-family-ui",
+        "--qb-font-line-height-body",
+        "--qb-font-size-body",
+        "--qb-font-size-caption",
+        "--qb-font-weight-strong",
+        "--qb-radius-surface",
+        "--qb-space-gap-md",
+        "--qb-space-gap-sm",
+        "--qb-space-inset-surface"
       ]
     },
     {

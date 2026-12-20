@@ -1,0 +1,50 @@
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--qb-space-gap-sm);
+  color: var(--qb-color-content-default);
+  font-family: var(--qb-font-family-ui);
+  font-size: var(--qb-font-size-body);
+  line-height: var(--qb-font-line-height-body);
+  cursor: pointer;
+  min-block-size: var(--qb-size-target-min);
+}
+
+.label[data-disabled] {
+  color: var(--qb-color-content-disabled);
+  cursor: not-allowed;
+}
+
+.box {
+  composes: focusRing from '../../internal/focus.module.css';
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1em;
+  block-size: 1em;
+  border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
+  border-radius: var(--qb-radius-control);
+  background: var(--qb-color-background-surface);
+}
+
+.box[data-checked] {
+  border-color: var(--qb-color-border-accent);
+  background: var(--qb-color-background-accent);
+}
+
+.box[data-disabled] {
+  border-color: var(--qb-color-border-disabled);
+  background: var(--qb-color-background-disabled);
+}
+
+.mark {
+  color: var(--qb-color-content-on-accent);
+  font-size: var(--qb-font-size-caption);
+  font-weight: var(--qb-font-weight-strong);
+  line-height: 1;
+}
+
+.mark[data-disabled] {
+  color: var(--qb-color-content-disabled);
+}
