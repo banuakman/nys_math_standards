@@ -13,7 +13,12 @@ source. Each line says who decided. Update this file when a gap closes.
   the contrast list (WCAG 1.4.11 does not cover decorative lines).
 - Disabled tokens (`*-disabled`) are not in the contrast list, because
   WCAG 1.4.3 and 1.4.11 exempt inactive components. Disabled text is 4.3:1
-  on its fill: readable, but not guaranteed.
+  on its fill: readable, but not guaranteed. The exemption only holds where
+  the markup says the control is inactive: a native `disabled` attribute,
+  or `aria-disabled="true"` on an element with a role that can be disabled
+  (a button, or an `<a>`). axe checks the markup, not the colours, so a
+  plain `<span>` or `<div>` in the disabled tokens fails colour contrast
+  (Pagination's first version did, at 4.34:1). Clarified 2026-12-20.
 - Text pairs are required at 4.5:1. Control outlines, focus ring, selected
   outline and the accent fill are required at 3:1. All 21 pass.
 

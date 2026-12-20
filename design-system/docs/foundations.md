@@ -50,7 +50,11 @@ names (`accent`, `notice`, `danger`) are separate from the hue primitives
 they point at, so the brand hue can change in one place.
 
 Disabled tokens (`background-disabled`, `content-disabled`,
-`border-disabled`) are for controls that cannot be used right now.
+`border-disabled`) are for controls that cannot be used right now. Use
+them only on an element the markup marks as inactive: a native `disabled`
+attribute, or `aria-disabled="true"` on a button or link. That is what
+makes WCAG's contrast exemption apply, and what axe checks; disabled
+colours on a plain `<span>` or `<div>` fail the contrast test.
 
 ## Descriptions and deprecation
 
