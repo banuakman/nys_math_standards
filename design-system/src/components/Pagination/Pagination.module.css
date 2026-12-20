@@ -20,6 +20,8 @@
   display: inline-block;
   padding-block: var(--qb-space-inset-chip-block);
   padding-inline: var(--qb-space-inset-chip-inline);
+  min-block-size: var(--qb-size-target-min);
+  min-inline-size: var(--qb-size-target-min);
   border: var(--qb-border-width-default) solid var(--qb-color-border-strong);
   border-radius: var(--qb-radius-control);
   font-variant-numeric: var(--qb-font-numeric-tabular);
@@ -27,6 +29,7 @@
 }
 
 .item {
+  composes: focusRing from '../../internal/focus.module.css';
   background-color: var(--qb-color-background-surface);
   color: var(--qb-color-content-default);
 }
@@ -36,16 +39,11 @@
 }
 
 .current {
+  composes: focusRing from '../../internal/focus.module.css';
   background-color: var(--qb-color-background-accent-subtle);
   border-color: var(--qb-color-border-accent);
   color: var(--qb-color-content-accent);
   font-weight: var(--qb-font-weight-strong);
-}
-
-.item:focus-visible,
-.current:focus-visible {
-  outline: var(--qb-border-width-focus) solid var(--qb-color-border-focus);
-  outline-offset: var(--qb-border-width-focus);
 }
 
 .unavailable {

@@ -90,6 +90,19 @@ reviewed:
 
 Report: `reports/2026-12-20-context-kit-test.md`, "Gaps in the kit".
 
+- Doc comment and story format, the shared focus ring, tests beyond
+  stories and `QB_CHROMIUM_PATH`: `components.md`.
+- New component look: `components.md` "Designing a new component".
+  The current location (current page or tab) counts as selection.
+- Disabled contrast exemption needs disabled markup: "Contrast" above and
+  `foundations.md`.
+- Version bumps: `decisions.md` "Who bumps it". 0.3.0 adds Pagination and
+  `size-target-min`.
+- Pagination now composes the shared focus ring and sets the minimum target
+  size; it looks the same.
+- Still open: a link that must look like a control (Link takes no styling
+  props), which Pagination solves with its own `<a>` elements.
+
 - Paged results: `patterns.md` "Paged results" (all rows up to 50, then
   25 per page, `?page=N`, Pagination under the table with a "Showing"
   line). Chosen by Claude, not yet reviewed: an invalid or out-of-range

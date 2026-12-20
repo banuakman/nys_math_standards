@@ -584,6 +584,7 @@
         "--qb-font-size-body",
         "--qb-font-weight-strong",
         "--qb-radius-control",
+        "--qb-size-target-min",
         "--qb-space-gap-sm",
         "--qb-space-inset-chip-block",
         "--qb-space-inset-chip-inline"
